@@ -10,7 +10,7 @@ Das wird automatisch gemessen (Silhouetten-IoU, Farbzonen-ΔE); siehe `docs/IMPL
 
 | Phase | Status |
 |---|---|
-| 1–3 Recherche, Katalog, reale Vorbilder | ✅ 61 Modelleinheiten aus 67 Typ-IDs, alle drei Städte |
+| 1–3 Recherche, Katalog, reale Vorbilder | ✅ 61 Modelleinheiten aus 67 Typ-IDs, alle drei Städte, abgeglichen mit den Original-Stildateien |
 | 4 Blender-Grundsystem | ⏳ nach Freigabe des Plans |
 | 5–6 Prototypen Beast GTS, Portsmouth, Train mit Abnahme | – |
 | 7–10 Restflotte, Schäden, Export, QS | – |
@@ -29,7 +29,9 @@ Das wird automatisch gemessen (Silhouetten-IoU, Farbzonen-ΔE); siehe `docs/IMPL
 
 ```bash
 pip install pillow pytest
-python3 tools/fetch_references.py   # Original-Draufsichten nur lokal (nicht eingecheckt)
+python3 tools/fetch_gta1_data.py    # Original-Spieldaten von archive.org, nur lokal (nicht eingecheckt)
+python3 tools/g24_extract.py        # Draufsichten und Fahrzeugtabellen -> references/<stadt>/
+python3 tools/import_g24.py         # Abgleich -> data/vehicles.json
 python3 tools/sprite_metrics.py     # Messwerte -> data/sprite_metrics.json
 python3 tools/build_catalog.py      # Katalog und Vorbilder-Dokument neu erzeugen
 python3 -m pytest -q tests

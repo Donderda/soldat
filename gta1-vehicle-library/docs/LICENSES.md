@@ -12,8 +12,9 @@ GPL-gebunden, sobald sie weitergegeben werden. Die **erzeugten** Modelle und Bil
 
 | Material | Rechteinhaber | Verwendung hier |
 |---|---|---|
-| Fahrzeug-Sprites (Draufsichten) aus GTA 1 | © 1997 DMA Design / Rockstar Games (Take-Two) | **nur lokale Referenz**, per `tools/fetch_references.py` heruntergeladen, durch `references/.gitignore` vom Einchecken ausgeschlossen |
-| Spieltexte (`ENGLISH.FXT`) | © DMA Design / Rockstar Games | nur Fahrzeugnamen und Typ-IDs als Fakten zitiert |
+| Original-Datendateien (`STYLE00x.G24`, `*.FXT`, `*.CMP`, `MISSION.INI`) | © 1997 DMA Design / Rockstar Games (Take-Two) | **nur lokale Referenz**: per `tools/fetch_gta1_data.py` von archive.org (Eintrag `gta1_cd`) geladen, nur gelesen, durch `references/.gitignore` vom Einchecken ausgeschlossen |
+| Fahrzeug-Sprites (Draufsichten), daraus extrahiert | © DMA Design / Rockstar Games | nur lokal; eingecheckt werden ausschließlich abgeleitete Zahlen (Maße, Typen, Breitenprofile) |
+| Spieltexte | © DMA Design / Rockstar Games | nur Fahrzeugnamen und Typ-IDs als Fakten zitiert |
 | Fahrzeugnamen (Beast GTS, Counthash …) | Rockstar Games | als Bezeichner und zur Zuordnung |
 
 GTA 1 wurde 2002 von Rockstar kostenlos zum Download angeboten. Daraus folgt **kein** Recht, Grafiken oder
@@ -29,7 +30,9 @@ textlich genannt (`REAL_VEHICLE_REFERENCES.md`). Referenzfotos werden verlinkt, 
 
 | Quelle / Werkzeug | Lizenz / Status | Nutzung |
 |---|---|---|
-| bramus/gta-js-resources (GitHub) | Sammlung von Fan-Dokumenten, keine Lizenzangabe | Lesen von FXT-Dump, Community-Referenz 1997 und Area-GTA-Seite; Download der Draufsichten nur lokal |
+| archive.org, Eintrag `gta1_cd` | Archivkopie der Original-CD; Rechte bei Rockstar Games | Quelle der lokal gelesenen Spieldaten |
+| bramus/gta-js-resources (GitHub) | Sammlung von Fan-Dokumenten, keine Lizenzangabe | Lesen von FXT-Dump, Community-Referenz 1997, Area-GTA-Seite und DMA-Formatdokument (`cds.doc`) |
+| emdzej/opengta (GitHub) | siehe Repository | nur als Formatreferenz für den eigenen G24-Leser gelesen, kein Code übernommen |
 | VBGAMER45/gta1-webedition (GitHub) | siehe Repository | nur Fakten (Fahrzeugtypen je Stadtstil) |
 | IGCD.net, GTA Wiki (Fandom), GTAForums | jeweilige Nutzungsbedingungen | nur Fakten (Vorbildzuordnungen), verlinkt |
 | Blender / bpy | GPL-2.0-or-later | Modellierung, Export, Rendering |

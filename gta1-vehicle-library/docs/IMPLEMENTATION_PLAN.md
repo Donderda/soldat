@@ -1,6 +1,6 @@
 # Umsetzungsplan
 
-Stand: Phase 1–3 abgeschlossen (Recherche, Katalog, Vorbilder). Phase 4 (Blender-Grundsystem) beginnt nach Freigabe dieses Plans.
+Stand: Phase 1–3 abgeschlossen (Recherche, Katalog, Vorbilder) – auf Basis der Original-Spieldaten. Phase 4 (Blender-Grundsystem) beginnt nach Freigabe dieses Plans.
 
 ## 1. Leitprinzip: Draufsicht-Treue
 
@@ -9,6 +9,10 @@ orthografisches Rendering von oben dem Original-Sprite möglichst genau entspric
 (Seite, Front, Heck) ergänzen das, was die Draufsicht nicht zeigt, und folgen dem realen Vorbild.
 
 Umsetzung in vier Schritten pro Fahrzeug:
+
+Die Referenz ist das **Original-Sprite aus den Stildateien** (`STYLE00x.G24`), lokal ausgelesen mit
+`tools/fetch_gta1_data.py` und `tools/g24_extract.py`. Für 60 der 61 Modelle liegt eine Draufsicht vor
+(nur der Breakdown Truck hat keine Spieldaten).
 
 1. **Grundriss aus dem Sprite.** `tools/sprite_metrics.py` misst Länge, Breite und das Breitenprofil
    (16 Abschnitte vom Heck zur Front). Der Generator baut daraus den Grundriss 1:1 im Projektmaßstab
@@ -54,7 +58,7 @@ erlaubt, muss aber im Spec-File oder als Patch-Skript festgehalten werden.
 
 | Phase | Inhalt | Ergebnis | Status |
 |---|---|---|---|
-| 1 | Recherche GTA-1-Fahrzeuge | Quellen Q1–Q7, Typ-IDs, Stadtzuordnung | ✅ |
+| 1 | Recherche GTA-1-Fahrzeuge | Quellen Q1–Q8 inkl. Original-Stildateien, Typ-IDs, Stadtzuordnung | ✅ |
 | 2 | Fahrzeugkatalog | `VEHICLE_CATALOG.md`, `data/vehicles.json` (61 Modelleinheiten) | ✅ |
 | 3 | Reale Vorbilder | `REAL_VEHICLE_REFERENCES.md` mit Statusstufen | ✅ |
 | 4 | Blender-Grundsystem | Generatoren, Material-Bibliothek, Export, Renderer, Draufsicht-Test | ⏳ |
@@ -84,16 +88,15 @@ erlaubt, muss aber im Spec-File oder als Patch-Skript festgehalten werden.
 * **Train:** Führungstriebwagen und Mittelwagen als eigene Objekte und eigene GLBs. Kupplungspunkte
   liegen als Empties (`COUPLER_F`, `COUPLER_R`) exakt auf der Wagenlängsachse. Ein Hilfsskript
   `compose_train.py` setzt beliebige Zugverbände zusammen (z. B. T + M + M + T, gespiegelt).
-* Länge und Breite pro Wagen nach Sprite: 124×40 px ≈ 9,3×3,0 m. Die Höhe folgt dem Vorbild, skaliert mit
+* Länge und Breite pro Wagen nach Sprite: ca. 125×40 px ≈ 9,4×3,0 m. Die Stildaten liefern zwei Wagenkästen und drei Drehgestell-/Fahrwerks-Sprites als Vorlage. Die Höhe folgt dem Vorbild, skaliert mit
   dem Breitenfaktor des Sprites (siehe `MODELING_GUIDELINES.md`).
-* **Tram:** eigenständiges Modell mit denselben Bausteinen (eigene Drehgestelle, Stromabnehmer).
-  Voraussetzung ist die Draufsicht aus STYLE002.G24 (offener Punkt).
+* **Tram:** eigenständiges Modell mit denselben Bausteinen (eigene Drehgestelle, Stromabnehmer), nach dem San-Andreas-Sprite.
 
 ## 6. Risiken und offene Punkte
 
 | Punkt | Auswirkung | Vorschlag |
 |---|---|---|
-| 8 Fahrzeuge ohne frei verfügbare Draufsicht (Roadster, Panther, Superbike, Tanker, Breakdown Truck, APC, Tram, Helicopter) | Draufsicht-Treue nicht prüfbar | Original-GTA-1 (Freeware-Ausgabe 2002) lokal bereitstellen; ein G24-Leser extrahiert die Sprites nur als lokale Referenz. Dafür muss entweder ein Download-Host freigegeben werden (z. B. archive.org) oder du legst die Dateien `STYLE00*.G24` ab. |
+| Breakdown Truck ohne Spieldaten, APC ohne Fahrzeugdaten | Draufsicht-Treue nicht prüfbar | Breakdown Truck nach Fahrzeugtyp im Stil der Flotte; APC an der zweiten Panzerwanne (`tank_1`) orientieren, Zuordnung als Annahme dokumentiert |
 | Sprite-Proportionen sind breiter als reale Fahrzeuge (z. B. Bug 2,17 m statt 1,54 m) | Modelle wirken in Seitenansicht gedrungen | Bewusst so belassen, denn die Draufsicht hat Vorrang; Höhen werden mit dem Breitenfaktor skaliert. Alternative auf Wunsch: Exportoption „realistische Breite“. |
-| GTA-1-Schäden im Original nur als Sprite-Deltas an Ecken | keine 3D-Vorlage | Schadenszonen an den Original-Ecken orientieren (vorne links/rechts, hinten links/rechts, Windschutzscheibe) |
+| GTA-1-Schäden im Original nur als Sprite-Deltas | keine 3D-Vorlage | Lage der Original-Deltas (`*_alldeltas.png`) bestimmt die Schadenszonen |
 | `bpy`-Wheel 5.x | Renderer nur CPU (Workbench/EEVEE ohne GPU) | Workbench reicht für den Flat-Shading-Look und für Vorschauen |

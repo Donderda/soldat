@@ -28,7 +28,7 @@ def test_fields_valid():
     for v in VEHICLES:
         assert v["group"] in GROUPS, v["id"]
         assert v["real_vehicle"]["status"].split(" ")[0] in STATUS, v["id"]
-        assert set(v["cities"].values()) <= {"T", "M", "D", "?", ""}, v["id"]
+        assert set(v["cities"].values()) <= {"T", "M", "S", "D", "?", ""}, v["id"]
         for s in v["real_vehicle"]["sources"] + v["city_sources"]:
             assert s in DATA["sources"], (v["id"], s)
 
@@ -56,6 +56,22 @@ def test_required_categories_present():
 
 def test_three_prototypes():
     assert sorted(v["id"] for v in VEHICLES if v["prototype"]) == ["beast_gts", "portsmouth", "train"]
+
+
+def test_g24_cities_consistent():
+    """Jede Stadt mit Vorkommen hat Fahrzeugdaten aus den Stildateien (Q8) und eine Draufsicht."""
+    for v in VEHICLES:
+        for city, flag in v["cities"].items():
+            if flag in {"T", "M", "S"}:
+                assert city in v["g24"], (v["id"], city)
+                assert v["top_view_refs"], v["id"]
+
+
+def test_sprite_metrics_cover_refs():
+    metrics = json.loads((ROOT / "data/sprite_metrics.json").read_text())["sprites"]
+    for v in VEHICLES:
+        for r in v["top_view_refs"]:
+            assert r in metrics, (v["id"], r)
 
 
 def test_catalog_up_to_date():

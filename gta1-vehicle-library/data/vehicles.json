@@ -35,6 +35,11 @@
    "title": "GTAForums – 'Vehicles of GTA 1/London 1961 & 1969'",
    "url": "https://gtaforums.com/topic/917242-vehicles-of-gta-1london-1961-1969/",
    "kind": "Forum, Community-Recherche"
+  },
+  "Q8": {
+   "title": "STYLE001–003.G24 – Original-Stildateien von GTA 1 (car_info, Sprites), lokal ausgelesen",
+   "url": "https://archive.org/details/gta1_cd",
+   "kind": "Primärquelle (Spieldaten); Format nach DMA 'GTA Data Formats' (cds.doc)"
   }
  },
  "city_legend": {
@@ -42,7 +47,8 @@
   "M": "nur Mission/Spezial",
   "D": "nur im Datenbestand, Vorkommen nicht belegt",
   "?": "unklar",
-  "": "nicht vorhanden"
+  "": "nicht vorhanden",
+  "S": "im Stil enthalten, im regulären Spiel ungenutzt"
  },
  "vehicles": [
   {
@@ -61,8 +67,8 @@
    },
    "ingame_status": "fahrbar",
    "top_view_refs": [
-    "c1_beastgts",
-    "c2_beastgts"
+    "c1_m0",
+    "c2_m53"
    ],
    "real_vehicle": {
     "candidate": "Dodge Viper GTS",
@@ -71,14 +77,48 @@
      "Q2"
     ]
    },
-   "notes": "Doppelte Rennstreifen im Sprite; Name 'GTS' = Viper GTS. LC blau, SA weinrot (gleiche Silhouette, IoU 1.00).",
+   "notes": "Doppelte Rennstreifen; Name 'GTS' = Viper GTS. LC blau, SA weinrot (gleiche Silhouette).",
    "damage_levels": "4",
    "tri_budget": "500–1.200",
    "prototype": true,
    "city_sources": [
-    "Q3",
-    "Q4"
-   ]
+    "Q8",
+    "Q3"
+   ],
+   "g24": {
+    "liberty_city": [
+     {
+      "model": 0,
+      "record": 0,
+      "vtype": 4,
+      "vtype_name": "Pkw",
+      "width": 30,
+      "height": 62,
+      "depth": 10,
+      "sprite_w": 50,
+      "sprite_h": 64,
+      "ndeltas": 11,
+      "convertible": 0,
+      "doors": 1
+     }
+    ],
+    "san_andreas": [
+     {
+      "model": 53,
+      "record": 12,
+      "vtype": 4,
+      "vtype_name": "Pkw",
+      "width": 34,
+      "height": 64,
+      "depth": 10,
+      "sprite_w": 50,
+      "sprite_h": 64,
+      "ndeltas": 11,
+      "convertible": 0,
+      "doors": 1
+     }
+    ]
+   }
   },
   {
    "id": "bug",
@@ -95,9 +135,9 @@
    },
    "ingame_status": "fahrbar",
    "top_view_refs": [
-    "c1_bug",
-    "c2_bug",
-    "c3_bug"
+    "c1_m1",
+    "c2_m1",
+    "c3_m1"
    ],
    "real_vehicle": {
     "candidate": "Volkswagen Käfer",
@@ -112,9 +152,59 @@
    "tri_budget": "300–800",
    "prototype": false,
    "city_sources": [
-    "Q3",
-    "Q4"
-   ]
+    "Q8",
+    "Q3"
+   ],
+   "g24": {
+    "liberty_city": [
+     {
+      "model": 1,
+      "record": 1,
+      "vtype": 4,
+      "vtype_name": "Pkw",
+      "width": 30,
+      "height": 62,
+      "depth": 15,
+      "sprite_w": 48,
+      "sprite_h": 64,
+      "ndeltas": 11,
+      "convertible": 0,
+      "doors": 1
+     }
+    ],
+    "san_andreas": [
+     {
+      "model": 1,
+      "record": 1,
+      "vtype": 4,
+      "vtype_name": "Pkw",
+      "width": 30,
+      "height": 64,
+      "depth": 15,
+      "sprite_w": 48,
+      "sprite_h": 64,
+      "ndeltas": 11,
+      "convertible": 0,
+      "doors": 1
+     }
+    ],
+    "vice_city": [
+     {
+      "model": 1,
+      "record": 1,
+      "vtype": 4,
+      "vtype_name": "Pkw",
+      "width": 30,
+      "height": 64,
+      "depth": 15,
+      "sprite_w": 48,
+      "sprite_h": 64,
+      "ndeltas": 11,
+      "convertible": 0,
+      "doors": 1
+     }
+    ]
+   }
   },
   {
    "id": "monster_bug",
@@ -131,7 +221,7 @@
    },
    "ingame_status": "fahrbar (Spezial)",
    "top_view_refs": [
-    "c2_monsterbug"
+    "c2_m71"
    ],
    "real_vehicle": {
     "candidate": "VW Käfer auf Monstertruck-Fahrwerk",
@@ -145,9 +235,27 @@
    "tri_budget": "500–1.200",
    "prototype": false,
    "city_sources": [
-    "Q3",
-    "Q4"
-   ]
+    "Q8",
+    "Q3"
+   ],
+   "g24": {
+    "san_andreas": [
+     {
+      "model": 71,
+      "record": 25,
+      "vtype": 4,
+      "vtype_name": "Pkw",
+      "width": 48,
+      "height": 62,
+      "depth": 10,
+      "sprite_w": 48,
+      "sprite_h": 62,
+      "ndeltas": 12,
+      "convertible": 2,
+      "doors": 1
+     }
+    ]
+   }
   },
   {
    "id": "counthash",
@@ -164,7 +272,7 @@
    },
    "ingame_status": "fahrbar",
    "top_view_refs": [
-    "c1_counthash"
+    "c1_m2"
    ],
    "real_vehicle": {
     "candidate": "Lamborghini Countach (Name) / Lamborghini Diablo (Q5)",
@@ -179,9 +287,27 @@
    "tri_budget": "500–1.200",
    "prototype": false,
    "city_sources": [
-    "Q3",
-    "Q4"
-   ]
+    "Q8",
+    "Q3"
+   ],
+   "g24": {
+    "liberty_city": [
+     {
+      "model": 2,
+      "record": 2,
+      "vtype": 4,
+      "vtype_name": "Pkw",
+      "width": 36,
+      "height": 62,
+      "depth": 10,
+      "sprite_w": 64,
+      "sprite_h": 64,
+      "ndeltas": 11,
+      "convertible": 0,
+      "doors": 1
+     }
+    ]
+   }
   },
   {
    "id": "penetrator_lc",
@@ -198,7 +324,7 @@
    },
    "ingame_status": "fahrbar",
    "top_view_refs": [
-    "c1_penetrator"
+    "c1_m14"
    ],
    "real_vehicle": {
     "candidate": "Porsche 356 A (Q7) / 'Porka mit Dach' (Q6)",
@@ -208,14 +334,32 @@
      "Q7"
     ]
    },
-   "notes": "Andere Silhouette als SA/VC-Penetrator (IoU 0.88) → eigenes Modell.",
+   "notes": "Eigene Typ-ID und andere Silhouette als der SA/VC-Penetrator → eigenes Modell.",
    "damage_levels": "4",
    "tri_budget": "500–1.200",
    "prototype": false,
    "city_sources": [
-    "Q3",
-    "Q4"
-   ]
+    "Q8",
+    "Q3"
+   ],
+   "g24": {
+    "liberty_city": [
+     {
+      "model": 14,
+      "record": 24,
+      "vtype": 4,
+      "vtype_name": "Pkw",
+      "width": 28,
+      "height": 60,
+      "depth": 10,
+      "sprite_w": 62,
+      "sprite_h": 60,
+      "ndeltas": 11,
+      "convertible": 0,
+      "doors": 1
+     }
+    ]
+   }
   },
   {
    "id": "penetrator",
@@ -232,7 +376,8 @@
    },
    "ingame_status": "fahrbar",
    "top_view_refs": [
-    "c2_penetrator"
+    "c2_m74",
+    "c3_m74"
    ],
    "real_vehicle": {
     "candidate": "Porsche 911 / 930 Turbo (1978)",
@@ -247,9 +392,43 @@
    "tri_budget": "500–1.200",
    "prototype": false,
    "city_sources": [
-    "Q3",
-    "Q4"
-   ]
+    "Q8",
+    "Q3"
+   ],
+   "g24": {
+    "san_andreas": [
+     {
+      "model": 74,
+      "record": 37,
+      "vtype": 4,
+      "vtype_name": "Pkw",
+      "width": 34,
+      "height": 62,
+      "depth": 10,
+      "sprite_w": 54,
+      "sprite_h": 62,
+      "ndeltas": 11,
+      "convertible": 0,
+      "doors": 1
+     }
+    ],
+    "vice_city": [
+     {
+      "model": 74,
+      "record": 13,
+      "vtype": 4,
+      "vtype_name": "Pkw",
+      "width": 34,
+      "height": 62,
+      "depth": 10,
+      "sprite_w": 54,
+      "sprite_h": 62,
+      "ndeltas": 11,
+      "convertible": 0,
+      "doors": 1
+     }
+    ]
+   }
   },
   {
    "id": "itali",
@@ -266,7 +445,7 @@
    },
    "ingame_status": "fahrbar",
    "top_view_refs": [
-    "c1_itali"
+    "c1_m17"
    ],
    "real_vehicle": {
     "candidate": "Ferrari (Modell offen)",
@@ -280,9 +459,27 @@
    "tri_budget": "500–1.200",
    "prototype": false,
    "city_sources": [
-    "Q3",
-    "Q4"
-   ]
+    "Q8",
+    "Q3"
+   ],
+   "g24": {
+    "liberty_city": [
+     {
+      "model": 17,
+      "record": 12,
+      "vtype": 4,
+      "vtype_name": "Pkw",
+      "width": 28,
+      "height": 58,
+      "depth": 10,
+      "sprite_w": 54,
+      "sprite_h": 60,
+      "ndeltas": 11,
+      "convertible": 0,
+      "doors": 1
+     }
+    ]
+   }
   },
   {
    "id": "itali_gto",
@@ -299,7 +496,7 @@
    },
    "ingame_status": "fahrbar",
    "top_view_refs": [
-    "c2_italigto"
+    "c2_m66"
    ],
    "real_vehicle": {
     "candidate": "Ferrari 288 GTO",
@@ -313,9 +510,27 @@
    "tri_budget": "500–1.200",
    "prototype": false,
    "city_sources": [
-    "Q3",
-    "Q4"
-   ]
+    "Q8",
+    "Q3"
+   ],
+   "g24": {
+    "san_andreas": [
+     {
+      "model": 66,
+      "record": 23,
+      "vtype": 4,
+      "vtype_name": "Pkw",
+      "width": 32,
+      "height": 60,
+      "depth": 10,
+      "sprite_w": 64,
+      "sprite_h": 62,
+      "ndeltas": 11,
+      "convertible": 1,
+      "doors": 1
+     }
+    ]
+   }
   },
   {
    "id": "itali_gtb",
@@ -332,7 +547,7 @@
    },
    "ingame_status": "fahrbar",
    "top_view_refs": [
-    "c3_italigtb"
+    "c3_m82"
    ],
    "real_vehicle": {
     "candidate": "Ferrari 348 GTS (Q5) / Ferrari GTB (Q2)",
@@ -347,9 +562,27 @@
    "tri_budget": "500–1.200",
    "prototype": false,
    "city_sources": [
-    "Q3",
-    "Q4"
-   ]
+    "Q8",
+    "Q3"
+   ],
+   "g24": {
+    "vice_city": [
+     {
+      "model": 82,
+      "record": 23,
+      "vtype": 4,
+      "vtype_name": "Pkw",
+      "width": 36,
+      "height": 62,
+      "depth": 10,
+      "sprite_w": 62,
+      "sprite_h": 62,
+      "ndeltas": 11,
+      "convertible": 0,
+      "doors": 1
+     }
+    ]
+   }
   },
   {
    "id": "f19",
@@ -366,7 +599,7 @@
    },
    "ingame_status": "fahrbar",
    "top_view_refs": [
-    "c3_f19"
+    "c3_m77"
    ],
    "real_vehicle": {
     "candidate": "Ferrari F40",
@@ -380,9 +613,27 @@
    "tri_budget": "500–1.200",
    "prototype": false,
    "city_sources": [
-    "Q3",
-    "Q4"
-   ]
+    "Q8",
+    "Q3"
+   ],
+   "g24": {
+    "vice_city": [
+     {
+      "model": 77,
+      "record": 18,
+      "vtype": 4,
+      "vtype_name": "Pkw",
+      "width": 30,
+      "height": 64,
+      "depth": 10,
+      "sprite_w": 60,
+      "sprite_h": 64,
+      "ndeltas": 11,
+      "convertible": 0,
+      "doors": 1
+     }
+    ]
+   }
   },
   {
    "id": "mundano",
@@ -400,8 +651,9 @@
    },
    "ingame_status": "fahrbar",
    "top_view_refs": [
-    "c1_mundano",
-    "c2_mundano"
+    "c1_m18",
+    "c2_m54",
+    "c3_m54"
    ],
    "real_vehicle": {
     "candidate": "Ford Probe",
@@ -415,9 +667,59 @@
    "tri_budget": "500–1.200",
    "prototype": false,
    "city_sources": [
-    "Q3",
-    "Q4"
-   ]
+    "Q8",
+    "Q3"
+   ],
+   "g24": {
+    "liberty_city": [
+     {
+      "model": 18,
+      "record": 13,
+      "vtype": 4,
+      "vtype_name": "Pkw",
+      "width": 30,
+      "height": 62,
+      "depth": 10,
+      "sprite_w": 58,
+      "sprite_h": 62,
+      "ndeltas": 11,
+      "convertible": 0,
+      "doors": 1
+     }
+    ],
+    "san_andreas": [
+     {
+      "model": 54,
+      "record": 0,
+      "vtype": 4,
+      "vtype_name": "Pkw",
+      "width": 32,
+      "height": 62,
+      "depth": 10,
+      "sprite_w": 58,
+      "sprite_h": 62,
+      "ndeltas": 11,
+      "convertible": 0,
+      "doors": 1
+     }
+    ],
+    "vice_city": [
+     {
+      "model": 54,
+      "record": 15,
+      "vtype": 4,
+      "vtype_name": "Pkw",
+      "width": 32,
+      "height": 62,
+      "depth": 10,
+      "sprite_w": 58,
+      "sprite_h": 62,
+      "ndeltas": 11,
+      "convertible": 0,
+      "doors": 1
+     }
+    ]
+   }
   },
   {
    "id": "four_by_four",
@@ -434,8 +736,9 @@
    },
    "ingame_status": "fahrbar",
    "top_view_refs": [
-    "c1_4x4",
-    "c2_4x4"
+    "c1_m19",
+    "c2_m19",
+    "c3_m19"
    ],
    "real_vehicle": {
     "candidate": "Jeep Wrangler",
@@ -449,9 +752,59 @@
    "tri_budget": "500–1.200",
    "prototype": false,
    "city_sources": [
-    "Q3",
-    "Q4"
-   ]
+    "Q8",
+    "Q3"
+   ],
+   "g24": {
+    "liberty_city": [
+     {
+      "model": 19,
+      "record": 14,
+      "vtype": 4,
+      "vtype_name": "Pkw",
+      "width": 24,
+      "height": 58,
+      "depth": 10,
+      "sprite_w": 46,
+      "sprite_h": 62,
+      "ndeltas": 11,
+      "convertible": 1,
+      "doors": 1
+     }
+    ],
+    "san_andreas": [
+     {
+      "model": 19,
+      "record": 14,
+      "vtype": 4,
+      "vtype_name": "Pkw",
+      "width": 27,
+      "height": 60,
+      "depth": 10,
+      "sprite_w": 46,
+      "sprite_h": 62,
+      "ndeltas": 11,
+      "convertible": 1,
+      "doors": 1
+     }
+    ],
+    "vice_city": [
+     {
+      "model": 19,
+      "record": 24,
+      "vtype": 4,
+      "vtype_name": "Pkw",
+      "width": 24,
+      "height": 58,
+      "depth": 10,
+      "sprite_w": 46,
+      "sprite_h": 62,
+      "ndeltas": 11,
+      "convertible": 1,
+      "doors": 1
+     }
+    ]
+   }
   },
   {
    "id": "stallion",
@@ -468,7 +821,7 @@
    },
    "ingame_status": "fahrbar",
    "top_view_refs": [
-    "c1_stallion"
+    "c1_m21"
    ],
    "real_vehicle": {
     "candidate": "Ford Mustang",
@@ -482,9 +835,27 @@
    "tri_budget": "500–1.200",
    "prototype": false,
    "city_sources": [
-    "Q3",
-    "Q4"
-   ]
+    "Q8",
+    "Q3"
+   ],
+   "g24": {
+    "liberty_city": [
+     {
+      "model": 21,
+      "record": 16,
+      "vtype": 4,
+      "vtype_name": "Pkw",
+      "width": 32,
+      "height": 64,
+      "depth": 10,
+      "sprite_w": 56,
+      "sprite_h": 64,
+      "ndeltas": 11,
+      "convertible": 0,
+      "doors": 1
+     }
+    ]
+   }
   },
   {
    "id": "impaler",
@@ -502,7 +873,8 @@
    },
    "ingame_status": "fahrbar",
    "top_view_refs": [
-    "c1_impaler"
+    "c1_m25",
+    "c3_m87"
    ],
    "real_vehicle": {
     "candidate": "Chevrolet Impala",
@@ -516,9 +888,43 @@
    "tri_budget": "500–1.200",
    "prototype": false,
    "city_sources": [
-    "Q3",
-    "Q4"
-   ]
+    "Q8",
+    "Q3"
+   ],
+   "g24": {
+    "liberty_city": [
+     {
+      "model": 25,
+      "record": 18,
+      "vtype": 4,
+      "vtype_name": "Pkw",
+      "width": 30,
+      "height": 60,
+      "depth": 10,
+      "sprite_w": 54,
+      "sprite_h": 64,
+      "ndeltas": 11,
+      "convertible": 0,
+      "doors": 1
+     }
+    ],
+    "vice_city": [
+     {
+      "model": 87,
+      "record": 2,
+      "vtype": 4,
+      "vtype_name": "Pkw",
+      "width": 30,
+      "height": 64,
+      "depth": 10,
+      "sprite_w": 54,
+      "sprite_h": 64,
+      "ndeltas": 11,
+      "convertible": 1,
+      "doors": 1
+     }
+    ]
+   }
   },
   {
    "id": "jugular",
@@ -535,7 +941,8 @@
    },
    "ingame_status": "fahrbar",
    "top_view_refs": [
-    "c1_jugular"
+    "c1_m26",
+    "c3_m26"
    ],
    "real_vehicle": {
     "candidate": "Jaguar (Q2, Namenswortspiel) / Mercedes-Benz 300 SL 1954 (Q5)",
@@ -550,9 +957,43 @@
    "tri_budget": "500–1.200",
    "prototype": false,
    "city_sources": [
-    "Q3",
-    "Q4"
-   ]
+    "Q8",
+    "Q3"
+   ],
+   "g24": {
+    "liberty_city": [
+     {
+      "model": 26,
+      "record": 19,
+      "vtype": 4,
+      "vtype_name": "Pkw",
+      "width": 30,
+      "height": 62,
+      "depth": 10,
+      "sprite_w": 54,
+      "sprite_h": 64,
+      "ndeltas": 11,
+      "convertible": 0,
+      "doors": 1
+     }
+    ],
+    "vice_city": [
+     {
+      "model": 26,
+      "record": 27,
+      "vtype": 4,
+      "vtype_name": "Pkw",
+      "width": 30,
+      "height": 62,
+      "depth": 10,
+      "sprite_w": 54,
+      "sprite_h": 64,
+      "ndeltas": 11,
+      "convertible": 0,
+      "doors": 1
+     }
+    ]
+   }
   },
   {
    "id": "pickup_lc",
@@ -569,7 +1010,7 @@
    },
    "ingame_status": "fahrbar",
    "top_view_refs": [
-    "c1_pickup"
+    "c1_m27"
    ],
    "real_vehicle": {
     "candidate": "Chevrolet S-10",
@@ -578,14 +1019,32 @@
      "Q2"
     ]
    },
-   "notes": "Andere Silhouette als SA/VC (IoU 0.90) → eigenes Modell.",
+   "notes": "Eigene Typ-ID und andere Silhouette als der SA/VC-Pickup → eigenes Modell.",
    "damage_levels": "4",
    "tri_budget": "500–1.200",
    "prototype": false,
    "city_sources": [
-    "Q3",
-    "Q4"
-   ]
+    "Q8",
+    "Q3"
+   ],
+   "g24": {
+    "liberty_city": [
+     {
+      "model": 27,
+      "record": 20,
+      "vtype": 4,
+      "vtype_name": "Pkw",
+      "width": 28,
+      "height": 64,
+      "depth": 10,
+      "sprite_w": 44,
+      "sprite_h": 64,
+      "ndeltas": 11,
+      "convertible": 0,
+      "doors": 1
+     }
+    ]
+   }
   },
   {
    "id": "pickup",
@@ -602,7 +1061,8 @@
    },
    "ingame_status": "fahrbar",
    "top_view_refs": [
-    "c2_pickup"
+    "c2_m65",
+    "c3_m65"
    ],
    "real_vehicle": {
     "candidate": "Ford Ranger",
@@ -616,9 +1076,43 @@
    "tri_budget": "500–1.200",
    "prototype": false,
    "city_sources": [
-    "Q3",
-    "Q4"
-   ]
+    "Q8",
+    "Q3"
+   ],
+   "g24": {
+    "san_andreas": [
+     {
+      "model": 65,
+      "record": 22,
+      "vtype": 4,
+      "vtype_name": "Pkw",
+      "width": 38,
+      "height": 64,
+      "depth": 10,
+      "sprite_w": 50,
+      "sprite_h": 64,
+      "ndeltas": 11,
+      "convertible": 0,
+      "doors": 1
+     }
+    ],
+    "vice_city": [
+     {
+      "model": 65,
+      "record": 38,
+      "vtype": 4,
+      "vtype_name": "Pkw",
+      "width": 38,
+      "height": 64,
+      "depth": 10,
+      "sprite_w": 50,
+      "sprite_h": 64,
+      "ndeltas": 11,
+      "convertible": 0,
+      "doors": 1
+     }
+    ]
+   }
   },
   {
    "id": "porka_turbo",
@@ -635,7 +1129,7 @@
    },
    "ingame_status": "fahrbar",
    "top_view_refs": [
-    "c1_porkaturbo"
+    "c1_m28"
    ],
    "real_vehicle": {
     "candidate": "Porsche 911 Turbo",
@@ -649,9 +1143,27 @@
    "tri_budget": "500–1.200",
    "prototype": false,
    "city_sources": [
-    "Q3",
-    "Q4"
-   ]
+    "Q8",
+    "Q3"
+   ],
+   "g24": {
+    "liberty_city": [
+     {
+      "model": 28,
+      "record": 21,
+      "vtype": 4,
+      "vtype_name": "Pkw",
+      "width": 36,
+      "height": 62,
+      "depth": 10,
+      "sprite_w": 60,
+      "sprite_h": 62,
+      "ndeltas": 11,
+      "convertible": 1,
+      "doors": 1
+     }
+    ]
+   }
   },
   {
    "id": "porka",
@@ -668,7 +1180,8 @@
    },
    "ingame_status": "fahrbar",
    "top_view_refs": [
-    "c3_porka"
+    "c2_m62",
+    "c3_m62"
    ],
    "real_vehicle": {
     "candidate": "Porsche (Modell offen)",
@@ -682,9 +1195,43 @@
    "tri_budget": "500–1.200",
    "prototype": false,
    "city_sources": [
-    "Q3",
-    "Q4"
-   ]
+    "Q8",
+    "Q3"
+   ],
+   "g24": {
+    "san_andreas": [
+     {
+      "model": 62,
+      "record": 19,
+      "vtype": 4,
+      "vtype_name": "Pkw",
+      "width": 28,
+      "height": 60,
+      "depth": 10,
+      "sprite_w": 60,
+      "sprite_h": 64,
+      "ndeltas": 11,
+      "convertible": 1,
+      "doors": 1
+     }
+    ],
+    "vice_city": [
+     {
+      "model": 62,
+      "record": 37,
+      "vtype": 4,
+      "vtype_name": "Pkw",
+      "width": 28,
+      "height": 60,
+      "depth": 10,
+      "sprite_w": 60,
+      "sprite_h": 64,
+      "ndeltas": 11,
+      "convertible": 1,
+      "doors": 1
+     }
+    ]
+   }
   },
   {
    "id": "cossie",
@@ -701,7 +1248,8 @@
    },
    "ingame_status": "fahrbar",
    "top_view_refs": [
-    "c1_cossie"
+    "c1_m29",
+    "c3_m29"
    ],
    "real_vehicle": {
     "candidate": "Ford Escort RS Cosworth (Q6) / Chevrolet Camaro (Q2)",
@@ -716,9 +1264,43 @@
    "tri_budget": "500–1.200",
    "prototype": false,
    "city_sources": [
-    "Q3",
-    "Q4"
-   ]
+    "Q8",
+    "Q3"
+   ],
+   "g24": {
+    "liberty_city": [
+     {
+      "model": 29,
+      "record": 22,
+      "vtype": 4,
+      "vtype_name": "Pkw",
+      "width": 36,
+      "height": 64,
+      "depth": 10,
+      "sprite_w": 60,
+      "sprite_h": 64,
+      "ndeltas": 11,
+      "convertible": 0,
+      "doors": 1
+     }
+    ],
+    "vice_city": [
+     {
+      "model": 29,
+      "record": 36,
+      "vtype": 4,
+      "vtype_name": "Pkw",
+      "width": 36,
+      "height": 64,
+      "depth": 10,
+      "sprite_w": 60,
+      "sprite_h": 64,
+      "ndeltas": 11,
+      "convertible": 0,
+      "doors": 1
+     }
+    ]
+   }
   },
   {
    "id": "bulldog",
@@ -735,7 +1317,8 @@
    },
    "ingame_status": "fahrbar",
    "top_view_refs": [
-    "c1_bulldog"
+    "c1_m31",
+    "c2_m31"
    ],
    "real_vehicle": {
     "candidate": "Ford Escort (Q2) / Aston Martin DB7 (Q5)",
@@ -750,9 +1333,43 @@
    "tri_budget": "500–1.200",
    "prototype": false,
    "city_sources": [
-    "Q3",
-    "Q4"
-   ]
+    "Q8",
+    "Q3"
+   ],
+   "g24": {
+    "liberty_city": [
+     {
+      "model": 31,
+      "record": 23,
+      "vtype": 4,
+      "vtype_name": "Pkw",
+      "width": 34,
+      "height": 64,
+      "depth": 10,
+      "sprite_w": 62,
+      "sprite_h": 64,
+      "ndeltas": 11,
+      "convertible": 0,
+      "doors": 1
+     }
+    ],
+    "san_andreas": [
+     {
+      "model": 31,
+      "record": 27,
+      "vtype": 4,
+      "vtype_name": "Pkw",
+      "width": 34,
+      "height": 64,
+      "depth": 10,
+      "sprite_w": 62,
+      "sprite_h": 64,
+      "ndeltas": 11,
+      "convertible": 0,
+      "doors": 1
+     }
+    ]
+   }
   },
   {
    "id": "challenger",
@@ -769,7 +1386,7 @@
    },
    "ingame_status": "fahrbar",
    "top_view_refs": [
-    "c1_challenger"
+    "c1_m34"
    ],
    "real_vehicle": {
     "candidate": "Dodge Challenger",
@@ -781,9 +1398,27 @@
    "tri_budget": "500–1.200",
    "prototype": false,
    "city_sources": [
-    "Q3",
-    "Q4"
-   ]
+    "Q8",
+    "Q3"
+   ],
+   "g24": {
+    "liberty_city": [
+     {
+      "model": 34,
+      "record": 25,
+      "vtype": 4,
+      "vtype_name": "Pkw",
+      "width": 30,
+      "height": 64,
+      "depth": 10,
+      "sprite_w": 58,
+      "sprite_h": 64,
+      "ndeltas": 11,
+      "convertible": 0,
+      "doors": 1
+     }
+    ]
+   }
   },
   {
    "id": "limousine",
@@ -801,23 +1436,88 @@
    },
    "ingame_status": "fahrbar",
    "top_view_refs": [
-    "c1_limo",
-    "c2_limo",
-    "c3_limo"
+    "c1_m35",
+    "c2_m35",
+    "c2_m86",
+    "c3_m35"
    ],
    "real_vehicle": {
     "candidate": "Stretch-Lincoln Town Car / Cadillac (Typ)",
     "status": "vermutet",
     "sources": []
    },
-   "notes": "SA-Variante mit Drachen-Lackierung (Q2: 'dragon').",
+   "notes": "San Andreas hat zwei Limousinentypen (car35, car86) mit gleicher Silhouette; SA-Lackierung mit Drachenmotiv (Q2: 'dragon').",
    "damage_levels": "4",
    "tri_budget": "500–1.500",
    "prototype": false,
    "city_sources": [
-    "Q3",
-    "Q4"
-   ]
+    "Q8",
+    "Q3"
+   ],
+   "g24": {
+    "liberty_city": [
+     {
+      "model": 35,
+      "record": 26,
+      "vtype": 0,
+      "vtype_name": "Bus-Klasse (groß)",
+      "width": 34,
+      "height": 118,
+      "depth": 12,
+      "sprite_w": 64,
+      "sprite_h": 120,
+      "ndeltas": 15,
+      "convertible": 0,
+      "doors": 2
+     }
+    ],
+    "san_andreas": [
+     {
+      "model": 35,
+      "record": 26,
+      "vtype": 0,
+      "vtype_name": "Bus-Klasse (groß)",
+      "width": 34,
+      "height": 118,
+      "depth": 12,
+      "sprite_w": 64,
+      "sprite_h": 120,
+      "ndeltas": 15,
+      "convertible": 0,
+      "doors": 2
+     },
+     {
+      "model": 86,
+      "record": 35,
+      "vtype": 0,
+      "vtype_name": "Bus-Klasse (groß)",
+      "width": 34,
+      "height": 118,
+      "depth": 12,
+      "sprite_w": 64,
+      "sprite_h": 120,
+      "ndeltas": 15,
+      "convertible": 0,
+      "doors": 1
+     }
+    ],
+    "vice_city": [
+     {
+      "model": 35,
+      "record": 26,
+      "vtype": 0,
+      "vtype_name": "Bus-Klasse (groß)",
+      "width": 34,
+      "height": 118,
+      "depth": 12,
+      "sprite_w": 64,
+      "sprite_h": 120,
+      "ndeltas": 15,
+      "convertible": 0,
+      "doors": 2
+     }
+    ]
+   }
   },
   {
    "id": "portsmouth",
@@ -834,7 +1534,8 @@
    },
    "ingame_status": "fahrbar",
    "top_view_refs": [
-    "c1_portsmouth"
+    "c1_m58",
+    "c2_m58"
    ],
    "real_vehicle": {
     "candidate": "Ford Crown Victoria (Q2); Name verweist auf Plymouth",
@@ -848,9 +1549,43 @@
    "tri_budget": "500–1.200",
    "prototype": true,
    "city_sources": [
-    "Q3",
-    "Q4"
-   ]
+    "Q8",
+    "Q3"
+   ],
+   "g24": {
+    "liberty_city": [
+     {
+      "model": 58,
+      "record": 35,
+      "vtype": 4,
+      "vtype_name": "Pkw",
+      "width": 32,
+      "height": 64,
+      "depth": 10,
+      "sprite_w": 64,
+      "sprite_h": 64,
+      "ndeltas": 15,
+      "convertible": 0,
+      "doors": 2
+     }
+    ],
+    "san_andreas": [
+     {
+      "model": 58,
+      "record": 16,
+      "vtype": 4,
+      "vtype_name": "Pkw",
+      "width": 32,
+      "height": 64,
+      "depth": 10,
+      "sprite_w": 52,
+      "sprite_h": 64,
+      "ndeltas": 11,
+      "convertible": 0,
+      "doors": 2
+     }
+    ]
+   }
   },
   {
    "id": "regal",
@@ -867,7 +1602,9 @@
    },
    "ingame_status": "fahrbar",
    "top_view_refs": [
-    "c1_regal"
+    "c1_m70",
+    "c2_m70",
+    "c3_m70"
    ],
    "real_vehicle": {
     "candidate": "Buick LeSabre (Q2) / Buick Regal (Name)",
@@ -881,9 +1618,59 @@
    "tri_budget": "500–1.200",
    "prototype": false,
    "city_sources": [
-    "Q3",
-    "Q4"
-   ]
+    "Q8",
+    "Q3"
+   ],
+   "g24": {
+    "liberty_city": [
+     {
+      "model": 70,
+      "record": 15,
+      "vtype": 4,
+      "vtype_name": "Pkw",
+      "width": 30,
+      "height": 64,
+      "depth": 10,
+      "sprite_w": 54,
+      "sprite_h": 64,
+      "ndeltas": 15,
+      "convertible": 0,
+      "doors": 2
+     }
+    ],
+    "san_andreas": [
+     {
+      "model": 70,
+      "record": 24,
+      "vtype": 4,
+      "vtype_name": "Pkw",
+      "width": 30,
+      "height": 64,
+      "depth": 10,
+      "sprite_w": 54,
+      "sprite_h": 64,
+      "ndeltas": 15,
+      "convertible": 0,
+      "doors": 2
+     }
+    ],
+    "vice_city": [
+     {
+      "model": 70,
+      "record": 0,
+      "vtype": 4,
+      "vtype_name": "Pkw",
+      "width": 30,
+      "height": 64,
+      "depth": 10,
+      "sprite_w": 54,
+      "sprite_h": 64,
+      "ndeltas": 15,
+      "convertible": 0,
+      "doors": 2
+     }
+    ]
+   }
   },
   {
    "id": "thunderhead",
@@ -900,7 +1687,8 @@
    },
    "ingame_status": "fahrbar",
    "top_view_refs": [
-    "c1_thunderhead"
+    "c1_m72",
+    "c3_m72"
    ],
    "real_vehicle": {
     "candidate": "Ford Thunderbird",
@@ -914,9 +1702,43 @@
    "tri_budget": "500–1.200",
    "prototype": false,
    "city_sources": [
-    "Q3",
-    "Q4"
-   ]
+    "Q8",
+    "Q3"
+   ],
+   "g24": {
+    "liberty_city": [
+     {
+      "model": 72,
+      "record": 7,
+      "vtype": 4,
+      "vtype_name": "Pkw",
+      "width": 30,
+      "height": 60,
+      "depth": 10,
+      "sprite_w": 52,
+      "sprite_h": 60,
+      "ndeltas": 11,
+      "convertible": 1,
+      "doors": 1
+     }
+    ],
+    "vice_city": [
+     {
+      "model": 72,
+      "record": 11,
+      "vtype": 4,
+      "vtype_name": "Pkw",
+      "width": 30,
+      "height": 60,
+      "depth": 10,
+      "sprite_w": 52,
+      "sprite_h": 60,
+      "ndeltas": 11,
+      "convertible": 1,
+      "doors": 1
+     }
+    ]
+   }
   },
   {
    "id": "stinger",
@@ -933,7 +1755,9 @@
    },
    "ingame_status": "fahrbar",
    "top_view_refs": [
-    "c1_stinger"
+    "c1_m76",
+    "c2_m76",
+    "c3_m76"
    ],
    "real_vehicle": {
     "candidate": "Chevrolet Corvette C3 Stingray",
@@ -947,9 +1771,59 @@
    "tri_budget": "500–1.200",
    "prototype": false,
    "city_sources": [
-    "Q3",
-    "Q4"
-   ]
+    "Q8",
+    "Q3"
+   ],
+   "g24": {
+    "liberty_city": [
+     {
+      "model": 76,
+      "record": 27,
+      "vtype": 4,
+      "vtype_name": "Pkw",
+      "width": 34,
+      "height": 64,
+      "depth": 10,
+      "sprite_w": 58,
+      "sprite_h": 64,
+      "ndeltas": 11,
+      "convertible": 0,
+      "doors": 1
+     }
+    ],
+    "san_andreas": [
+     {
+      "model": 76,
+      "record": 15,
+      "vtype": 4,
+      "vtype_name": "Pkw",
+      "width": 34,
+      "height": 64,
+      "depth": 10,
+      "sprite_w": 58,
+      "sprite_h": 64,
+      "ndeltas": 11,
+      "convertible": 0,
+      "doors": 1
+     }
+    ],
+    "vice_city": [
+     {
+      "model": 76,
+      "record": 16,
+      "vtype": 4,
+      "vtype_name": "Pkw",
+      "width": 34,
+      "height": 64,
+      "depth": 10,
+      "sprite_w": 58,
+      "sprite_h": 64,
+      "ndeltas": 11,
+      "convertible": 0,
+      "doors": 1
+     }
+    ]
+   }
   },
   {
    "id": "stinger_z29",
@@ -966,7 +1840,8 @@
    },
    "ingame_status": "fahrbar",
    "top_view_refs": [
-    "c2_stingerz29"
+    "c2_m79",
+    "c3_m79"
    ],
    "real_vehicle": {
     "candidate": "Corvette (Q2: 'Vette Z29') / Chevrolet Camaro Z28 (Namensanklang)",
@@ -980,9 +1855,43 @@
    "tri_budget": "500–1.200",
    "prototype": false,
    "city_sources": [
-    "Q3",
-    "Q4"
-   ]
+    "Q8",
+    "Q3"
+   ],
+   "g24": {
+    "san_andreas": [
+     {
+      "model": 79,
+      "record": 38,
+      "vtype": 4,
+      "vtype_name": "Pkw",
+      "width": 32,
+      "height": 64,
+      "depth": 10,
+      "sprite_w": 56,
+      "sprite_h": 64,
+      "ndeltas": 11,
+      "convertible": 1,
+      "doors": 1
+     }
+    ],
+    "vice_city": [
+     {
+      "model": 79,
+      "record": 20,
+      "vtype": 4,
+      "vtype_name": "Pkw",
+      "width": 32,
+      "height": 64,
+      "depth": 10,
+      "sprite_w": 56,
+      "sprite_h": 64,
+      "ndeltas": 11,
+      "convertible": 1,
+      "doors": 1
+     }
+    ]
+   }
   },
   {
    "id": "classic",
@@ -999,7 +1908,8 @@
    },
    "ingame_status": "fahrbar",
    "top_view_refs": [
-    "c1_classic"
+    "c1_m80",
+    "c3_m80"
    ],
    "real_vehicle": {
     "candidate": "Rolls-Royce",
@@ -1013,9 +1923,43 @@
    "tri_budget": "500–1.200",
    "prototype": false,
    "city_sources": [
-    "Q3",
-    "Q4"
-   ]
+    "Q8",
+    "Q3"
+   ],
+   "g24": {
+    "liberty_city": [
+     {
+      "model": 80,
+      "record": 11,
+      "vtype": 4,
+      "vtype_name": "Pkw",
+      "width": 30,
+      "height": 60,
+      "depth": 10,
+      "sprite_w": 54,
+      "sprite_h": 62,
+      "ndeltas": 11,
+      "convertible": 1,
+      "doors": 1
+     }
+    ],
+    "vice_city": [
+     {
+      "model": 80,
+      "record": 21,
+      "vtype": 4,
+      "vtype_name": "Pkw",
+      "width": 34,
+      "height": 62,
+      "depth": 10,
+      "sprite_w": 54,
+      "sprite_h": 62,
+      "ndeltas": 11,
+      "convertible": 1,
+      "doors": 1
+     }
+    ]
+   }
   },
   {
    "id": "mamba",
@@ -1032,7 +1976,7 @@
    },
    "ingame_status": "fahrbar",
    "top_view_refs": [
-    "c2_mamba"
+    "c2_m55"
    ],
    "real_vehicle": {
     "candidate": "Ford Taurus",
@@ -1046,9 +1990,27 @@
    "tri_budget": "500–1.200",
    "prototype": false,
    "city_sources": [
-    "Q3",
-    "Q4"
-   ]
+    "Q8",
+    "Q3"
+   ],
+   "g24": {
+    "san_andreas": [
+     {
+      "model": 55,
+      "record": 13,
+      "vtype": 4,
+      "vtype_name": "Pkw",
+      "width": 32,
+      "height": 64,
+      "depth": 10,
+      "sprite_w": 52,
+      "sprite_h": 64,
+      "ndeltas": 11,
+      "convertible": 1,
+      "doors": 1
+     }
+    ]
+   }
   },
   {
    "id": "speeder",
@@ -1065,7 +2027,7 @@
    },
    "ingame_status": "fahrbar",
    "top_view_refs": [
-    "c2_speeder"
+    "c2_m61"
    ],
    "real_vehicle": {
     "candidate": "offen (Hypothese: Porsche 356 Speedster)",
@@ -1077,9 +2039,27 @@
    "tri_budget": "500–1.200",
    "prototype": false,
    "city_sources": [
-    "Q3",
-    "Q4"
-   ]
+    "Q8",
+    "Q3"
+   ],
+   "g24": {
+    "san_andreas": [
+     {
+      "model": 61,
+      "record": 18,
+      "vtype": 4,
+      "vtype_name": "Pkw",
+      "width": 32,
+      "height": 60,
+      "depth": 10,
+      "sprite_w": 50,
+      "sprite_h": 60,
+      "ndeltas": 11,
+      "convertible": 1,
+      "doors": 1
+     }
+    ]
+   }
   },
   {
    "id": "flamer",
@@ -1096,7 +2076,7 @@
    },
    "ingame_status": "fahrbar",
    "top_view_refs": [
-    "c2_flamer"
+    "c2_m63"
    ],
    "real_vehicle": {
     "candidate": "offen",
@@ -1108,9 +2088,27 @@
    "tri_budget": "500–1.200",
    "prototype": false,
    "city_sources": [
-    "Q3",
-    "Q4"
-   ]
+    "Q8",
+    "Q3"
+   ],
+   "g24": {
+    "san_andreas": [
+     {
+      "model": 63,
+      "record": 20,
+      "vtype": 4,
+      "vtype_name": "Pkw",
+      "width": 30,
+      "height": 64,
+      "depth": 10,
+      "sprite_w": 50,
+      "sprite_h": 64,
+      "ndeltas": 11,
+      "convertible": 0,
+      "doors": 1
+     }
+    ]
+   }
   },
   {
    "id": "vulture",
@@ -1127,7 +2125,7 @@
    },
    "ingame_status": "fahrbar",
    "top_view_refs": [
-    "c2_vulture"
+    "c2_m64"
    ],
    "real_vehicle": {
     "candidate": "Ford Fairlane 1968",
@@ -1141,9 +2139,27 @@
    "tri_budget": "500–1.200",
    "prototype": false,
    "city_sources": [
-    "Q3",
-    "Q4"
-   ]
+    "Q8",
+    "Q3"
+   ],
+   "g24": {
+    "san_andreas": [
+     {
+      "model": 64,
+      "record": 21,
+      "vtype": 4,
+      "vtype_name": "Pkw",
+      "width": 28,
+      "height": 64,
+      "depth": 10,
+      "sprite_w": 50,
+      "sprite_h": 64,
+      "ndeltas": 11,
+      "convertible": 0,
+      "doors": 2
+     }
+    ]
+   }
   },
   {
    "id": "roadster",
@@ -1159,20 +2175,40 @@
     "vice_city": ""
    },
    "ingame_status": "fahrbar",
-   "top_view_refs": [],
+   "top_view_refs": [
+    "c2_m50"
+   ],
    "real_vehicle": {
     "candidate": "offen",
     "status": "offen",
     "sources": []
    },
-   "notes": "Keine Draufsicht in Q3 – Sprite muss aus STYLE002.G24 entnommen werden.",
+   "notes": "Cabrio-Flag in den Stildaten (Q8).",
    "damage_levels": "4",
    "tri_budget": "500–1.200",
    "prototype": false,
    "city_sources": [
-    "Q3",
-    "Q4"
-   ]
+    "Q8",
+    "Q3"
+   ],
+   "g24": {
+    "san_andreas": [
+     {
+      "model": 50,
+      "record": 2,
+      "vtype": 4,
+      "vtype_name": "Pkw",
+      "width": 36,
+      "height": 64,
+      "depth": 10,
+      "sprite_w": 58,
+      "sprite_h": 64,
+      "ndeltas": 11,
+      "convertible": 1,
+      "doors": 1
+     }
+    ]
+   }
   },
   {
    "id": "love_wagon",
@@ -1189,7 +2225,7 @@
    },
    "ingame_status": "fahrbar (Spezial)",
    "top_view_refs": [
-    "c2_lovewagon"
+    "c2_m51"
    ],
    "real_vehicle": {
     "candidate": "Volkswagen Typ 2 (Bulli)",
@@ -1201,9 +2237,27 @@
    "tri_budget": "300–1.000",
    "prototype": false,
    "city_sources": [
-    "Q3",
-    "Q4"
-   ]
+    "Q8",
+    "Q3"
+   ],
+   "g24": {
+    "san_andreas": [
+     {
+      "model": 51,
+      "record": 11,
+      "vtype": 4,
+      "vtype_name": "Pkw",
+      "width": 34,
+      "height": 64,
+      "depth": 10,
+      "sprite_w": 44,
+      "sprite_h": 64,
+      "ndeltas": 11,
+      "convertible": 0,
+      "doors": 1
+     }
+    ]
+   }
   },
   {
    "id": "panther",
@@ -1216,10 +2270,12 @@
    "cities": {
     "liberty_city": "",
     "san_andreas": "",
-    "vice_city": "?"
+    "vice_city": "T"
    },
-   "ingame_status": "unklar",
-   "top_view_refs": [],
+   "ingame_status": "fahrbar",
+   "top_view_refs": [
+    "c3_m73"
+   ],
    "real_vehicle": {
     "candidate": "Jaguar XK",
     "status": "vermutet",
@@ -1227,13 +2283,31 @@
      "Q6"
     ]
    },
-   "notes": "Fahrzeugtyp in STYLE003 (Q4), aber nicht in Q3-Verkehrsliste; keine Draufsicht in Q3.",
+   "notes": "Fahrzeugtyp im Vice-City-Stil (Q8, Cabrio-Flag), aber nicht in der Q3-Verkehrsliste.",
    "damage_levels": "4",
    "tri_budget": "500–1.200",
    "prototype": false,
    "city_sources": [
-    "Q4"
-   ]
+    "Q8"
+   ],
+   "g24": {
+    "vice_city": [
+     {
+      "model": 73,
+      "record": 12,
+      "vtype": 4,
+      "vtype_name": "Pkw",
+      "width": 32,
+      "height": 62,
+      "depth": 10,
+      "sprite_w": 50,
+      "sprite_h": 62,
+      "ndeltas": 11,
+      "convertible": 1,
+      "doors": 1
+     }
+    ]
+   }
   },
   {
    "id": "lebonham",
@@ -1250,7 +2324,7 @@
    },
    "ingame_status": "fahrbar",
    "top_view_refs": [
-    "c3_lebonham"
+    "c3_m75"
    ],
    "real_vehicle": {
     "candidate": "Chrysler LeBaron",
@@ -1264,9 +2338,27 @@
    "tri_budget": "500–1.200",
    "prototype": false,
    "city_sources": [
-    "Q3",
-    "Q4"
-   ]
+    "Q8",
+    "Q3"
+   ],
+   "g24": {
+    "vice_city": [
+     {
+      "model": 75,
+      "record": 14,
+      "vtype": 4,
+      "vtype_name": "Pkw",
+      "width": 32,
+      "height": 64,
+      "depth": 10,
+      "sprite_w": 56,
+      "sprite_h": 64,
+      "ndeltas": 11,
+      "convertible": 0,
+      "doors": 1
+     }
+    ]
+   }
   },
   {
    "id": "brigham",
@@ -1283,7 +2375,7 @@
    },
    "ingame_status": "fahrbar",
    "top_view_refs": [
-    "c3_brigham"
+    "c3_m78"
    ],
    "real_vehicle": {
     "candidate": "Cadillac Brougham",
@@ -1297,9 +2389,27 @@
    "tri_budget": "500–1.200",
    "prototype": false,
    "city_sources": [
-    "Q3",
-    "Q4"
-   ]
+    "Q8",
+    "Q3"
+   ],
+   "g24": {
+    "vice_city": [
+     {
+      "model": 78,
+      "record": 19,
+      "vtype": 4,
+      "vtype_name": "Pkw",
+      "width": 40,
+      "height": 64,
+      "depth": 10,
+      "sprite_w": 54,
+      "sprite_h": 64,
+      "ndeltas": 15,
+      "convertible": 0,
+      "doors": 2
+     }
+    ]
+   }
   },
   {
    "id": "twentynine_special",
@@ -1316,7 +2426,7 @@
    },
    "ingame_status": "fahrbar",
    "top_view_refs": [
-    "c3_29special"
+    "c3_m81"
    ],
    "real_vehicle": {
     "candidate": "Bugatti Type 50 (1931)",
@@ -1330,9 +2440,27 @@
    "tri_budget": "500–1.200",
    "prototype": false,
    "city_sources": [
-    "Q3",
-    "Q4"
-   ]
+    "Q8",
+    "Q3"
+   ],
+   "g24": {
+    "vice_city": [
+     {
+      "model": 81,
+      "record": 22,
+      "vtype": 4,
+      "vtype_name": "Pkw",
+      "width": 32,
+      "height": 64,
+      "depth": 10,
+      "sprite_w": 56,
+      "sprite_h": 64,
+      "ndeltas": 11,
+      "convertible": 0,
+      "doors": 1
+     }
+    ]
+   }
   },
   {
    "id": "hotrod",
@@ -1349,7 +2477,7 @@
    },
    "ingame_status": "fahrbar",
    "top_view_refs": [
-    "c3_hotrod"
+    "c3_m83"
    ],
    "real_vehicle": {
     "candidate": "Ford-Hot-Rod der 1930er (Typ)",
@@ -1361,9 +2489,27 @@
    "tri_budget": "500–1.200",
    "prototype": false,
    "city_sources": [
-    "Q3",
-    "Q4"
-   ]
+    "Q8",
+    "Q3"
+   ],
+   "g24": {
+    "vice_city": [
+     {
+      "model": 83,
+      "record": 25,
+      "vtype": 4,
+      "vtype_name": "Pkw",
+      "width": 30,
+      "height": 64,
+      "depth": 10,
+      "sprite_w": 46,
+      "sprite_h": 64,
+      "ndeltas": 11,
+      "convertible": 0,
+      "doors": 1
+     }
+    ]
+   }
   },
   {
    "id": "taxi",
@@ -1380,23 +2526,73 @@
    },
    "ingame_status": "fahrbar",
    "top_view_refs": [
-    "c1_taxi",
-    "c2_taxi",
-    "c3_taxi"
+    "c1_m22",
+    "c2_m22",
+    "c3_m22"
    ],
    "real_vehicle": {
     "candidate": "generische US-Limousine",
     "status": "offen",
     "sources": []
    },
-   "notes": "Häufigstes Fahrzeug in LC (20 %). Stadtspezifische Lackierungen (IoU 0.95–0.97).",
+   "notes": "Häufigstes Fahrzeug in LC (20 %). Silhouette in allen Städten zu 95–97 % gleich, Front, Haube und Dachschild unterscheiden sich → Karosserievarianten je Stadt im selben Modell.",
    "damage_levels": "4",
    "tri_budget": "500–1.200",
    "prototype": false,
    "city_sources": [
-    "Q3",
-    "Q4"
-   ]
+    "Q8",
+    "Q3"
+   ],
+   "g24": {
+    "liberty_city": [
+     {
+      "model": 22,
+      "record": 17,
+      "vtype": 4,
+      "vtype_name": "Pkw",
+      "width": 30,
+      "height": 64,
+      "depth": 10,
+      "sprite_w": 52,
+      "sprite_h": 64,
+      "ndeltas": 15,
+      "convertible": 0,
+      "doors": 2
+     }
+    ],
+    "san_andreas": [
+     {
+      "model": 22,
+      "record": 17,
+      "vtype": 4,
+      "vtype_name": "Pkw",
+      "width": 30,
+      "height": 64,
+      "depth": 10,
+      "sprite_w": 56,
+      "sprite_h": 64,
+      "ndeltas": 15,
+      "convertible": 0,
+      "doors": 2
+     }
+    ],
+    "vice_city": [
+     {
+      "model": 22,
+      "record": 17,
+      "vtype": 4,
+      "vtype_name": "Pkw",
+      "width": 30,
+      "height": 64,
+      "depth": 10,
+      "sprite_w": 54,
+      "sprite_h": 64,
+      "ndeltas": 15,
+      "convertible": 0,
+      "doors": 2
+     }
+    ]
+   }
   },
   {
    "id": "model_car",
@@ -1413,8 +2609,9 @@
    },
    "ingame_status": "Mission",
    "top_view_refs": [
-    "c2_rc_car",
-    "c3_rc_car"
+    "c1_m47",
+    "c2_m47",
+    "c3_m47"
    ],
    "real_vehicle": {
     "candidate": "Ferngesteuertes Modellauto",
@@ -1428,9 +2625,59 @@
    "tri_budget": "200–500",
    "prototype": false,
    "city_sources": [
-    "Q3",
-    "Q4"
-   ]
+    "Q8",
+    "Q3"
+   ],
+   "g24": {
+    "liberty_city": [
+     {
+      "model": 47,
+      "record": 34,
+      "vtype": 4,
+      "vtype_name": "Pkw",
+      "width": 29,
+      "height": 30,
+      "depth": 1,
+      "sprite_w": 22,
+      "sprite_h": 32,
+      "ndeltas": 6,
+      "convertible": 0,
+      "doors": 0
+     }
+    ],
+    "san_andreas": [
+     {
+      "model": 47,
+      "record": 34,
+      "vtype": 4,
+      "vtype_name": "Pkw",
+      "width": 29,
+      "height": 30,
+      "depth": 1,
+      "sprite_w": 22,
+      "sprite_h": 32,
+      "ndeltas": 6,
+      "convertible": 0,
+      "doors": 0
+     }
+    ],
+    "vice_city": [
+     {
+      "model": 47,
+      "record": 34,
+      "vtype": 4,
+      "vtype_name": "Pkw",
+      "width": 29,
+      "height": 30,
+      "depth": 1,
+      "sprite_w": 22,
+      "sprite_h": 32,
+      "ndeltas": 6,
+      "convertible": 0,
+      "doors": 0
+     }
+    ]
+   }
   },
   {
    "id": "bike",
@@ -1447,7 +2694,9 @@
    },
    "ingame_status": "fahrbar",
    "top_view_refs": [
-    "c1_bike"
+    "c1_m3",
+    "c2_m3",
+    "c3_m3"
    ],
    "real_vehicle": {
     "candidate": "Harley-Davidson",
@@ -1456,14 +2705,64 @@
      "Q2"
     ]
    },
-   "notes": "Missionen mit Motorrad (Q1 [1021], [3016]). 13 Neigungsstufen-Sprites im Original.",
+   "notes": "Missionen mit Motorrad (Q1 [1021], [3016]–[3027]). 13 Neigungsstufen-Sprites im Original.",
    "damage_levels": "4",
    "tri_budget": "300–800",
    "prototype": false,
    "city_sources": [
-    "Q3",
-    "Q4"
-   ]
+    "Q8",
+    "Q3"
+   ],
+   "g24": {
+    "liberty_city": [
+     {
+      "model": 3,
+      "record": 3,
+      "vtype": 3,
+      "vtype_name": "Motorrad",
+      "width": 16,
+      "height": 38,
+      "depth": 14,
+      "sprite_w": 20,
+      "sprite_h": 38,
+      "ndeltas": 0,
+      "convertible": 0,
+      "doors": 1
+     }
+    ],
+    "san_andreas": [
+     {
+      "model": 3,
+      "record": 3,
+      "vtype": 3,
+      "vtype_name": "Motorrad",
+      "width": 16,
+      "height": 38,
+      "depth": 14,
+      "sprite_w": 20,
+      "sprite_h": 38,
+      "ndeltas": 0,
+      "convertible": 0,
+      "doors": 1
+     }
+    ],
+    "vice_city": [
+     {
+      "model": 3,
+      "record": 3,
+      "vtype": 3,
+      "vtype_name": "Motorrad",
+      "width": 16,
+      "height": 38,
+      "depth": 14,
+      "sprite_w": 20,
+      "sprite_h": 38,
+      "ndeltas": 0,
+      "convertible": 0,
+      "doors": 1
+     }
+    ]
+   }
   },
   {
    "id": "superbike",
@@ -1475,11 +2774,15 @@
    "category": "Motorrad (Sportmaschine)",
    "cities": {
     "liberty_city": "T",
-    "san_andreas": "?",
-    "vice_city": "?"
+    "san_andreas": "T",
+    "vice_city": "T"
    },
    "ingame_status": "fahrbar",
-   "top_view_refs": [],
+   "top_view_refs": [
+    "c1_m41",
+    "c2_m41",
+    "c3_m41"
+   ],
    "real_vehicle": {
     "candidate": "Kawasaki Ninja",
     "status": "vermutet",
@@ -1487,13 +2790,64 @@
      "Q2"
     ]
    },
-   "notes": "Q2: geparkt auf Law Island (LC); in SA-Demo verfügbar. Keine Draufsicht in Q3.",
+   "notes": "In allen drei Stilen (Q8). Q2: geparkt auf Law Island (LC). 13 Neigungsstufen-Sprites wie beim Bike.",
    "damage_levels": "4",
    "tri_budget": "300–800",
    "prototype": false,
    "city_sources": [
+    "Q8",
     "Q2"
-   ]
+   ],
+   "g24": {
+    "liberty_city": [
+     {
+      "model": 41,
+      "record": 29,
+      "vtype": 3,
+      "vtype_name": "Motorrad",
+      "width": 15,
+      "height": 43,
+      "depth": 14,
+      "sprite_w": 14,
+      "sprite_h": 42,
+      "ndeltas": 0,
+      "convertible": 0,
+      "doors": 1
+     }
+    ],
+    "san_andreas": [
+     {
+      "model": 41,
+      "record": 29,
+      "vtype": 3,
+      "vtype_name": "Motorrad",
+      "width": 15,
+      "height": 43,
+      "depth": 14,
+      "sprite_w": 14,
+      "sprite_h": 42,
+      "ndeltas": 0,
+      "convertible": 0,
+      "doors": 1
+     }
+    ],
+    "vice_city": [
+     {
+      "model": 41,
+      "record": 29,
+      "vtype": 3,
+      "vtype_name": "Motorrad",
+      "width": 15,
+      "height": 43,
+      "depth": 14,
+      "sprite_w": 14,
+      "sprite_h": 42,
+      "ndeltas": 0,
+      "convertible": 0,
+      "doors": 1
+     }
+    ]
+   }
   },
   {
    "id": "tv_van",
@@ -1510,9 +2864,9 @@
    },
    "ingame_status": "fahrbar",
    "top_view_refs": [
-    "c1_tvvan",
-    "c2_tvvan",
-    "c3_tvvan"
+    "c1_m45",
+    "c2_m45",
+    "c3_m45"
    ],
    "real_vehicle": {
     "candidate": "generischer Kastenwagen mit Satellitenschüssel",
@@ -1524,9 +2878,59 @@
    "tri_budget": "500–1.500",
    "prototype": false,
    "city_sources": [
-    "Q3",
-    "Q4"
-   ]
+    "Q8",
+    "Q3"
+   ],
+   "g24": {
+    "liberty_city": [
+     {
+      "model": 45,
+      "record": 37,
+      "vtype": 4,
+      "vtype_name": "Pkw",
+      "width": 32,
+      "height": 64,
+      "depth": 24,
+      "sprite_w": 52,
+      "sprite_h": 64,
+      "ndeltas": 11,
+      "convertible": 0,
+      "doors": 1
+     }
+    ],
+    "san_andreas": [
+     {
+      "model": 45,
+      "record": 39,
+      "vtype": 4,
+      "vtype_name": "Pkw",
+      "width": 32,
+      "height": 64,
+      "depth": 24,
+      "sprite_w": 52,
+      "sprite_h": 64,
+      "ndeltas": 11,
+      "convertible": 0,
+      "doors": 1
+     }
+    ],
+    "vice_city": [
+     {
+      "model": 45,
+      "record": 39,
+      "vtype": 4,
+      "vtype_name": "Pkw",
+      "width": 32,
+      "height": 64,
+      "depth": 24,
+      "sprite_w": 52,
+      "sprite_h": 64,
+      "ndeltas": 11,
+      "convertible": 0,
+      "doors": 1
+     }
+    ]
+   }
   },
   {
    "id": "transit_van",
@@ -1543,21 +2947,73 @@
    },
    "ingame_status": "fahrbar",
    "top_view_refs": [
-    "c2_van"
+    "c1_m46",
+    "c2_m46",
+    "c3_m46"
    ],
    "real_vehicle": {
     "candidate": "Ford Transit / Ford E-Series (Namensanklang)",
     "status": "vermutet",
     "sources": []
    },
-   "notes": "Draufsicht nur für SA in Q3.",
+   "notes": "",
    "damage_levels": "4",
    "tri_budget": "500–1.500",
    "prototype": false,
    "city_sources": [
-    "Q3",
-    "Q4"
-   ]
+    "Q8",
+    "Q3"
+   ],
+   "g24": {
+    "liberty_city": [
+     {
+      "model": 46,
+      "record": 33,
+      "vtype": 4,
+      "vtype_name": "Pkw",
+      "width": 36,
+      "height": 64,
+      "depth": 24,
+      "sprite_w": 58,
+      "sprite_h": 72,
+      "ndeltas": 11,
+      "convertible": 0,
+      "doors": 2
+     }
+    ],
+    "san_andreas": [
+     {
+      "model": 46,
+      "record": 33,
+      "vtype": 4,
+      "vtype_name": "Pkw",
+      "width": 36,
+      "height": 64,
+      "depth": 24,
+      "sprite_w": 58,
+      "sprite_h": 72,
+      "ndeltas": 11,
+      "convertible": 0,
+      "doors": 2
+     }
+    ],
+    "vice_city": [
+     {
+      "model": 46,
+      "record": 33,
+      "vtype": 4,
+      "vtype_name": "Pkw",
+      "width": 36,
+      "height": 70,
+      "depth": 24,
+      "sprite_w": 58,
+      "sprite_h": 72,
+      "ndeltas": 11,
+      "convertible": 0,
+      "doors": 2
+     }
+    ]
+   }
   },
   {
    "id": "repair_van",
@@ -1574,7 +3030,9 @@
    },
    "ingame_status": "fahrbar",
    "top_view_refs": [
-    "c1_repairvan"
+    "c1_m6",
+    "c2_m6",
+    "c3_m6"
    ],
    "real_vehicle": {
     "candidate": "generischer Kastenwagen",
@@ -1586,9 +3044,59 @@
    "tri_budget": "500–1.500",
    "prototype": false,
    "city_sources": [
-    "Q3",
-    "Q4"
-   ]
+    "Q8",
+    "Q3"
+   ],
+   "g24": {
+    "liberty_city": [
+     {
+      "model": 6,
+      "record": 6,
+      "vtype": 4,
+      "vtype_name": "Pkw",
+      "width": 32,
+      "height": 64,
+      "depth": 24,
+      "sprite_w": 48,
+      "sprite_h": 64,
+      "ndeltas": 11,
+      "convertible": 0,
+      "doors": 1
+     }
+    ],
+    "san_andreas": [
+     {
+      "model": 6,
+      "record": 6,
+      "vtype": 4,
+      "vtype_name": "Pkw",
+      "width": 32,
+      "height": 64,
+      "depth": 24,
+      "sprite_w": 48,
+      "sprite_h": 64,
+      "ndeltas": 11,
+      "convertible": 0,
+      "doors": 1
+     }
+    ],
+    "vice_city": [
+     {
+      "model": 6,
+      "record": 6,
+      "vtype": 4,
+      "vtype_name": "Pkw",
+      "width": 32,
+      "height": 64,
+      "depth": 24,
+      "sprite_w": 48,
+      "sprite_h": 64,
+      "ndeltas": 11,
+      "convertible": 0,
+      "doors": 1
+     }
+    ]
+   }
   },
   {
    "id": "juggernaut",
@@ -1599,30 +3107,64 @@
     "car33"
    ],
    "group": "commercial",
-   "category": "Sattelzug (Zugmaschine + Auflieger)",
+   "category": "Sattelzugmaschine (Frontlenker)",
    "cities": {
-    "liberty_city": "M",
+    "liberty_city": "",
     "san_andreas": "T",
     "vice_city": "T"
    },
    "ingame_status": "fahrbar",
    "top_view_refs": [
-    "c2_juggernaut",
-    "c1_explosives"
+    "c2_m7",
+    "c3_m7"
    ],
    "real_vehicle": {
-    "candidate": "US-Hauben-Sattelzugmaschine (Kenworth/Peterbilt-Typ)",
+    "candidate": "US-Frontlenker-Sattelzugmaschine (Cabover-Typ)",
     "status": "vermutet",
     "sources": []
    },
-   "notes": "Drei IDs = Zugmaschine und Aufliegervarianten; LC-Missionsvariante mit Sprengstoff-Auflieger (c1_explosives). Zugmaschine und Auflieger separat exportierbar.",
+   "notes": "In den Stildaten nur als Frontlenker-Zugmaschine (vtype 1) in San Andreas und Vice City, ohne Auflieger. car8 und car33 sind reine FXT-Namen ohne Fahrzeugdaten. In Liberty City nicht vorhanden.",
    "damage_levels": "4",
    "tri_budget": "700–1.800",
    "prototype": false,
    "city_sources": [
-    "Q3",
-    "Q4"
-   ]
+    "Q8",
+    "Q3"
+   ],
+   "g24": {
+    "san_andreas": [
+     {
+      "model": 7,
+      "record": 7,
+      "vtype": 1,
+      "vtype_name": "Sattelzugmaschine",
+      "width": 38,
+      "height": 86,
+      "depth": 32,
+      "sprite_w": 49,
+      "sprite_h": 99,
+      "ndeltas": 11,
+      "convertible": 0,
+      "doors": 1
+     }
+    ],
+    "vice_city": [
+     {
+      "model": 7,
+      "record": 7,
+      "vtype": 1,
+      "vtype_name": "Sattelzugmaschine",
+      "width": 38,
+      "height": 86,
+      "depth": 32,
+      "sprite_w": 49,
+      "sprite_h": 99,
+      "ndeltas": 11,
+      "convertible": 0,
+      "doors": 1
+     }
+    ]
+   }
   },
   {
    "id": "tanker",
@@ -1638,20 +3180,74 @@
     "vice_city": "T"
    },
    "ingame_status": "fahrbar",
-   "top_view_refs": [],
+   "top_view_refs": [
+    "c1_m44",
+    "c2_m44",
+    "c3_m44"
+   ],
    "real_vehicle": {
     "candidate": "generischer US-Tanksattelzug",
     "status": "offen",
     "sources": []
    },
-   "notes": "Keine Draufsicht in Q3.",
+   "notes": "Tanksattelzug als ein durchgehendes Sprite (Zugmaschine und Tank) mit Gefahrgutrauten; in allen Städten gleich.",
    "damage_levels": "4",
    "tri_budget": "700–1.800",
    "prototype": false,
    "city_sources": [
-    "Q3",
-    "Q4"
-   ]
+    "Q8",
+    "Q3"
+   ],
+   "g24": {
+    "liberty_city": [
+     {
+      "model": 44,
+      "record": 32,
+      "vtype": 0,
+      "vtype_name": "Bus-Klasse (groß)",
+      "width": 46,
+      "height": 124,
+      "depth": 32,
+      "sprite_w": 60,
+      "sprite_h": 126,
+      "ndeltas": 11,
+      "convertible": 0,
+      "doors": 1
+     }
+    ],
+    "san_andreas": [
+     {
+      "model": 44,
+      "record": 32,
+      "vtype": 0,
+      "vtype_name": "Bus-Klasse (groß)",
+      "width": 46,
+      "height": 126,
+      "depth": 32,
+      "sprite_w": 60,
+      "sprite_h": 126,
+      "ndeltas": 15,
+      "convertible": 0,
+      "doors": 1
+     }
+    ],
+    "vice_city": [
+     {
+      "model": 44,
+      "record": 32,
+      "vtype": 0,
+      "vtype_name": "Bus-Klasse (groß)",
+      "width": 46,
+      "height": 126,
+      "depth": 32,
+      "sprite_w": 60,
+      "sprite_h": 126,
+      "ndeltas": 15,
+      "convertible": 0,
+      "doors": 1
+     }
+    ]
+   }
   },
   {
    "id": "bus",
@@ -1668,9 +3264,9 @@
    },
    "ingame_status": "fahrbar",
    "top_view_refs": [
-    "c1_schoolbus",
-    "c2_jesusbus",
-    "c3_schoolbus"
+    "c1_m43",
+    "c2_m43",
+    "c3_m43"
    ],
    "real_vehicle": {
     "candidate": "US-Schulbus (Haubenbus Typ C)",
@@ -1684,9 +3280,59 @@
    "tri_budget": "700–1.800",
    "prototype": false,
    "city_sources": [
-    "Q3",
-    "Q4"
-   ]
+    "Q8",
+    "Q3"
+   ],
+   "g24": {
+    "liberty_city": [
+     {
+      "model": 43,
+      "record": 31,
+      "vtype": 0,
+      "vtype_name": "Bus-Klasse (groß)",
+      "width": 34,
+      "height": 119,
+      "depth": 24,
+      "sprite_w": 63,
+      "sprite_h": 117,
+      "ndeltas": 15,
+      "convertible": 0,
+      "doors": 1
+     }
+    ],
+    "san_andreas": [
+     {
+      "model": 43,
+      "record": 31,
+      "vtype": 0,
+      "vtype_name": "Bus-Klasse (groß)",
+      "width": 34,
+      "height": 119,
+      "depth": 24,
+      "sprite_w": 63,
+      "sprite_h": 119,
+      "ndeltas": 15,
+      "convertible": 0,
+      "doors": 1
+     }
+    ],
+    "vice_city": [
+     {
+      "model": 43,
+      "record": 31,
+      "vtype": 0,
+      "vtype_name": "Bus-Klasse (groß)",
+      "width": 34,
+      "height": 119,
+      "depth": 24,
+      "sprite_w": 63,
+      "sprite_h": 119,
+      "ndeltas": 15,
+      "convertible": 0,
+      "doors": 1
+     }
+    ]
+   }
   },
   {
    "id": "coach",
@@ -1703,7 +3349,9 @@
    },
    "ingame_status": "fahrbar",
    "top_view_refs": [
-    "c1_bus"
+    "c1_m9",
+    "c2_m9",
+    "c3_m9"
    ],
    "real_vehicle": {
     "candidate": "US-Reisebus (Greyhound/MCI-Typ)",
@@ -1715,9 +3363,59 @@
    "tri_budget": "700–1.800",
    "prototype": false,
    "city_sources": [
-    "Q3",
-    "Q4"
-   ]
+    "Q8",
+    "Q3"
+   ],
+   "g24": {
+    "liberty_city": [
+     {
+      "model": 9,
+      "record": 8,
+      "vtype": 0,
+      "vtype_name": "Bus-Klasse (groß)",
+      "width": 40,
+      "height": 120,
+      "depth": 24,
+      "sprite_w": 51,
+      "sprite_h": 121,
+      "ndeltas": 15,
+      "convertible": 0,
+      "doors": 2
+     }
+    ],
+    "san_andreas": [
+     {
+      "model": 9,
+      "record": 8,
+      "vtype": 0,
+      "vtype_name": "Bus-Klasse (groß)",
+      "width": 40,
+      "height": 120,
+      "depth": 24,
+      "sprite_w": 51,
+      "sprite_h": 121,
+      "ndeltas": 15,
+      "convertible": 0,
+      "doors": 2
+     }
+    ],
+    "vice_city": [
+     {
+      "model": 9,
+      "record": 8,
+      "vtype": 0,
+      "vtype_name": "Bus-Klasse (groß)",
+      "width": 40,
+      "height": 120,
+      "depth": 24,
+      "sprite_w": 51,
+      "sprite_h": 121,
+      "ndeltas": 15,
+      "convertible": 0,
+      "doors": 2
+     }
+    ]
+   }
   },
   {
    "id": "breakdown_truck",
@@ -1741,13 +3439,15 @@
      "Q2"
     ]
    },
-   "notes": "In FXT und Typtabelle vorhanden; Q2: in beiden Demos nicht platzierbar; in keiner Stadt-Liste (Q3/Q4). Vorkommen im Spiel nicht belegt.",
+   "notes": "Nur FXT-Name; nicht in den Fahrzeugtabellen der Stile (Q8), daher kein Sprite. Modell entsteht nach Fahrzeugtyp ohne Draufsicht-Referenz.",
    "damage_levels": "4",
    "tri_budget": "700–1.800",
    "prototype": false,
    "city_sources": [
+    "Q8",
     "Q2"
-   ]
+   ],
+   "g24": {}
   },
   {
    "id": "squad_car",
@@ -1764,23 +3464,73 @@
    },
    "ingame_status": "fahrbar",
    "top_view_refs": [
-    "cs_police1",
-    "cs_police2",
-    "cs_police3"
+    "c1_m4",
+    "c2_m4",
+    "c3_m4"
    ],
    "real_vehicle": {
     "candidate": "US-Streifenwagen (Crown-Victoria-/Caprice-Typ)",
     "status": "vermutet",
     "sources": []
    },
-   "notes": "Stadtspezifische Lackierung und Beschriftung (IoU 0.94).",
+   "notes": "Stadtspezifische Lackierung und Beschriftung; VC-Variante breiter (Silhouette 88 % gleich) → Karosserievariante.",
    "damage_levels": "4",
    "tri_budget": "500–1.200",
    "prototype": false,
    "city_sources": [
-    "Q3",
-    "Q4"
-   ]
+    "Q8",
+    "Q3"
+   ],
+   "g24": {
+    "liberty_city": [
+     {
+      "model": 4,
+      "record": 4,
+      "vtype": 4,
+      "vtype_name": "Pkw",
+      "width": 30,
+      "height": 64,
+      "depth": 10,
+      "sprite_w": 52,
+      "sprite_h": 64,
+      "ndeltas": 17,
+      "convertible": 0,
+      "doors": 2
+     }
+    ],
+    "san_andreas": [
+     {
+      "model": 4,
+      "record": 4,
+      "vtype": 4,
+      "vtype_name": "Pkw",
+      "width": 32,
+      "height": 64,
+      "depth": 10,
+      "sprite_w": 54,
+      "sprite_h": 64,
+      "ndeltas": 17,
+      "convertible": 0,
+      "doors": 2
+     }
+    ],
+    "vice_city": [
+     {
+      "model": 4,
+      "record": 4,
+      "vtype": 4,
+      "vtype_name": "Pkw",
+      "width": 30,
+      "height": 64,
+      "depth": 10,
+      "sprite_w": 58,
+      "sprite_h": 64,
+      "ndeltas": 17,
+      "convertible": 0,
+      "doors": 2
+     }
+    ]
+   }
   },
   {
    "id": "ambulance",
@@ -1797,9 +3547,9 @@
    },
    "ingame_status": "fahrbar",
    "top_view_refs": [
-    "cs_ambulance1",
-    "cs_ambulance2",
-    "cs_ambulance3"
+    "c1_m5",
+    "c2_m5",
+    "c3_m5"
    ],
    "real_vehicle": {
     "candidate": "US-Rettungswagen mit Kofferaufbau (Typ III)",
@@ -1811,9 +3561,59 @@
    "tri_budget": "500–1.500",
    "prototype": false,
    "city_sources": [
-    "Q3",
-    "Q4"
-   ]
+    "Q8",
+    "Q3"
+   ],
+   "g24": {
+    "liberty_city": [
+     {
+      "model": 5,
+      "record": 5,
+      "vtype": 4,
+      "vtype_name": "Pkw",
+      "width": 34,
+      "height": 68,
+      "depth": 24,
+      "sprite_w": 49,
+      "sprite_h": 103,
+      "ndeltas": 17,
+      "convertible": 0,
+      "doors": 2
+     }
+    ],
+    "san_andreas": [
+     {
+      "model": 5,
+      "record": 5,
+      "vtype": 4,
+      "vtype_name": "Pkw",
+      "width": 36,
+      "height": 70,
+      "depth": 24,
+      "sprite_w": 49,
+      "sprite_h": 104,
+      "ndeltas": 17,
+      "convertible": 0,
+      "doors": 2
+     }
+    ],
+    "vice_city": [
+     {
+      "model": 5,
+      "record": 5,
+      "vtype": 4,
+      "vtype_name": "Pkw",
+      "width": 36,
+      "height": 70,
+      "depth": 24,
+      "sprite_w": 49,
+      "sprite_h": 104,
+      "ndeltas": 17,
+      "convertible": 0,
+      "doors": 2
+     }
+    ]
+   }
   },
   {
    "id": "fire_truck",
@@ -1830,9 +3630,9 @@
    },
    "ingame_status": "fahrbar",
    "top_view_refs": [
-    "cs_fireengine1",
-    "cs_fireengine2",
-    "cs_fireengine3"
+    "c1_m42",
+    "c2_m42",
+    "c3_m42"
    ],
    "real_vehicle": {
     "candidate": "US-Drehleiterfahrzeug",
@@ -1844,9 +3644,59 @@
    "tri_budget": "700–1.800",
    "prototype": false,
    "city_sources": [
-    "Q3",
-    "Q4"
-   ]
+    "Q8",
+    "Q3"
+   ],
+   "g24": {
+    "liberty_city": [
+     {
+      "model": 42,
+      "record": 30,
+      "vtype": 0,
+      "vtype_name": "Bus-Klasse (groß)",
+      "width": 42,
+      "height": 120,
+      "depth": 24,
+      "sprite_w": 63,
+      "sprite_h": 118,
+      "ndeltas": 11,
+      "convertible": 0,
+      "doors": 1
+     }
+    ],
+    "san_andreas": [
+     {
+      "model": 42,
+      "record": 30,
+      "vtype": 0,
+      "vtype_name": "Bus-Klasse (groß)",
+      "width": 42,
+      "height": 120,
+      "depth": 24,
+      "sprite_w": 63,
+      "sprite_h": 119,
+      "ndeltas": 11,
+      "convertible": 0,
+      "doors": 1
+     }
+    ],
+    "vice_city": [
+     {
+      "model": 42,
+      "record": 30,
+      "vtype": 0,
+      "vtype_name": "Bus-Klasse (groß)",
+      "width": 42,
+      "height": 120,
+      "depth": 24,
+      "sprite_w": 63,
+      "sprite_h": 119,
+      "ndeltas": 11,
+      "convertible": 0,
+      "doors": 1
+     }
+    ]
+   }
   },
   {
    "id": "apc",
@@ -1862,7 +3712,9 @@
     "vice_city": "D"
    },
    "ingame_status": "nur Datenbestand",
-   "top_view_refs": [],
+   "top_view_refs": [
+    "c1_tank_1"
+   ],
    "real_vehicle": {
     "candidate": "offen (Q2: 'SWAT van?')",
     "status": "offen",
@@ -1870,14 +3722,15 @@
      "Q2"
     ]
    },
-   "notes": "In FXT/Typtabelle; Q2: in beiden Demos nicht verfügbar. Sprite existiert laut Q4 (Index 941). Vorkommen im Spiel nicht belegt.",
+   "notes": "Nur FXT-Name; nicht in den Fahrzeugtabellen der Stile (Q8). Die Panzer-Spritegruppe enthält eine zweite Wanne (tank_1), die möglicherweise zum APC gehört (unbestätigt).",
    "damage_levels": "4",
    "tri_budget": "700–1.800",
    "prototype": false,
    "city_sources": [
-    "Q2",
-    "Q4"
-   ]
+    "Q8",
+    "Q2"
+   ],
+   "g24": {}
   },
   {
    "id": "tank",
@@ -1894,21 +3747,75 @@
    },
    "ingame_status": "fahrbar",
    "top_view_refs": [
-    "cs_tank"
+    "c1_m37",
+    "c2_m37",
+    "c3_m37",
+    "c1_tank_0",
+    "c1_tank_1"
    ],
    "real_vehicle": {
     "candidate": "generischer Kampfpanzer",
     "status": "offen",
     "sources": []
    },
-   "notes": "Drehbarer Turm; Q1: 'What do I look like? The military?' (Lackiererei).",
+   "notes": "In allen drei Stilen; Wanne = Sprite tank_0. Drehbarer Turm als eigenes Bauteil; Q1: 'What do I look like? The military?' (Lackiererei).",
    "damage_levels": "4",
    "tri_budget": "700–1.800",
    "prototype": false,
    "city_sources": [
-    "Q3",
-    "Q4"
-   ]
+    "Q8",
+    "Q3"
+   ],
+   "g24": {
+    "liberty_city": [
+     {
+      "model": 37,
+      "record": 28,
+      "vtype": 14,
+      "vtype_name": "Panzer",
+      "width": 50,
+      "height": 96,
+      "depth": 24,
+      "sprite_w": 58,
+      "sprite_h": 101,
+      "ndeltas": 0,
+      "convertible": 0,
+      "doors": 1
+     }
+    ],
+    "san_andreas": [
+     {
+      "model": 37,
+      "record": 28,
+      "vtype": 14,
+      "vtype_name": "Panzer",
+      "width": 50,
+      "height": 96,
+      "depth": 24,
+      "sprite_w": 58,
+      "sprite_h": 101,
+      "ndeltas": 0,
+      "convertible": 0,
+      "doors": 1
+     }
+    ],
+    "vice_city": [
+     {
+      "model": 37,
+      "record": 28,
+      "vtype": 14,
+      "vtype_name": "Panzer",
+      "width": 58,
+      "height": 95,
+      "depth": 24,
+      "sprite_w": 58,
+      "sprite_h": 101,
+      "ndeltas": 0,
+      "convertible": 0,
+      "doors": 1
+     }
+    ]
+   }
   },
   {
    "id": "train",
@@ -1925,8 +3832,13 @@
    },
    "ingame_status": "fahrbar (Fahrgast)",
    "top_view_refs": [
-    "cs_train1",
-    "cs_train3"
+    "c1_m11",
+    "c3_m11",
+    "c1_train_0",
+    "c1_train_1",
+    "c1_train_2",
+    "c1_train_3",
+    "c1_train_4"
    ],
    "real_vehicle": {
     "candidate": "NYC-Subway- bzw. Miami-Metrorail-artiger Triebwagen (Q6 nennt EMD F40PH – passt nicht zum Sprite)",
@@ -1936,14 +3848,49 @@
      "Q6"
     ]
    },
-   "notes": "Q1: 'Enter a train like a car. Mind the gap – and those electric lines.' Ringlinie mit Bahnhöfen. LC blau, VC rot.",
+   "notes": "Q1: 'Enter a train like a car. Mind the gap – and those electric lines.' Stildaten: zwei Wagenkästen (Triebwagen mit Führerstand, Mittelwagen) und drei Fahrwerks-/Drehgestell-Sprites. LC blau, VC rot (gleiche Silhouette).",
    "damage_levels": "3",
    "tri_budget": "1.000–2.500 (Triebwagen) / 500–1.500 (Wagen)",
    "prototype": true,
    "city_sources": [
+    "Q8",
     "Q2",
     "Q3"
-   ]
+   ],
+   "g24": {
+    "liberty_city": [
+     {
+      "model": 11,
+      "record": 9,
+      "vtype": 8,
+      "vtype_name": "Zug",
+      "width": 38,
+      "height": 126,
+      "depth": 24,
+      "sprite_w": 40,
+      "sprite_h": 125,
+      "ndeltas": 0,
+      "convertible": 0,
+      "doors": 1
+     }
+    ],
+    "vice_city": [
+     {
+      "model": 11,
+      "record": 9,
+      "vtype": 8,
+      "vtype_name": "Zug",
+      "width": 42,
+      "height": 122,
+      "depth": 24,
+      "sprite_w": 40,
+      "sprite_h": 125,
+      "ndeltas": 0,
+      "convertible": 0,
+      "doors": 1
+     }
+    ]
+   }
   },
   {
    "id": "tram",
@@ -1959,7 +3906,10 @@
     "vice_city": ""
    },
    "ingame_status": "fahrbar (Fahrgast)",
-   "top_view_refs": [],
+   "top_view_refs": [
+    "c2_m12",
+    "c2_tram_0"
+   ],
    "real_vehicle": {
     "candidate": "offen (Hypothese: San-Francisco-Cable-Car)",
     "status": "offen",
@@ -1967,13 +3917,32 @@
      "Q2"
     ]
    },
-   "notes": "Q2: in der San-Andreas-Demo platzierbar (rot), Zug nur in LC-Demo. Keine Draufsicht in Q3 – Sprite aus STYLE002.G24 nötig.",
+   "notes": "Einziges Straßenbahn-Sprite (Typ 9, nur San Andreas): langer Wagen mit Fensterreihe. Der SA-Stil enthält zusätzlich Zug-Sprites, aber keinen Zug-Fahrzeugtyp.",
    "damage_levels": "3",
    "tri_budget": "700–1.800",
    "prototype": false,
    "city_sources": [
+    "Q8",
     "Q2"
-   ]
+   ],
+   "g24": {
+    "san_andreas": [
+     {
+      "model": 12,
+      "record": 9,
+      "vtype": 9,
+      "vtype_name": "Straßenbahn",
+      "width": 47,
+      "height": 123,
+      "depth": 24,
+      "sprite_w": 48,
+      "sprite_h": 124,
+      "ndeltas": 0,
+      "convertible": 0,
+      "doors": 1
+     }
+    ]
+   }
   },
   {
    "id": "boat",
@@ -1986,11 +3955,13 @@
    "cities": {
     "liberty_city": "M",
     "san_andreas": "M",
-    "vice_city": "?"
+    "vice_city": "M"
    },
    "ingame_status": "nicht fahrbar (Mission)",
    "top_view_refs": [
-    "cs_boat"
+    "c1_m13",
+    "c2_m13",
+    "c3_m13"
    ],
    "real_vehicle": {
     "candidate": "rotes Sportboot (Typ)",
@@ -2000,14 +3971,65 @@
      "Q3"
     ]
    },
-   "notes": "Q3: 'nicht betretbar'. Missionen: Geldübergabe an der Eaglewood-Brücke (Q1 [1283]), No Chins Boot (Q1 [2080]/[2082]).",
+   "notes": "In allen drei Stilen (Q8). Q3: nicht betretbar. Missionen: Geldübergabe an der Eaglewood-Brücke (Q1 [1283]), No Chins Boot (Q1 [2080]/[2082]).",
    "damage_levels": "3",
    "tri_budget": "300–1.000",
    "prototype": false,
    "city_sources": [
+    "Q8",
     "Q1",
     "Q3"
-   ]
+   ],
+   "g24": {
+    "liberty_city": [
+     {
+      "model": 13,
+      "record": 10,
+      "vtype": 13,
+      "vtype_name": "Boot",
+      "width": 32,
+      "height": 62,
+      "depth": 12,
+      "sprite_w": 34,
+      "sprite_h": 56,
+      "ndeltas": 0,
+      "convertible": 0,
+      "doors": 0
+     }
+    ],
+    "san_andreas": [
+     {
+      "model": 13,
+      "record": 10,
+      "vtype": 13,
+      "vtype_name": "Boot",
+      "width": 32,
+      "height": 62,
+      "depth": 12,
+      "sprite_w": 34,
+      "sprite_h": 56,
+      "ndeltas": 0,
+      "convertible": 0,
+      "doors": 0
+     }
+    ],
+    "vice_city": [
+     {
+      "model": 13,
+      "record": 10,
+      "vtype": 13,
+      "vtype_name": "Boot",
+      "width": 34,
+      "height": 54,
+      "depth": 12,
+      "sprite_w": 34,
+      "sprite_h": 56,
+      "ndeltas": 0,
+      "convertible": 0,
+      "doors": 0
+     }
+    ]
+   }
   },
   {
    "id": "helicopter",
@@ -2018,12 +4040,16 @@
    "group": "air",
    "category": "Hubschrauber",
    "cities": {
-    "liberty_city": "D",
-    "san_andreas": "D",
-    "vice_city": "D"
+    "liberty_city": "S",
+    "san_andreas": "S",
+    "vice_city": "S"
    },
-   "ingame_status": "ungenutzt (nur Datenbestand)",
-   "top_view_refs": [],
+   "ingame_status": "ungenutzt (Stildaten vorhanden)",
+   "top_view_refs": [
+    "c1_m88",
+    "c2_m88",
+    "c3_m88"
+   ],
    "real_vehicle": {
     "candidate": "offen",
     "status": "offen",
@@ -2032,14 +4058,64 @@
      "Q4"
     ]
    },
-   "notes": "Typ 88 ohne FXT-Eintrag; Q2: nur per manuell ergänztem FXT-Eintrag nutzbar ('fährt wie ein LKW'); Sprite im BUS-Bereich der G24 (Q4).",
+   "notes": "Rotes Hubschrauber-Sprite in allen drei Stilen (Typ 88, Bus-Klasse vtype 0). Kein FXT-Name; laut Q2 im regulären Spiel ungenutzt und nur per manuellem FXT-Eintrag fahrbar ('fährt wie ein LKW').",
    "damage_levels": "3",
    "tri_budget": "500–1.500",
    "prototype": false,
    "city_sources": [
-    "Q2",
-    "Q4"
-   ]
+    "Q8",
+    "Q2"
+   ],
+   "g24": {
+    "liberty_city": [
+     {
+      "model": 88,
+      "record": 36,
+      "vtype": 0,
+      "vtype_name": "Bus-Klasse (groß)",
+      "width": 38,
+      "height": 120,
+      "depth": 24,
+      "sprite_w": 48,
+      "sprite_h": 128,
+      "ndeltas": 0,
+      "convertible": 0,
+      "doors": 2
+     }
+    ],
+    "san_andreas": [
+     {
+      "model": 88,
+      "record": 36,
+      "vtype": 0,
+      "vtype_name": "Bus-Klasse (groß)",
+      "width": 38,
+      "height": 120,
+      "depth": 24,
+      "sprite_w": 48,
+      "sprite_h": 128,
+      "ndeltas": 0,
+      "convertible": 0,
+      "doors": 2
+     }
+    ],
+    "vice_city": [
+     {
+      "model": 88,
+      "record": 35,
+      "vtype": 0,
+      "vtype_name": "Bus-Klasse (groß)",
+      "width": 38,
+      "height": 120,
+      "depth": 24,
+      "sprite_w": 46,
+      "sprite_h": 128,
+      "ndeltas": 0,
+      "convertible": 0,
+      "doors": 2
+     }
+    ]
+   }
   }
  ]
 }

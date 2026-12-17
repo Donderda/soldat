@@ -50,8 +50,9 @@ def measure(path: pathlib.Path) -> dict:
 
 def main() -> None:
     out = {"meters_per_px": METERS_PER_PX, "orientation": "sprite front = +X (right)", "sprites": {}}
-    for p in sorted((ROOT / "references").glob("*/*.png")):
-        out["sprites"][p.stem] = measure(p)
+    for p in sorted((ROOT / "references").glob("*/c*.png")):
+        if "alldeltas" not in p.stem:
+            out["sprites"][p.stem] = measure(p)
     target = ROOT / "data" / "sprite_metrics.json"
     target.write_text(json.dumps(out, indent=1) + "\n", encoding="utf-8")
     print(f"{len(out['sprites'])} Sprites vermessen -> {target.relative_to(ROOT)}")

@@ -11,7 +11,7 @@
 
 ## Schadenszonen
 
-Angelehnt an das Original, das Schäden als Sprite-Deltas an festen Stellen zeigt:
+Angelehnt an das Original, das Schäden als Sprite-Deltas an festen Stellen zeigt (lokale Vorlage: `references/<stadt>/c<n>_m<typ>_alldeltas.png`):
 
 `FL` vorne links · `FR` vorne rechts · `RL` hinten links · `RR` hinten rechts · `WS` Windschutzscheibe · `ROOF` Dach (nur DMG3)
 

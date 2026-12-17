@@ -3,4 +3,4 @@
 !.gitignore
 !README.md
 !*/
-!real-vehicles/SOURCES.md
+!*/.gitkeep
