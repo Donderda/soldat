@@ -12,7 +12,7 @@
 
 * Einheit: Meter. **1 Sprite-Pixel = 0,075 m.** Ein 64-px-Pkw ist damit 4,80 m lang.
 * Länge und Breite kommen **aus dem Sprite** (`data/sprite_metrics.json`), nicht aus dem realen Vorbild.
-* Höhen kommen aus dem realen Vorbild, skaliert mit dem Breitenfaktor `k = Spritebreite_m / reale Breite_m`, begrenzt auf `k ≤ 1,25`. So bleibt das Seitenprofil plausibel, obwohl GTA-1-Sprites breiter sind als die realen Autos.
+* Höhen kommen aus dem realen Vorbild, skaliert mit dem **Längenfaktor** `k = Spritelänge_m / reale Länge_m` (begrenzt auf 0,8 ≤ k ≤ 1,25). So bleibt das Seitenprofil proportional; die in GTA 1 übertriebene Breite fließt nicht in die Höhe ein, weil die Fahrzeuge sonst hochbeinig wirken.
 * Raddurchmesser und Radstand werden ebenfalls am Sprite abgelesen; Radhäuser sind in der Draufsicht oft als dunkle Ecken erkennbar.
 
 ## Ausrichtung und Ursprung (Blender)
@@ -21,7 +21,7 @@
 |---|---|
 | Hochachse | +Z |
 | Fahrtrichtung (Front) | **−Y** in Blender (wird im glTF zu +Z) |
-| Rechts | +X |
+| Rechts (Fahrersicht) | **−X** (links = +X); entspricht glTF: rechts = −X |
 | Ursprung | Mitte des Grundrisses auf Bodenhöhe (z = 0 = Reifenaufstandsfläche) |
 | Räder | Ursprung in der Nabe, Drehachse lokal X |
 | Lenkbare Teile | Ursprung auf der Lenkachse (Vorderräder, Motorradgabel) |

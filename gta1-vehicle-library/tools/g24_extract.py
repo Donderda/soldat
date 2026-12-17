@@ -90,10 +90,12 @@ class Style:
             vtype, model, turning, damagable = c[o + 106], c[o + 107], c[o + 108], c[o + 109]
             value = struct.unpack_from("<4H", c, o + 110)
             convertible = c[o + 166]
+            # 12 Farb-Remaps (Photoshop-artige Farbton/Helligkeit/Sättigung-Verschiebung, cds.doc 3.2.2)
+            remap24 = [list(struct.unpack_from("<3h", c, o + 22 + 6 * i)) for i in range(CAR_REMAPS)]
             doors = struct.unpack_from("<h", c, o + 172)[0]
             self.cars.append({"record": len(self.cars), "width": wdt, "height": hgt, "depth": dep,
                               "spr_num": spr, "vtype": vtype, "model": model, "turning": turning,
-                              "damagable": damagable, "value": list(value), "convertible": convertible,
+                              "damagable": damagable, "value": list(value), "convertible": convertible, "remap24_hls": remap24,
                               "doors": doors})
             o += CAR_REC + doors * 8
 

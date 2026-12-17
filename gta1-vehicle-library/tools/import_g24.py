@@ -36,7 +36,7 @@ def main() -> None:
             if hits:
                 v["cities"][key] = "S" if v["id"] in STYLE_ONLY else "M" if v["id"] in MISSION_ONLY else "T"
                 g24[key] = [{k: c[k] for k in ("model", "record", "vtype", "vtype_name", "width", "height", "depth",
-                                                "sprite_w", "sprite_h", "ndeltas", "convertible", "doors")}
+                                                "sprite_w", "sprite_h", "ndeltas", "convertible", "doors", "remap24_hls")}
                             for c in hits]
                 refs += [f"c{n}_m{c['model']}" for c in hits]
             else:

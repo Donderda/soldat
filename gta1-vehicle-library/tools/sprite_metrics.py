@@ -38,6 +38,12 @@ def measure(path: pathlib.Path) -> dict:
         a, b = i * w // SLICES, max((i + 1) * w // SLICES, i * w // SLICES + 1)
         profile.append(round(max(cols[a:b]) / h, 3))
     filled = sum(1 for x in range(x0, x1) for y in range(y0, y1) if px[x, y] > 0)
+    # Pixelgenauer Umriss: je Spalte (Heck -> Front) oberste und unterste deckende Zeile, relativ zur Bounding-Box.
+    # Bildoben = linke Fahrzeugseite. Reine Zahlen, keine Farbinformation.
+    outline = []
+    for x in range(x0, x1):
+        ys = [y - y0 for y in range(y0, y1) if px[x, y] > 0]
+        outline.append([min(ys), max(ys)] if ys else [None, None])
     return {
         "length_px": w,
         "width_px": h,
@@ -45,6 +51,7 @@ def measure(path: pathlib.Path) -> dict:
         "width_m": round(h * METERS_PER_PX, 3),
         "width_profile": profile,
         "coverage": round(filled / (w * h), 3),
+        "outline": outline,
     }
 
 
@@ -54,7 +61,7 @@ def main() -> None:
         if "alldeltas" not in p.stem:
             out["sprites"][p.stem] = measure(p)
     target = ROOT / "data" / "sprite_metrics.json"
-    target.write_text(json.dumps(out, indent=1) + "\n", encoding="utf-8")
+    target.write_text(json.dumps(out, separators=(",", ":")) + "\n", encoding="utf-8")
     print(f"{len(out['sprites'])} Sprites vermessen -> {target.relative_to(ROOT)}")
 
 
