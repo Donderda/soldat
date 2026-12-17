@@ -1,0 +1,295 @@
+{
+  "blender": "4.5.4 LTS",
+  "input": "assets/character/work/Character_LowPoly_v002.blend",
+  "thresholds": {
+    "volume_warn": 0.06,
+    "volume_fail": 0.15,
+    "stretch_warn": 1.6,
+    "stretch_fail": 2.5,
+    "compress_warn": 0.45,
+    "compress_fail": 0.2,
+    "folded_warn": 4,
+    "folded_fail": 20,
+    "new_isect_warn": 6,
+    "new_isect_fail": 40,
+    "short_edge_growth_warn_m": 0.03,
+    "short_edge_growth_fail_m": 0.06
+  },
+  "structure": {
+    "bones": 22,
+    "extra_bones": [],
+    "issues": []
+  },
+  "rest_self_intersections": 8,
+  "poses": {
+    "00_rest": {
+      "status": "PASS",
+      "volume_ratio": 1.0,
+      "max_stretch": 1.0,
+      "max_stretch_at": "Pelvis",
+      "min_compress": 1.0,
+      "min_compress_at": "Pelvis",
+      "short_edge_max_growth_mm": 0.0,
+      "folded_triangles": 0,
+      "folded_by_bone": {},
+      "new_self_intersections": 0,
+      "new_self_intersections_by_bones": {}
+    },
+    "01_arms_side_90": {
+      "status": "WARN",
+      "volume_ratio": 1.0394,
+      "max_stretch": 1.829,
+      "max_stretch_at": "UpperArm.L",
+      "min_compress": 0.482,
+      "min_compress_at": "Shoulder.R",
+      "short_edge_max_growth_mm": 1.9,
+      "folded_triangles": 10,
+      "folded_by_bone": {
+        "UpperArm.L": 5,
+        "UpperArm.R": 5
+      },
+      "new_self_intersections": 2,
+      "new_self_intersections_by_bones": {
+        "UpperArm.L x UpperArm.L": 1,
+        "UpperArm.R x UpperArm.R": 1
+      }
+    },
+    "02_arms_forward_90": {
+      "status": "WARN",
+      "volume_ratio": 0.9731,
+      "max_stretch": 1.864,
+      "max_stretch_at": "UpperArm.R",
+      "min_compress": 0.215,
+      "min_compress_at": "UpperArm.L",
+      "short_edge_max_growth_mm": 0.9,
+      "folded_triangles": 8,
+      "folded_by_bone": {
+        "Shoulder.L": 2,
+        "Shoulder.R": 2,
+        "UpperArm.L": 2,
+        "UpperArm.R": 2
+      },
+      "new_self_intersections": 20,
+      "new_self_intersections_by_bones": {
+        "UpperArm.L x UpperArm.L": 7,
+        "Shoulder.R x UpperArm.R": 2,
+        "UpperArm.R x Shoulder.R": 1,
+        "Shoulder.L x UpperArm.L": 2,
+        "UpperArm.R x UpperArm.R": 7,
+        "UpperArm.L x Shoulder.L": 1
+      }
+    },
+    "03_elbows_90": {
+      "status": "FAIL",
+      "volume_ratio": 0.9935,
+      "max_stretch": 1.63,
+      "max_stretch_at": "UpperArm.R",
+      "min_compress": 0.118,
+      "min_compress_at": "LowerArm.R",
+      "short_edge_max_growth_mm": 0.0,
+      "folded_triangles": 28,
+      "folded_by_bone": {
+        "LowerArm.L": 10,
+        "LowerArm.R": 7,
+        "UpperArm.L": 4,
+        "UpperArm.R": 7
+      },
+      "new_self_intersections": 42,
+      "new_self_intersections_by_bones": {
+        "UpperArm.L x LowerArm.L": 17,
+        "LowerArm.R x UpperArm.R": 3,
+        "UpperArm.R x LowerArm.R": 18,
+        "LowerArm.L x UpperArm.L": 3,
+        "LowerArm.L x LowerArm.L": 1
+      }
+    },
+    "04_arms_crossed": {
+      "status": "FAIL",
+      "volume_ratio": 0.9894,
+      "max_stretch": 1.683,
+      "max_stretch_at": "UpperArm.R",
+      "min_compress": 0.162,
+      "min_compress_at": "UpperArm.L",
+      "short_edge_max_growth_mm": 0.3,
+      "folded_triangles": 19,
+      "folded_by_bone": {
+        "LowerArm.L": 4,
+        "LowerArm.R": 7,
+        "UpperArm.L": 6,
+        "UpperArm.R": 2
+      },
+      "new_self_intersections": 253,
+      "new_self_intersections_by_bones": {
+        "UpperArm.L x LowerArm.L": 14,
+        "Hand.R x LowerArm.L": 34,
+        "LowerArm.R x LowerArm.L": 8,
+        "LowerArm.R x Hand.L": 33,
+        "Spine x LowerArm.L": 8,
+        "Hand.R x Hand.L": 92,
+        "UpperArm.R x LowerArm.R": 13,
+        "Hand.R x Spine": 19,
+        "LowerArm.L x UpperArm.L": 1,
+        "Spine x Hand.L": 16,
+        "Spine x LowerArm.R": 7,
+        "Hand.L x Spine": 3,
+        "LowerArm.R x UpperArm.R": 2,
+        "LowerArm.L x Spine": 1,
+        "LowerArm.R x Spine": 2
+      }
+    },
+    "05_knee_90": {
+      "status": "WARN",
+      "volume_ratio": 0.9861,
+      "max_stretch": 1.882,
+      "max_stretch_at": "UpperLeg.L",
+      "min_compress": 0.26,
+      "min_compress_at": "LowerLeg.L",
+      "short_edge_max_growth_mm": 9.0,
+      "folded_triangles": 12,
+      "folded_by_bone": {
+        "LowerLeg.L": 4,
+        "UpperLeg.L": 8
+      },
+      "new_self_intersections": 18,
+      "new_self_intersections_by_bones": {
+        "UpperLeg.L x LowerLeg.L": 10,
+        "LowerLeg.L x UpperLeg.L": 8
+      }
+    },
+    "06_thigh_forward_90": {
+      "status": "FAIL",
+      "volume_ratio": 0.9705,
+      "max_stretch": 3.42,
+      "max_stretch_at": "Pelvis",
+      "min_compress": 0.165,
+      "min_compress_at": "LowerLeg.L",
+      "short_edge_max_growth_mm": 22.8,
+      "folded_triangles": 31,
+      "folded_by_bone": {
+        "LowerLeg.L": 4,
+        "Pelvis": 10,
+        "UpperLeg.L": 17
+      },
+      "new_self_intersections": 54,
+      "new_self_intersections_by_bones": {
+        "UpperLeg.L x LowerLeg.L": 9,
+        "Pelvis x UpperLeg.L": 21,
+        "UpperLeg.L x Pelvis": 6,
+        "UpperLeg.L x UpperLeg.L": 5,
+        "LowerLeg.L x UpperLeg.L": 7,
+        "Pelvis x Pelvis": 6
+      }
+    },
+    "07_one_leg_stance": {
+      "status": "FAIL",
+      "volume_ratio": 0.9781,
+      "max_stretch": 2.305,
+      "max_stretch_at": "Pelvis",
+      "min_compress": 0.242,
+      "min_compress_at": "LowerLeg.L",
+      "short_edge_max_growth_mm": 15.1,
+      "folded_triangles": 19,
+      "folded_by_bone": {
+        "LowerLeg.L": 4,
+        "Pelvis": 6,
+        "UpperLeg.L": 9
+      },
+      "new_self_intersections": 131,
+      "new_self_intersections_by_bones": {
+        "Foot.L x LowerLeg.L": 70,
+        "Pelvis x Pelvis": 9,
+        "Pelvis x UpperLeg.L": 15,
+        "LowerLeg.L x Foot.L": 18,
+        "LowerLeg.L x UpperLeg.L": 8,
+        "UpperLeg.L x LowerLeg.L": 10,
+        "LowerLeg.L x LowerLeg.L": 1
+      }
+    },
+    "08_stride": {
+      "status": "WARN",
+      "volume_ratio": 0.9908,
+      "max_stretch": 2.177,
+      "max_stretch_at": "Pelvis",
+      "min_compress": 0.515,
+      "min_compress_at": "Pelvis",
+      "short_edge_max_growth_mm": 17.2,
+      "folded_triangles": 3,
+      "folded_by_bone": {
+        "Pelvis": 3
+      },
+      "new_self_intersections": 11,
+      "new_self_intersections_by_bones": {
+        "Pelvis x Pelvis": 1,
+        "Pelvis x UpperLeg.L": 8,
+        "UpperLeg.R x UpperLeg.L": 2
+      }
+    },
+    "09_lean_forward": {
+      "status": "PASS",
+      "volume_ratio": 0.999,
+      "max_stretch": 1.201,
+      "max_stretch_at": "Spine",
+      "min_compress": 0.819,
+      "min_compress_at": "Spine",
+      "short_edge_max_growth_mm": 0.5,
+      "folded_triangles": 0,
+      "folded_by_bone": {},
+      "new_self_intersections": 0,
+      "new_self_intersections_by_bones": {}
+    },
+    "10_lean_back": {
+      "status": "PASS",
+      "volume_ratio": 0.9992,
+      "max_stretch": 1.144,
+      "max_stretch_at": "Spine",
+      "min_compress": 0.825,
+      "min_compress_at": "Pelvis",
+      "short_edge_max_growth_mm": 0.3,
+      "folded_triangles": 2,
+      "folded_by_bone": {
+        "Spine": 2
+      },
+      "new_self_intersections": 0,
+      "new_self_intersections_by_bones": {}
+    },
+    "11_torso_twist": {
+      "status": "PASS",
+      "volume_ratio": 0.9948,
+      "max_stretch": 1.228,
+      "max_stretch_at": "Spine",
+      "min_compress": 0.764,
+      "min_compress_at": "Spine",
+      "short_edge_max_growth_mm": 0.9,
+      "folded_triangles": 0,
+      "folded_by_bone": {},
+      "new_self_intersections": 0,
+      "new_self_intersections_by_bones": {}
+    },
+    "12_run_asym": {
+      "status": "WARN",
+      "volume_ratio": 0.9773,
+      "max_stretch": 2.177,
+      "max_stretch_at": "Pelvis",
+      "min_compress": 0.277,
+      "min_compress_at": "Shoulder.R",
+      "short_edge_max_growth_mm": 17.2,
+      "folded_triangles": 4,
+      "folded_by_bone": {
+        "Pelvis": 3,
+        "Shoulder.R": 1
+      },
+      "new_self_intersections": 13,
+      "new_self_intersections_by_bones": {
+        "Pelvis x Pelvis": 1,
+        "Pelvis x UpperLeg.L": 8,
+        "UpperArm.R x UpperArm.R": 2,
+        "UpperLeg.R x UpperLeg.L": 2
+      }
+    }
+  },
+  "summary": {
+    "PASS": 4,
+    "WARN": 5,
+    "FAIL": 4
+  }
+}

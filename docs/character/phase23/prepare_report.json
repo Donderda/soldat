@@ -1,0 +1,195 @@
+{
+  "blender": "4.5.4 LTS",
+  "input": "assets/character/work/Character_LowPoly_v001.blend",
+  "output": "assets/character/work/stages/v002_stage1_prepared.blend",
+  "input_sha256": "7cbecca0f4ed5835ebd9b2e6d392c6e6a210bd4c6dfa8bef1eb57445d26e8a5d",
+  "original_sha256": "a22ce7a3b08a103d44ca0057702399721ce3719a7ce4ca40f8611d0923814ed1",
+  "sources_unchanged": true,
+  "origin_offset_removed_m": [
+    0.0,
+    -0.018699999898672104,
+    -0.9512110948562622
+  ],
+  "landmarks_m": {
+    "height": 1.9022,
+    "head_top": 1.9022,
+    "chin": 1.6517,
+    "collar": 1.5917,
+    "shoulder_top": 1.5517,
+    "sleeve_hem": 1.3318,
+    "elbow": 1.2118,
+    "wrist": 0.9718,
+    "fist_bottom": 0.8149,
+    "belt_top": 1.1368,
+    "belt_bottom": 1.0668,
+    "crotch": 0.9018,
+    "knee": 0.4719,
+    "shoe_top": 0.102,
+    "arm_inner_x": 0.205
+  },
+  "body_checks_before": {
+    "vertices": 1482,
+    "triangles": 3000,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "nonmanifold_verts": 0,
+    "duplicate_vertices_1e5": 0,
+    "zero_area_faces": 0,
+    "volume_m3": 0.13027,
+    "normals_outward": true,
+    "symmetry_max_mm": 0.0,
+    "self_intersecting_face_pairs": 8,
+    "self_intersection_samples": [
+      [
+        0.201,
+        -0.052,
+        0.092
+      ],
+      [
+        0.2,
+        -0.045,
+        0.095
+      ],
+      [
+        -0.201,
+        -0.052,
+        0.092
+      ],
+      [
+        -0.2,
+        -0.045,
+        0.095
+      ],
+      [
+        0.182,
+        0.112,
+        1.373
+      ],
+      [
+        0.182,
+        0.112,
+        1.373
+      ],
+      [
+        -0.182,
+        0.112,
+        1.373
+      ],
+      [
+        -0.182,
+        0.111,
+        1.373
+      ]
+    ],
+    "bbox_min": [
+      -0.3561,
+      -0.168,
+      0.0
+    ],
+    "bbox_max": [
+      0.3561,
+      0.2069,
+      1.9022
+    ]
+  },
+  "safe_fixes": {
+    "merged_vertices": 0,
+    "normals_recalculated": true,
+    "flat_shading": true
+  },
+  "body_checks_after": {
+    "vertices": 1482,
+    "triangles": 3000,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "nonmanifold_verts": 0,
+    "duplicate_vertices_1e5": 0,
+    "zero_area_faces": 0,
+    "volume_m3": 0.13027,
+    "normals_outward": true,
+    "symmetry_max_mm": 0.0,
+    "self_intersecting_face_pairs": 8,
+    "self_intersection_samples": [
+      [
+        0.201,
+        -0.052,
+        0.092
+      ],
+      [
+        0.2,
+        -0.045,
+        0.095
+      ],
+      [
+        -0.201,
+        -0.052,
+        0.092
+      ],
+      [
+        -0.2,
+        -0.045,
+        0.095
+      ],
+      [
+        0.182,
+        0.112,
+        1.373
+      ],
+      [
+        0.182,
+        0.112,
+        1.373
+      ],
+      [
+        -0.182,
+        0.112,
+        1.373
+      ],
+      [
+        -0.182,
+        0.111,
+        1.373
+      ]
+    ],
+    "bbox_min": [
+      -0.3561,
+      -0.168,
+      0.0
+    ],
+    "bbox_max": [
+      0.3561,
+      0.2069,
+      1.9022
+    ]
+  },
+  "clothing_zone_faces": {
+    "unassigned": 0,
+    "head_neck": 654,
+    "shirt": 460,
+    "arm_skin": 190,
+    "hand": 176,
+    "belt": 192,
+    "trousers": 796,
+    "shoe": 532
+  },
+  "collections": {
+    "REFERENCE": [
+      "REF_Meshy_Original"
+    ],
+    "CHARACTER": [
+      "Body_LOD_4000",
+      "Body_LOD_3000",
+      "Body_LOD_1500",
+      "Body_LOD_800"
+    ],
+    "RIG": [],
+    "TEST": [
+      "CAM_GTA_Oblique",
+      "CAM_GTA_TopDown",
+      "CAM_Front",
+      "CAM_Side",
+      "LGT_Key",
+      "LGT_Fill"
+    ]
+  }
+}

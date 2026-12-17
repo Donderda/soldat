@@ -3,3 +3,4 @@
 *.blend1
 # third-party game material (motion reference only, never published)
 assets/reference_private/
+__pycache__/
