@@ -1,0 +1,2045 @@
+{
+ "schema": 1,
+ "sources": {
+  "Q1": {
+   "title": "ENGLISH.FXT – Originaltextdatei von GTA 1 (PC), Textdump",
+   "url": "https://github.com/bramus/gta-js-resources/blob/HEAD/data/daniel-marschall/files/GTADATA/ENGLISH_FXT.TXT",
+   "kind": "Primärquelle (Spieldaten)"
+  },
+  "Q2": {
+   "title": "Unofficial GTA Reference: Dat_Cars & Obj_PARKED (ZyNTaX, schu, N. Weiler, C. Turner, BMG, M. Mendelsohn; Stand 21.12.1997)",
+   "url": "https://github.com/bramus/gta-js-resources/blob/HEAD/data/reference/Dat_Cars.html",
+   "kind": "zeitgenössische Community-Dokumentation der Spieldaten (Spalte 'real name' = Community-Zuordnung)"
+  },
+  "Q3": {
+   "title": "Area GTA (gta-rdy.jp) – GTA Car Database inkl. Draufsicht-Sprites",
+   "url": "https://github.com/bramus/gta-js-resources/blob/HEAD/data/gta-rdy-jp/gta1/cars.html",
+   "kind": "Fanseite, Stadt-Zuordnung, Werte, Draufsichten"
+  },
+  "Q4": {
+   "title": "VBGAMER45/gta1-webedition – carNames.ts (aus STYLE00x.G24 ausgelesene Fahrzeugtypen je Stadt)",
+   "url": "https://github.com/VBGAMER45/gta1-webedition/blob/HEAD/src/data/carNames.ts",
+   "kind": "Fanprojekt, aus Spieldaten abgeleitet"
+  },
+  "Q5": {
+   "title": "IGCD.net – Grand Theft Auto (1997), Fahrzeugliste",
+   "url": "https://www.igcd.net/game.php?id=248048",
+   "kind": "Datenbank reale Vorbilder (Community)"
+  },
+  "Q6": {
+   "title": "GTA Wiki (Fandom) – Einzelartikel (Cossie, Panther, Penetrator, Train)",
+   "url": "https://gta.fandom.com/wiki/Vehicles_in_GTA_(1997_game)",
+   "kind": "Fan-Wiki"
+  },
+  "Q7": {
+   "title": "GTAForums – 'Vehicles of GTA 1/London 1961 & 1969'",
+   "url": "https://gtaforums.com/topic/917242-vehicles-of-gta-1london-1961-1969/",
+   "kind": "Forum, Community-Recherche"
+  }
+ },
+ "city_legend": {
+  "T": "Fahrzeugtyp des Stadtstils / im Verkehr",
+  "M": "nur Mission/Spezial",
+  "D": "nur im Datenbestand, Vorkommen nicht belegt",
+  "?": "unklar",
+  "": "nicht vorhanden"
+ },
+ "vehicles": [
+  {
+   "id": "beast_gts",
+   "name": "Beast GTS",
+   "fxt": [
+    "car0",
+    "car53"
+   ],
+   "group": "road",
+   "category": "Sportwagen",
+   "cities": {
+    "liberty_city": "T",
+    "san_andreas": "T",
+    "vice_city": ""
+   },
+   "ingame_status": "fahrbar",
+   "top_view_refs": [
+    "c1_beastgts",
+    "c2_beastgts"
+   ],
+   "real_vehicle": {
+    "candidate": "Dodge Viper GTS",
+    "status": "wahrscheinlich",
+    "sources": [
+     "Q2"
+    ]
+   },
+   "notes": "Doppelte Rennstreifen im Sprite; Name 'GTS' = Viper GTS. LC blau, SA weinrot (gleiche Silhouette, IoU 1.00).",
+   "damage_levels": "4",
+   "tri_budget": "500–1.200",
+   "prototype": true,
+   "city_sources": [
+    "Q3",
+    "Q4"
+   ]
+  },
+  {
+   "id": "bug",
+   "name": "Bug",
+   "fxt": [
+    "car1"
+   ],
+   "group": "road",
+   "category": "Kleinwagen",
+   "cities": {
+    "liberty_city": "T",
+    "san_andreas": "T",
+    "vice_city": "T"
+   },
+   "ingame_status": "fahrbar",
+   "top_view_refs": [
+    "c1_bug",
+    "c2_bug",
+    "c3_bug"
+   ],
+   "real_vehicle": {
+    "candidate": "Volkswagen Käfer",
+    "status": "gesichert",
+    "sources": [
+     "Q2",
+     "Q5"
+    ]
+   },
+   "notes": "Gleiche Silhouette in allen Städten; SA-Variante mit Hippie-Bemalung (Lackierungsvariante).",
+   "damage_levels": "4",
+   "tri_budget": "300–800",
+   "prototype": false,
+   "city_sources": [
+    "Q3",
+    "Q4"
+   ]
+  },
+  {
+   "id": "monster_bug",
+   "name": "Monster Bug",
+   "fxt": [
+    "car71"
+   ],
+   "group": "road",
+   "category": "Spezialfahrzeug (Monstertruck)",
+   "cities": {
+    "liberty_city": "",
+    "san_andreas": "M",
+    "vice_city": ""
+   },
+   "ingame_status": "fahrbar (Spezial)",
+   "top_view_refs": [
+    "c2_monsterbug"
+   ],
+   "real_vehicle": {
+    "candidate": "VW Käfer auf Monstertruck-Fahrwerk",
+    "status": "gesichert (Typ)",
+    "sources": [
+     "Q3"
+    ]
+   },
+   "notes": "Q3 führt keine Verkehrswerte → Spezial-/Missionsfahrzeug. Riesige freistehende Räder prägen die Draufsicht.",
+   "damage_levels": "4",
+   "tri_budget": "500–1.200",
+   "prototype": false,
+   "city_sources": [
+    "Q3",
+    "Q4"
+   ]
+  },
+  {
+   "id": "counthash",
+   "name": "Counthash",
+   "fxt": [
+    "car2"
+   ],
+   "group": "road",
+   "category": "Sportwagen",
+   "cities": {
+    "liberty_city": "T",
+    "san_andreas": "",
+    "vice_city": ""
+   },
+   "ingame_status": "fahrbar",
+   "top_view_refs": [
+    "c1_counthash"
+   ],
+   "real_vehicle": {
+    "candidate": "Lamborghini Countach (Name) / Lamborghini Diablo (Q5)",
+    "status": "umstritten",
+    "sources": [
+     "Q2",
+     "Q5"
+    ]
+   },
+   "notes": "Q2 nennt nur 'Lamborghini'. Keilform; Entscheidung anhand der Draufsicht.",
+   "damage_levels": "4",
+   "tri_budget": "500–1.200",
+   "prototype": false,
+   "city_sources": [
+    "Q3",
+    "Q4"
+   ]
+  },
+  {
+   "id": "penetrator_lc",
+   "name": "Penetrator (Liberty City)",
+   "fxt": [
+    "car14"
+   ],
+   "group": "road",
+   "category": "Sportwagen",
+   "cities": {
+    "liberty_city": "T",
+    "san_andreas": "",
+    "vice_city": ""
+   },
+   "ingame_status": "fahrbar",
+   "top_view_refs": [
+    "c1_penetrator"
+   ],
+   "real_vehicle": {
+    "candidate": "Porsche 356 A (Q7) / 'Porka mit Dach' (Q6)",
+    "status": "vermutet",
+    "sources": [
+     "Q6",
+     "Q7"
+    ]
+   },
+   "notes": "Andere Silhouette als SA/VC-Penetrator (IoU 0.88) → eigenes Modell.",
+   "damage_levels": "4",
+   "tri_budget": "500–1.200",
+   "prototype": false,
+   "city_sources": [
+    "Q3",
+    "Q4"
+   ]
+  },
+  {
+   "id": "penetrator",
+   "name": "Penetrator (San Andreas/Vice City)",
+   "fxt": [
+    "car74"
+   ],
+   "group": "road",
+   "category": "Sportwagen",
+   "cities": {
+    "liberty_city": "",
+    "san_andreas": "T",
+    "vice_city": "T"
+   },
+   "ingame_status": "fahrbar",
+   "top_view_refs": [
+    "c2_penetrator"
+   ],
+   "real_vehicle": {
+    "candidate": "Porsche 911 / 930 Turbo (1978)",
+    "status": "vermutet",
+    "sources": [
+     "Q6",
+     "Q7"
+    ]
+   },
+   "notes": "",
+   "damage_levels": "4",
+   "tri_budget": "500–1.200",
+   "prototype": false,
+   "city_sources": [
+    "Q3",
+    "Q4"
+   ]
+  },
+  {
+   "id": "itali",
+   "name": "Itali",
+   "fxt": [
+    "car17"
+   ],
+   "group": "road",
+   "category": "Sportwagen",
+   "cities": {
+    "liberty_city": "T",
+    "san_andreas": "",
+    "vice_city": ""
+   },
+   "ingame_status": "fahrbar",
+   "top_view_refs": [
+    "c1_itali"
+   ],
+   "real_vehicle": {
+    "candidate": "Ferrari (Modell offen)",
+    "status": "vermutet",
+    "sources": [
+     "Q2"
+    ]
+   },
+   "notes": "Q2 nennt nur 'Ferrari'.",
+   "damage_levels": "4",
+   "tri_budget": "500–1.200",
+   "prototype": false,
+   "city_sources": [
+    "Q3",
+    "Q4"
+   ]
+  },
+  {
+   "id": "itali_gto",
+   "name": "Itali GTO",
+   "fxt": [
+    "car66"
+   ],
+   "group": "road",
+   "category": "Sportwagen",
+   "cities": {
+    "liberty_city": "",
+    "san_andreas": "T",
+    "vice_city": ""
+   },
+   "ingame_status": "fahrbar",
+   "top_view_refs": [
+    "c2_italigto"
+   ],
+   "real_vehicle": {
+    "candidate": "Ferrari 288 GTO",
+    "status": "vermutet",
+    "sources": [
+     "Q2"
+    ]
+   },
+   "notes": "Q2: 'Ferrari GTO'.",
+   "damage_levels": "4",
+   "tri_budget": "500–1.200",
+   "prototype": false,
+   "city_sources": [
+    "Q3",
+    "Q4"
+   ]
+  },
+  {
+   "id": "itali_gtb",
+   "name": "Itali GTB",
+   "fxt": [
+    "car82"
+   ],
+   "group": "road",
+   "category": "Sportwagen",
+   "cities": {
+    "liberty_city": "",
+    "san_andreas": "",
+    "vice_city": "T"
+   },
+   "ingame_status": "fahrbar",
+   "top_view_refs": [
+    "c3_italigtb"
+   ],
+   "real_vehicle": {
+    "candidate": "Ferrari 348 GTS (Q5) / Ferrari GTB (Q2)",
+    "status": "vermutet",
+    "sources": [
+     "Q2",
+     "Q5"
+    ]
+   },
+   "notes": "",
+   "damage_levels": "4",
+   "tri_budget": "500–1.200",
+   "prototype": false,
+   "city_sources": [
+    "Q3",
+    "Q4"
+   ]
+  },
+  {
+   "id": "f19",
+   "name": "F-19",
+   "fxt": [
+    "car77"
+   ],
+   "group": "road",
+   "category": "Sportwagen",
+   "cities": {
+    "liberty_city": "",
+    "san_andreas": "",
+    "vice_city": "T"
+   },
+   "ingame_status": "fahrbar",
+   "top_view_refs": [
+    "c3_f19"
+   ],
+   "real_vehicle": {
+    "candidate": "Ferrari F40",
+    "status": "vermutet",
+    "sources": [
+     "Q7"
+    ]
+   },
+   "notes": "Nur eine Quelle.",
+   "damage_levels": "4",
+   "tri_budget": "500–1.200",
+   "prototype": false,
+   "city_sources": [
+    "Q3",
+    "Q4"
+   ]
+  },
+  {
+   "id": "mundano",
+   "name": "Mundano",
+   "fxt": [
+    "car18",
+    "car54"
+   ],
+   "group": "road",
+   "category": "Sportcoupé",
+   "cities": {
+    "liberty_city": "T",
+    "san_andreas": "T",
+    "vice_city": "T"
+   },
+   "ingame_status": "fahrbar",
+   "top_view_refs": [
+    "c1_mundano",
+    "c2_mundano"
+   ],
+   "real_vehicle": {
+    "candidate": "Ford Probe",
+    "status": "vermutet",
+    "sources": [
+     "Q2"
+    ]
+   },
+   "notes": "Häufigster Verkehrswagen (11 %).",
+   "damage_levels": "4",
+   "tri_budget": "500–1.200",
+   "prototype": false,
+   "city_sources": [
+    "Q3",
+    "Q4"
+   ]
+  },
+  {
+   "id": "four_by_four",
+   "name": "4 X 4",
+   "fxt": [
+    "car19"
+   ],
+   "group": "road",
+   "category": "Geländewagen",
+   "cities": {
+    "liberty_city": "T",
+    "san_andreas": "T",
+    "vice_city": "T"
+   },
+   "ingame_status": "fahrbar",
+   "top_view_refs": [
+    "c1_4x4",
+    "c2_4x4"
+   ],
+   "real_vehicle": {
+    "candidate": "Jeep Wrangler",
+    "status": "wahrscheinlich",
+    "sources": [
+     "Q2"
+    ]
+   },
+   "notes": "Offener Aufbau mit Überrollbügel.",
+   "damage_levels": "4",
+   "tri_budget": "500–1.200",
+   "prototype": false,
+   "city_sources": [
+    "Q3",
+    "Q4"
+   ]
+  },
+  {
+   "id": "stallion",
+   "name": "Stallion",
+   "fxt": [
+    "car21"
+   ],
+   "group": "road",
+   "category": "Muscle Car",
+   "cities": {
+    "liberty_city": "T",
+    "san_andreas": "",
+    "vice_city": ""
+   },
+   "ingame_status": "fahrbar",
+   "top_view_refs": [
+    "c1_stallion"
+   ],
+   "real_vehicle": {
+    "candidate": "Ford Mustang",
+    "status": "wahrscheinlich",
+    "sources": [
+     "Q2"
+    ]
+   },
+   "notes": "Namenswortspiel Stallion/Mustang; Rennstreifen.",
+   "damage_levels": "4",
+   "tri_budget": "500–1.200",
+   "prototype": false,
+   "city_sources": [
+    "Q3",
+    "Q4"
+   ]
+  },
+  {
+   "id": "impaler",
+   "name": "Impaler",
+   "fxt": [
+    "car25",
+    "car87"
+   ],
+   "group": "road",
+   "category": "Muscle Car / Full-Size",
+   "cities": {
+    "liberty_city": "T",
+    "san_andreas": "",
+    "vice_city": "T"
+   },
+   "ingame_status": "fahrbar",
+   "top_view_refs": [
+    "c1_impaler"
+   ],
+   "real_vehicle": {
+    "candidate": "Chevrolet Impala",
+    "status": "wahrscheinlich",
+    "sources": [
+     "Q2"
+    ]
+   },
+   "notes": "",
+   "damage_levels": "4",
+   "tri_budget": "500–1.200",
+   "prototype": false,
+   "city_sources": [
+    "Q3",
+    "Q4"
+   ]
+  },
+  {
+   "id": "jugular",
+   "name": "Jugular",
+   "fxt": [
+    "car26"
+   ],
+   "group": "road",
+   "category": "Oldtimer-Sportwagen",
+   "cities": {
+    "liberty_city": "T",
+    "san_andreas": "",
+    "vice_city": "T"
+   },
+   "ingame_status": "fahrbar",
+   "top_view_refs": [
+    "c1_jugular"
+   ],
+   "real_vehicle": {
+    "candidate": "Jaguar (Q2, Namenswortspiel) / Mercedes-Benz 300 SL 1954 (Q5)",
+    "status": "umstritten",
+    "sources": [
+     "Q2",
+     "Q5"
+    ]
+   },
+   "notes": "Runde 50er-Jahre-Form.",
+   "damage_levels": "4",
+   "tri_budget": "500–1.200",
+   "prototype": false,
+   "city_sources": [
+    "Q3",
+    "Q4"
+   ]
+  },
+  {
+   "id": "pickup_lc",
+   "name": "Pickup (Liberty City)",
+   "fxt": [
+    "car27"
+   ],
+   "group": "road",
+   "category": "Pickup",
+   "cities": {
+    "liberty_city": "T",
+    "san_andreas": "",
+    "vice_city": ""
+   },
+   "ingame_status": "fahrbar",
+   "top_view_refs": [
+    "c1_pickup"
+   ],
+   "real_vehicle": {
+    "candidate": "Chevrolet S-10",
+    "status": "vermutet",
+    "sources": [
+     "Q2"
+    ]
+   },
+   "notes": "Andere Silhouette als SA/VC (IoU 0.90) → eigenes Modell.",
+   "damage_levels": "4",
+   "tri_budget": "500–1.200",
+   "prototype": false,
+   "city_sources": [
+    "Q3",
+    "Q4"
+   ]
+  },
+  {
+   "id": "pickup",
+   "name": "Pickup (San Andreas/Vice City)",
+   "fxt": [
+    "car65"
+   ],
+   "group": "road",
+   "category": "Pickup",
+   "cities": {
+    "liberty_city": "",
+    "san_andreas": "T",
+    "vice_city": "T"
+   },
+   "ingame_status": "fahrbar",
+   "top_view_refs": [
+    "c2_pickup"
+   ],
+   "real_vehicle": {
+    "candidate": "Ford Ranger",
+    "status": "vermutet",
+    "sources": [
+     "Q2"
+    ]
+   },
+   "notes": "",
+   "damage_levels": "4",
+   "tri_budget": "500–1.200",
+   "prototype": false,
+   "city_sources": [
+    "Q3",
+    "Q4"
+   ]
+  },
+  {
+   "id": "porka_turbo",
+   "name": "Porka Turbo",
+   "fxt": [
+    "car28"
+   ],
+   "group": "road",
+   "category": "Sportwagen / Cabrio",
+   "cities": {
+    "liberty_city": "T",
+    "san_andreas": "",
+    "vice_city": ""
+   },
+   "ingame_status": "fahrbar",
+   "top_view_refs": [
+    "c1_porkaturbo"
+   ],
+   "real_vehicle": {
+    "candidate": "Porsche 911 Turbo",
+    "status": "wahrscheinlich (Marke) / vermutet (Modell)",
+    "sources": [
+     "Q2"
+    ]
+   },
+   "notes": "Sprite zeigt offenes Fahrzeug.",
+   "damage_levels": "4",
+   "tri_budget": "500–1.200",
+   "prototype": false,
+   "city_sources": [
+    "Q3",
+    "Q4"
+   ]
+  },
+  {
+   "id": "porka",
+   "name": "Porka",
+   "fxt": [
+    "car62"
+   ],
+   "group": "road",
+   "category": "Sportwagen",
+   "cities": {
+    "liberty_city": "",
+    "san_andreas": "T",
+    "vice_city": "T"
+   },
+   "ingame_status": "fahrbar",
+   "top_view_refs": [
+    "c3_porka"
+   ],
+   "real_vehicle": {
+    "candidate": "Porsche (Modell offen)",
+    "status": "vermutet",
+    "sources": [
+     "Q2"
+    ]
+   },
+   "notes": "",
+   "damage_levels": "4",
+   "tri_budget": "500–1.200",
+   "prototype": false,
+   "city_sources": [
+    "Q3",
+    "Q4"
+   ]
+  },
+  {
+   "id": "cossie",
+   "name": "Cossie",
+   "fxt": [
+    "car29"
+   ],
+   "group": "road",
+   "category": "Sportwagen (Rallye-Homologation)",
+   "cities": {
+    "liberty_city": "T",
+    "san_andreas": "",
+    "vice_city": "T"
+   },
+   "ingame_status": "fahrbar",
+   "top_view_refs": [
+    "c1_cossie"
+   ],
+   "real_vehicle": {
+    "candidate": "Ford Escort RS Cosworth (Q6) / Chevrolet Camaro (Q2)",
+    "status": "umstritten",
+    "sources": [
+     "Q2",
+     "Q6"
+    ]
+   },
+   "notes": "'Cossie' = brit. Slang für Cosworth; Q6 nennt Doppel-Haubenschlitze und Walfischflossen-Heckflügel → Escort RS Cosworth bevorzugt.",
+   "damage_levels": "4",
+   "tri_budget": "500–1.200",
+   "prototype": false,
+   "city_sources": [
+    "Q3",
+    "Q4"
+   ]
+  },
+  {
+   "id": "bulldog",
+   "name": "Bulldog",
+   "fxt": [
+    "car31"
+   ],
+   "group": "road",
+   "category": "Sportcoupé",
+   "cities": {
+    "liberty_city": "T",
+    "san_andreas": "T",
+    "vice_city": ""
+   },
+   "ingame_status": "fahrbar",
+   "top_view_refs": [
+    "c1_bulldog"
+   ],
+   "real_vehicle": {
+    "candidate": "Ford Escort (Q2) / Aston Martin DB7 (Q5)",
+    "status": "umstritten",
+    "sources": [
+     "Q2",
+     "Q5"
+    ]
+   },
+   "notes": "Name erinnert an Aston-Martin-Bulldog-Konzept (1980).",
+   "damage_levels": "4",
+   "tri_budget": "500–1.200",
+   "prototype": false,
+   "city_sources": [
+    "Q3",
+    "Q4"
+   ]
+  },
+  {
+   "id": "challenger",
+   "name": "Challenger",
+   "fxt": [
+    "car34"
+   ],
+   "group": "road",
+   "category": "Muscle Car",
+   "cities": {
+    "liberty_city": "T",
+    "san_andreas": "",
+    "vice_city": ""
+   },
+   "ingame_status": "fahrbar",
+   "top_view_refs": [
+    "c1_challenger"
+   ],
+   "real_vehicle": {
+    "candidate": "Dodge Challenger",
+    "status": "vermutet",
+    "sources": []
+   },
+   "notes": "Nur Namensgleichheit; Q2 ohne Angabe.",
+   "damage_levels": "4",
+   "tri_budget": "500–1.200",
+   "prototype": false,
+   "city_sources": [
+    "Q3",
+    "Q4"
+   ]
+  },
+  {
+   "id": "limousine",
+   "name": "Limousine",
+   "fxt": [
+    "car35",
+    "car86"
+   ],
+   "group": "road",
+   "category": "Stretchlimousine",
+   "cities": {
+    "liberty_city": "T",
+    "san_andreas": "T",
+    "vice_city": "T"
+   },
+   "ingame_status": "fahrbar",
+   "top_view_refs": [
+    "c1_limo",
+    "c2_limo",
+    "c3_limo"
+   ],
+   "real_vehicle": {
+    "candidate": "Stretch-Lincoln Town Car / Cadillac (Typ)",
+    "status": "vermutet",
+    "sources": []
+   },
+   "notes": "SA-Variante mit Drachen-Lackierung (Q2: 'dragon').",
+   "damage_levels": "4",
+   "tri_budget": "500–1.500",
+   "prototype": false,
+   "city_sources": [
+    "Q3",
+    "Q4"
+   ]
+  },
+  {
+   "id": "portsmouth",
+   "name": "Portsmouth",
+   "fxt": [
+    "car58"
+   ],
+   "group": "road",
+   "category": "Limousine (Stufenheck)",
+   "cities": {
+    "liberty_city": "T",
+    "san_andreas": "T",
+    "vice_city": ""
+   },
+   "ingame_status": "fahrbar",
+   "top_view_refs": [
+    "c1_portsmouth"
+   ],
+   "real_vehicle": {
+    "candidate": "Ford Crown Victoria (Q2); Name verweist auf Plymouth",
+    "status": "vermutet",
+    "sources": [
+     "Q2"
+    ]
+   },
+   "notes": "Prototyp für die Klasse Limousine.",
+   "damage_levels": "4",
+   "tri_budget": "500–1.200",
+   "prototype": true,
+   "city_sources": [
+    "Q3",
+    "Q4"
+   ]
+  },
+  {
+   "id": "regal",
+   "name": "Regal",
+   "fxt": [
+    "car70"
+   ],
+   "group": "road",
+   "category": "Limousine",
+   "cities": {
+    "liberty_city": "T",
+    "san_andreas": "T",
+    "vice_city": "T"
+   },
+   "ingame_status": "fahrbar",
+   "top_view_refs": [
+    "c1_regal"
+   ],
+   "real_vehicle": {
+    "candidate": "Buick LeSabre (Q2) / Buick Regal (Name)",
+    "status": "vermutet",
+    "sources": [
+     "Q2"
+    ]
+   },
+   "notes": "",
+   "damage_levels": "4",
+   "tri_budget": "500–1.200",
+   "prototype": false,
+   "city_sources": [
+    "Q3",
+    "Q4"
+   ]
+  },
+  {
+   "id": "thunderhead",
+   "name": "Thunderhead",
+   "fxt": [
+    "car72"
+   ],
+   "group": "road",
+   "category": "Cabrio / Coupé",
+   "cities": {
+    "liberty_city": "T",
+    "san_andreas": "",
+    "vice_city": "T"
+   },
+   "ingame_status": "fahrbar",
+   "top_view_refs": [
+    "c1_thunderhead"
+   ],
+   "real_vehicle": {
+    "candidate": "Ford Thunderbird",
+    "status": "wahrscheinlich",
+    "sources": [
+     "Q2"
+    ]
+   },
+   "notes": "",
+   "damage_levels": "4",
+   "tri_budget": "500–1.200",
+   "prototype": false,
+   "city_sources": [
+    "Q3",
+    "Q4"
+   ]
+  },
+  {
+   "id": "stinger",
+   "name": "Stinger",
+   "fxt": [
+    "car76"
+   ],
+   "group": "road",
+   "category": "Sportwagen",
+   "cities": {
+    "liberty_city": "T",
+    "san_andreas": "T",
+    "vice_city": "T"
+   },
+   "ingame_status": "fahrbar",
+   "top_view_refs": [
+    "c1_stinger"
+   ],
+   "real_vehicle": {
+    "candidate": "Chevrolet Corvette C3 Stingray",
+    "status": "wahrscheinlich",
+    "sources": [
+     "Q2"
+    ]
+   },
+   "notes": "",
+   "damage_levels": "4",
+   "tri_budget": "500–1.200",
+   "prototype": false,
+   "city_sources": [
+    "Q3",
+    "Q4"
+   ]
+  },
+  {
+   "id": "stinger_z29",
+   "name": "Stinger Z29",
+   "fxt": [
+    "car79"
+   ],
+   "group": "road",
+   "category": "Muscle Car",
+   "cities": {
+    "liberty_city": "",
+    "san_andreas": "T",
+    "vice_city": "T"
+   },
+   "ingame_status": "fahrbar",
+   "top_view_refs": [
+    "c2_stingerz29"
+   ],
+   "real_vehicle": {
+    "candidate": "Corvette (Q2: 'Vette Z29') / Chevrolet Camaro Z28 (Namensanklang)",
+    "status": "umstritten",
+    "sources": [
+     "Q2"
+    ]
+   },
+   "notes": "",
+   "damage_levels": "4",
+   "tri_budget": "500–1.200",
+   "prototype": false,
+   "city_sources": [
+    "Q3",
+    "Q4"
+   ]
+  },
+  {
+   "id": "classic",
+   "name": "Classic",
+   "fxt": [
+    "car80"
+   ],
+   "group": "road",
+   "category": "Oldtimer / Luxuswagen",
+   "cities": {
+    "liberty_city": "T",
+    "san_andreas": "",
+    "vice_city": "T"
+   },
+   "ingame_status": "fahrbar",
+   "top_view_refs": [
+    "c1_classic"
+   ],
+   "real_vehicle": {
+    "candidate": "Rolls-Royce",
+    "status": "vermutet",
+    "sources": [
+     "Q2"
+    ]
+   },
+   "notes": "",
+   "damage_levels": "4",
+   "tri_budget": "500–1.200",
+   "prototype": false,
+   "city_sources": [
+    "Q3",
+    "Q4"
+   ]
+  },
+  {
+   "id": "mamba",
+   "name": "Mamba",
+   "fxt": [
+    "car55"
+   ],
+   "group": "road",
+   "category": "Coupé",
+   "cities": {
+    "liberty_city": "",
+    "san_andreas": "T",
+    "vice_city": ""
+   },
+   "ingame_status": "fahrbar",
+   "top_view_refs": [
+    "c2_mamba"
+   ],
+   "real_vehicle": {
+    "candidate": "Ford Taurus",
+    "status": "vermutet",
+    "sources": [
+     "Q2"
+    ]
+   },
+   "notes": "",
+   "damage_levels": "4",
+   "tri_budget": "500–1.200",
+   "prototype": false,
+   "city_sources": [
+    "Q3",
+    "Q4"
+   ]
+  },
+  {
+   "id": "speeder",
+   "name": "Speeder",
+   "fxt": [
+    "car61"
+   ],
+   "group": "road",
+   "category": "Roadster / Cabrio",
+   "cities": {
+    "liberty_city": "",
+    "san_andreas": "T",
+    "vice_city": ""
+   },
+   "ingame_status": "fahrbar",
+   "top_view_refs": [
+    "c2_speeder"
+   ],
+   "real_vehicle": {
+    "candidate": "offen (Hypothese: Porsche 356 Speedster)",
+    "status": "offen",
+    "sources": []
+   },
+   "notes": "",
+   "damage_levels": "4",
+   "tri_budget": "500–1.200",
+   "prototype": false,
+   "city_sources": [
+    "Q3",
+    "Q4"
+   ]
+  },
+  {
+   "id": "flamer",
+   "name": "Flamer",
+   "fxt": [
+    "car63"
+   ],
+   "group": "road",
+   "category": "Hot Rod / Custom",
+   "cities": {
+    "liberty_city": "",
+    "san_andreas": "T",
+    "vice_city": ""
+   },
+   "ingame_status": "fahrbar",
+   "top_view_refs": [
+    "c2_flamer"
+   ],
+   "real_vehicle": {
+    "candidate": "offen",
+    "status": "offen",
+    "sources": []
+   },
+   "notes": "Flammen-Dekor.",
+   "damage_levels": "4",
+   "tri_budget": "500–1.200",
+   "prototype": false,
+   "city_sources": [
+    "Q3",
+    "Q4"
+   ]
+  },
+  {
+   "id": "vulture",
+   "name": "Vulture",
+   "fxt": [
+    "car64"
+   ],
+   "group": "road",
+   "category": "Muscle Car",
+   "cities": {
+    "liberty_city": "",
+    "san_andreas": "T",
+    "vice_city": ""
+   },
+   "ingame_status": "fahrbar",
+   "top_view_refs": [
+    "c2_vulture"
+   ],
+   "real_vehicle": {
+    "candidate": "Ford Fairlane 1968",
+    "status": "vermutet",
+    "sources": [
+     "Q5"
+    ]
+   },
+   "notes": "Nur eine Quelle.",
+   "damage_levels": "4",
+   "tri_budget": "500–1.200",
+   "prototype": false,
+   "city_sources": [
+    "Q3",
+    "Q4"
+   ]
+  },
+  {
+   "id": "roadster",
+   "name": "Roadster",
+   "fxt": [
+    "car50"
+   ],
+   "group": "road",
+   "category": "Roadster / Cabrio",
+   "cities": {
+    "liberty_city": "",
+    "san_andreas": "T",
+    "vice_city": ""
+   },
+   "ingame_status": "fahrbar",
+   "top_view_refs": [],
+   "real_vehicle": {
+    "candidate": "offen",
+    "status": "offen",
+    "sources": []
+   },
+   "notes": "Keine Draufsicht in Q3 – Sprite muss aus STYLE002.G24 entnommen werden.",
+   "damage_levels": "4",
+   "tri_budget": "500–1.200",
+   "prototype": false,
+   "city_sources": [
+    "Q3",
+    "Q4"
+   ]
+  },
+  {
+   "id": "love_wagon",
+   "name": "Love Wagon",
+   "fxt": [
+    "car51"
+   ],
+   "group": "road",
+   "category": "Kleinbus (Hippie-Bus)",
+   "cities": {
+    "liberty_city": "",
+    "san_andreas": "M",
+    "vice_city": ""
+   },
+   "ingame_status": "fahrbar (Spezial)",
+   "top_view_refs": [
+    "c2_lovewagon"
+   ],
+   "real_vehicle": {
+    "candidate": "Volkswagen Typ 2 (Bulli)",
+    "status": "wahrscheinlich (Typ)",
+    "sources": []
+   },
+   "notes": "Q3 ohne Verkehrswerte → Spezial-/Missionsfahrzeug; Blumen-Bemalung.",
+   "damage_levels": "4",
+   "tri_budget": "300–1.000",
+   "prototype": false,
+   "city_sources": [
+    "Q3",
+    "Q4"
+   ]
+  },
+  {
+   "id": "panther",
+   "name": "Panther",
+   "fxt": [
+    "car73"
+   ],
+   "group": "road",
+   "category": "Oldtimer-Sportwagen",
+   "cities": {
+    "liberty_city": "",
+    "san_andreas": "",
+    "vice_city": "?"
+   },
+   "ingame_status": "unklar",
+   "top_view_refs": [],
+   "real_vehicle": {
+    "candidate": "Jaguar XK",
+    "status": "vermutet",
+    "sources": [
+     "Q6"
+    ]
+   },
+   "notes": "Fahrzeugtyp in STYLE003 (Q4), aber nicht in Q3-Verkehrsliste; keine Draufsicht in Q3.",
+   "damage_levels": "4",
+   "tri_budget": "500–1.200",
+   "prototype": false,
+   "city_sources": [
+    "Q4"
+   ]
+  },
+  {
+   "id": "lebonham",
+   "name": "LeBonham",
+   "fxt": [
+    "car75"
+   ],
+   "group": "road",
+   "category": "Cabrio / Coupé",
+   "cities": {
+    "liberty_city": "",
+    "san_andreas": "",
+    "vice_city": "T"
+   },
+   "ingame_status": "fahrbar",
+   "top_view_refs": [
+    "c3_lebonham"
+   ],
+   "real_vehicle": {
+    "candidate": "Chrysler LeBaron",
+    "status": "wahrscheinlich",
+    "sources": [
+     "Q2"
+    ]
+   },
+   "notes": "",
+   "damage_levels": "4",
+   "tri_budget": "500–1.200",
+   "prototype": false,
+   "city_sources": [
+    "Q3",
+    "Q4"
+   ]
+  },
+  {
+   "id": "brigham",
+   "name": "Brigham",
+   "fxt": [
+    "car78"
+   ],
+   "group": "road",
+   "category": "Limousine (Full-Size)",
+   "cities": {
+    "liberty_city": "",
+    "san_andreas": "",
+    "vice_city": "T"
+   },
+   "ingame_status": "fahrbar",
+   "top_view_refs": [
+    "c3_brigham"
+   ],
+   "real_vehicle": {
+    "candidate": "Cadillac Brougham",
+    "status": "wahrscheinlich",
+    "sources": [
+     "Q5"
+    ]
+   },
+   "notes": "",
+   "damage_levels": "4",
+   "tri_budget": "500–1.200",
+   "prototype": false,
+   "city_sources": [
+    "Q3",
+    "Q4"
+   ]
+  },
+  {
+   "id": "twentynine_special",
+   "name": "29 Special",
+   "fxt": [
+    "car81"
+   ],
+   "group": "road",
+   "category": "Oldtimer",
+   "cities": {
+    "liberty_city": "",
+    "san_andreas": "",
+    "vice_city": "T"
+   },
+   "ingame_status": "fahrbar",
+   "top_view_refs": [
+    "c3_29special"
+   ],
+   "real_vehicle": {
+    "candidate": "Bugatti Type 50 (1931)",
+    "status": "vermutet",
+    "sources": [
+     "Q5"
+    ]
+   },
+   "notes": "",
+   "damage_levels": "4",
+   "tri_budget": "500–1.200",
+   "prototype": false,
+   "city_sources": [
+    "Q3",
+    "Q4"
+   ]
+  },
+  {
+   "id": "hotrod",
+   "name": "Hotrod",
+   "fxt": [
+    "car83"
+   ],
+   "group": "road",
+   "category": "Hot Rod",
+   "cities": {
+    "liberty_city": "",
+    "san_andreas": "",
+    "vice_city": "T"
+   },
+   "ingame_status": "fahrbar",
+   "top_view_refs": [
+    "c3_hotrod"
+   ],
+   "real_vehicle": {
+    "candidate": "Ford-Hot-Rod der 1930er (Typ)",
+    "status": "vermutet",
+    "sources": []
+   },
+   "notes": "",
+   "damage_levels": "4",
+   "tri_budget": "500–1.200",
+   "prototype": false,
+   "city_sources": [
+    "Q3",
+    "Q4"
+   ]
+  },
+  {
+   "id": "taxi",
+   "name": "Taxi",
+   "fxt": [
+    "car22"
+   ],
+   "group": "road",
+   "category": "Taxi (Limousine)",
+   "cities": {
+    "liberty_city": "T",
+    "san_andreas": "T",
+    "vice_city": "T"
+   },
+   "ingame_status": "fahrbar",
+   "top_view_refs": [
+    "c1_taxi",
+    "c2_taxi",
+    "c3_taxi"
+   ],
+   "real_vehicle": {
+    "candidate": "generische US-Limousine",
+    "status": "offen",
+    "sources": []
+   },
+   "notes": "Häufigstes Fahrzeug in LC (20 %). Stadtspezifische Lackierungen (IoU 0.95–0.97).",
+   "damage_levels": "4",
+   "tri_budget": "500–1.200",
+   "prototype": false,
+   "city_sources": [
+    "Q3",
+    "Q4"
+   ]
+  },
+  {
+   "id": "model_car",
+   "name": "Model Car",
+   "fxt": [
+    "car47"
+   ],
+   "group": "road",
+   "category": "Spielzeug (RC-Auto)",
+   "cities": {
+    "liberty_city": "M",
+    "san_andreas": "M",
+    "vice_city": "M"
+   },
+   "ingame_status": "Mission",
+   "top_view_refs": [
+    "c2_rc_car",
+    "c3_rc_car"
+   ],
+   "real_vehicle": {
+    "candidate": "Ferngesteuertes Modellauto",
+    "status": "gesichert (Typ)",
+    "sources": [
+     "Q1"
+    ]
+   },
+   "notes": "Q1: 'Get that goddamn toy outta here!' (Lackiererei).",
+   "damage_levels": "2",
+   "tri_budget": "200–500",
+   "prototype": false,
+   "city_sources": [
+    "Q3",
+    "Q4"
+   ]
+  },
+  {
+   "id": "bike",
+   "name": "Bike",
+   "fxt": [
+    "car3"
+   ],
+   "group": "road",
+   "category": "Motorrad (Cruiser/Chopper)",
+   "cities": {
+    "liberty_city": "T",
+    "san_andreas": "T",
+    "vice_city": "T"
+   },
+   "ingame_status": "fahrbar",
+   "top_view_refs": [
+    "c1_bike"
+   ],
+   "real_vehicle": {
+    "candidate": "Harley-Davidson",
+    "status": "vermutet (Modell) / wahrscheinlich (Typ)",
+    "sources": [
+     "Q2"
+    ]
+   },
+   "notes": "Missionen mit Motorrad (Q1 [1021], [3016]). 13 Neigungsstufen-Sprites im Original.",
+   "damage_levels": "4",
+   "tri_budget": "300–800",
+   "prototype": false,
+   "city_sources": [
+    "Q3",
+    "Q4"
+   ]
+  },
+  {
+   "id": "superbike",
+   "name": "Superbike",
+   "fxt": [
+    "car41"
+   ],
+   "group": "road",
+   "category": "Motorrad (Sportmaschine)",
+   "cities": {
+    "liberty_city": "T",
+    "san_andreas": "?",
+    "vice_city": "?"
+   },
+   "ingame_status": "fahrbar",
+   "top_view_refs": [],
+   "real_vehicle": {
+    "candidate": "Kawasaki Ninja",
+    "status": "vermutet",
+    "sources": [
+     "Q2"
+    ]
+   },
+   "notes": "Q2: geparkt auf Law Island (LC); in SA-Demo verfügbar. Keine Draufsicht in Q3.",
+   "damage_levels": "4",
+   "tri_budget": "300–800",
+   "prototype": false,
+   "city_sources": [
+    "Q2"
+   ]
+  },
+  {
+   "id": "tv_van",
+   "name": "TV Van",
+   "fxt": [
+    "car45"
+   ],
+   "group": "commercial",
+   "category": "Transporter (Übertragungswagen)",
+   "cities": {
+    "liberty_city": "T",
+    "san_andreas": "T",
+    "vice_city": "T"
+   },
+   "ingame_status": "fahrbar",
+   "top_view_refs": [
+    "c1_tvvan",
+    "c2_tvvan",
+    "c3_tvvan"
+   ],
+   "real_vehicle": {
+    "candidate": "generischer Kastenwagen mit Satellitenschüssel",
+    "status": "offen",
+    "sources": []
+   },
+   "notes": "",
+   "damage_levels": "4",
+   "tri_budget": "500–1.500",
+   "prototype": false,
+   "city_sources": [
+    "Q3",
+    "Q4"
+   ]
+  },
+  {
+   "id": "transit_van",
+   "name": "Transit Van",
+   "fxt": [
+    "car46"
+   ],
+   "group": "commercial",
+   "category": "Transporter / Lieferwagen",
+   "cities": {
+    "liberty_city": "T",
+    "san_andreas": "T",
+    "vice_city": "T"
+   },
+   "ingame_status": "fahrbar",
+   "top_view_refs": [
+    "c2_van"
+   ],
+   "real_vehicle": {
+    "candidate": "Ford Transit / Ford E-Series (Namensanklang)",
+    "status": "vermutet",
+    "sources": []
+   },
+   "notes": "Draufsicht nur für SA in Q3.",
+   "damage_levels": "4",
+   "tri_budget": "500–1.500",
+   "prototype": false,
+   "city_sources": [
+    "Q3",
+    "Q4"
+   ]
+  },
+  {
+   "id": "repair_van",
+   "name": "Repair Van",
+   "fxt": [
+    "car6"
+   ],
+   "group": "commercial",
+   "category": "Werkstatt-/Reparaturwagen",
+   "cities": {
+    "liberty_city": "T",
+    "san_andreas": "T",
+    "vice_city": "T"
+   },
+   "ingame_status": "fahrbar",
+   "top_view_refs": [
+    "c1_repairvan"
+   ],
+   "real_vehicle": {
+    "candidate": "generischer Kastenwagen",
+    "status": "offen",
+    "sources": []
+   },
+   "notes": "",
+   "damage_levels": "4",
+   "tri_budget": "500–1.500",
+   "prototype": false,
+   "city_sources": [
+    "Q3",
+    "Q4"
+   ]
+  },
+  {
+   "id": "juggernaut",
+   "name": "Juggernaut",
+   "fxt": [
+    "car7",
+    "car8",
+    "car33"
+   ],
+   "group": "commercial",
+   "category": "Sattelzug (Zugmaschine + Auflieger)",
+   "cities": {
+    "liberty_city": "M",
+    "san_andreas": "T",
+    "vice_city": "T"
+   },
+   "ingame_status": "fahrbar",
+   "top_view_refs": [
+    "c2_juggernaut",
+    "c1_explosives"
+   ],
+   "real_vehicle": {
+    "candidate": "US-Hauben-Sattelzugmaschine (Kenworth/Peterbilt-Typ)",
+    "status": "vermutet",
+    "sources": []
+   },
+   "notes": "Drei IDs = Zugmaschine und Aufliegervarianten; LC-Missionsvariante mit Sprengstoff-Auflieger (c1_explosives). Zugmaschine und Auflieger separat exportierbar.",
+   "damage_levels": "4",
+   "tri_budget": "700–1.800",
+   "prototype": false,
+   "city_sources": [
+    "Q3",
+    "Q4"
+   ]
+  },
+  {
+   "id": "tanker",
+   "name": "Tanker",
+   "fxt": [
+    "car44"
+   ],
+   "group": "commercial",
+   "category": "Tanklastzug",
+   "cities": {
+    "liberty_city": "T",
+    "san_andreas": "T",
+    "vice_city": "T"
+   },
+   "ingame_status": "fahrbar",
+   "top_view_refs": [],
+   "real_vehicle": {
+    "candidate": "generischer US-Tanksattelzug",
+    "status": "offen",
+    "sources": []
+   },
+   "notes": "Keine Draufsicht in Q3.",
+   "damage_levels": "4",
+   "tri_budget": "700–1.800",
+   "prototype": false,
+   "city_sources": [
+    "Q3",
+    "Q4"
+   ]
+  },
+  {
+   "id": "bus",
+   "name": "Bus",
+   "fxt": [
+    "car43"
+   ],
+   "group": "commercial",
+   "category": "Bus (Schulbus)",
+   "cities": {
+    "liberty_city": "T",
+    "san_andreas": "T",
+    "vice_city": "T"
+   },
+   "ingame_status": "fahrbar",
+   "top_view_refs": [
+    "c1_schoolbus",
+    "c2_jesusbus",
+    "c3_schoolbus"
+   ],
+   "real_vehicle": {
+    "candidate": "US-Schulbus (Haubenbus Typ C)",
+    "status": "wahrscheinlich (Typ)",
+    "sources": [
+     "Q2"
+    ]
+   },
+   "notes": "SA: 'Jesus'-Lackierung (Q2), LC/VC: 'SCHOOL'-Schriftzug.",
+   "damage_levels": "4",
+   "tri_budget": "700–1.800",
+   "prototype": false,
+   "city_sources": [
+    "Q3",
+    "Q4"
+   ]
+  },
+  {
+   "id": "coach",
+   "name": "Coach",
+   "fxt": [
+    "car9"
+   ],
+   "group": "commercial",
+   "category": "Reisebus",
+   "cities": {
+    "liberty_city": "T",
+    "san_andreas": "T",
+    "vice_city": "T"
+   },
+   "ingame_status": "fahrbar",
+   "top_view_refs": [
+    "c1_bus"
+   ],
+   "real_vehicle": {
+    "candidate": "US-Reisebus (Greyhound/MCI-Typ)",
+    "status": "vermutet",
+    "sources": []
+   },
+   "notes": "",
+   "damage_levels": "4",
+   "tri_budget": "700–1.800",
+   "prototype": false,
+   "city_sources": [
+    "Q3",
+    "Q4"
+   ]
+  },
+  {
+   "id": "breakdown_truck",
+   "name": "Breakdown Truck",
+   "fxt": [
+    "car10"
+   ],
+   "group": "commercial",
+   "category": "Abschleppwagen",
+   "cities": {
+    "liberty_city": "D",
+    "san_andreas": "D",
+    "vice_city": "D"
+   },
+   "ingame_status": "nur Datenbestand",
+   "top_view_refs": [],
+   "real_vehicle": {
+    "candidate": "generischer US-Abschleppwagen",
+    "status": "offen",
+    "sources": [
+     "Q2"
+    ]
+   },
+   "notes": "In FXT und Typtabelle vorhanden; Q2: in beiden Demos nicht platzierbar; in keiner Stadt-Liste (Q3/Q4). Vorkommen im Spiel nicht belegt.",
+   "damage_levels": "4",
+   "tri_budget": "700–1.800",
+   "prototype": false,
+   "city_sources": [
+    "Q2"
+   ]
+  },
+  {
+   "id": "squad_car",
+   "name": "Squad Car",
+   "fxt": [
+    "car4"
+   ],
+   "group": "emergency",
+   "category": "Polizeifahrzeug",
+   "cities": {
+    "liberty_city": "T",
+    "san_andreas": "T",
+    "vice_city": "T"
+   },
+   "ingame_status": "fahrbar",
+   "top_view_refs": [
+    "cs_police1",
+    "cs_police2",
+    "cs_police3"
+   ],
+   "real_vehicle": {
+    "candidate": "US-Streifenwagen (Crown-Victoria-/Caprice-Typ)",
+    "status": "vermutet",
+    "sources": []
+   },
+   "notes": "Stadtspezifische Lackierung und Beschriftung (IoU 0.94).",
+   "damage_levels": "4",
+   "tri_budget": "500–1.200",
+   "prototype": false,
+   "city_sources": [
+    "Q3",
+    "Q4"
+   ]
+  },
+  {
+   "id": "ambulance",
+   "name": "Ambulance",
+   "fxt": [
+    "car5"
+   ],
+   "group": "emergency",
+   "category": "Krankenwagen",
+   "cities": {
+    "liberty_city": "T",
+    "san_andreas": "T",
+    "vice_city": "T"
+   },
+   "ingame_status": "fahrbar",
+   "top_view_refs": [
+    "cs_ambulance1",
+    "cs_ambulance2",
+    "cs_ambulance3"
+   ],
+   "real_vehicle": {
+    "candidate": "US-Rettungswagen mit Kofferaufbau (Typ III)",
+    "status": "wahrscheinlich (Typ)",
+    "sources": []
+   },
+   "notes": "",
+   "damage_levels": "4",
+   "tri_budget": "500–1.500",
+   "prototype": false,
+   "city_sources": [
+    "Q3",
+    "Q4"
+   ]
+  },
+  {
+   "id": "fire_truck",
+   "name": "Fire Truck",
+   "fxt": [
+    "car42"
+   ],
+   "group": "emergency",
+   "category": "Feuerwehr (Drehleiter)",
+   "cities": {
+    "liberty_city": "T",
+    "san_andreas": "T",
+    "vice_city": "T"
+   },
+   "ingame_status": "fahrbar",
+   "top_view_refs": [
+    "cs_fireengine1",
+    "cs_fireengine2",
+    "cs_fireengine3"
+   ],
+   "real_vehicle": {
+    "candidate": "US-Drehleiterfahrzeug",
+    "status": "wahrscheinlich (Typ)",
+    "sources": []
+   },
+   "notes": "Drehleiter als separates, drehbares Bauteil.",
+   "damage_levels": "4",
+   "tri_budget": "700–1.800",
+   "prototype": false,
+   "city_sources": [
+    "Q3",
+    "Q4"
+   ]
+  },
+  {
+   "id": "apc",
+   "name": "APC",
+   "fxt": [
+    "car36"
+   ],
+   "group": "emergency",
+   "category": "Militär (Schützenpanzer/Sonderwagen)",
+   "cities": {
+    "liberty_city": "D",
+    "san_andreas": "D",
+    "vice_city": "D"
+   },
+   "ingame_status": "nur Datenbestand",
+   "top_view_refs": [],
+   "real_vehicle": {
+    "candidate": "offen (Q2: 'SWAT van?')",
+    "status": "offen",
+    "sources": [
+     "Q2"
+    ]
+   },
+   "notes": "In FXT/Typtabelle; Q2: in beiden Demos nicht verfügbar. Sprite existiert laut Q4 (Index 941). Vorkommen im Spiel nicht belegt.",
+   "damage_levels": "4",
+   "tri_budget": "700–1.800",
+   "prototype": false,
+   "city_sources": [
+    "Q2",
+    "Q4"
+   ]
+  },
+  {
+   "id": "tank",
+   "name": "Tank",
+   "fxt": [
+    "car37"
+   ],
+   "group": "emergency",
+   "category": "Panzer",
+   "cities": {
+    "liberty_city": "T",
+    "san_andreas": "T",
+    "vice_city": "T"
+   },
+   "ingame_status": "fahrbar",
+   "top_view_refs": [
+    "cs_tank"
+   ],
+   "real_vehicle": {
+    "candidate": "generischer Kampfpanzer",
+    "status": "offen",
+    "sources": []
+   },
+   "notes": "Drehbarer Turm; Q1: 'What do I look like? The military?' (Lackiererei).",
+   "damage_levels": "4",
+   "tri_budget": "700–1.800",
+   "prototype": false,
+   "city_sources": [
+    "Q3",
+    "Q4"
+   ]
+  },
+  {
+   "id": "train",
+   "name": "Train",
+   "fxt": [
+    "car11"
+   ],
+   "group": "rail",
+   "category": "Schienenfahrzeug (elektrischer Triebzug, U-/Hochbahn)",
+   "cities": {
+    "liberty_city": "T",
+    "san_andreas": "",
+    "vice_city": "T"
+   },
+   "ingame_status": "fahrbar (Fahrgast)",
+   "top_view_refs": [
+    "cs_train1",
+    "cs_train3"
+   ],
+   "real_vehicle": {
+    "candidate": "NYC-Subway- bzw. Miami-Metrorail-artiger Triebwagen (Q6 nennt EMD F40PH – passt nicht zum Sprite)",
+    "status": "umstritten",
+    "sources": [
+     "Q1",
+     "Q6"
+    ]
+   },
+   "notes": "Q1: 'Enter a train like a car. Mind the gap – and those electric lines.' Ringlinie mit Bahnhöfen. LC blau, VC rot.",
+   "damage_levels": "3",
+   "tri_budget": "1.000–2.500 (Triebwagen) / 500–1.500 (Wagen)",
+   "prototype": true,
+   "city_sources": [
+    "Q2",
+    "Q3"
+   ]
+  },
+  {
+   "id": "tram",
+   "name": "Tram",
+   "fxt": [
+    "car12"
+   ],
+   "group": "rail",
+   "category": "Straßenbahn",
+   "cities": {
+    "liberty_city": "",
+    "san_andreas": "T",
+    "vice_city": ""
+   },
+   "ingame_status": "fahrbar (Fahrgast)",
+   "top_view_refs": [],
+   "real_vehicle": {
+    "candidate": "offen (Hypothese: San-Francisco-Cable-Car)",
+    "status": "offen",
+    "sources": [
+     "Q2"
+    ]
+   },
+   "notes": "Q2: in der San-Andreas-Demo platzierbar (rot), Zug nur in LC-Demo. Keine Draufsicht in Q3 – Sprite aus STYLE002.G24 nötig.",
+   "damage_levels": "3",
+   "tri_budget": "700–1.800",
+   "prototype": false,
+   "city_sources": [
+    "Q2"
+   ]
+  },
+  {
+   "id": "boat",
+   "name": "Boat",
+   "fxt": [
+    "car13"
+   ],
+   "group": "water",
+   "category": "Motorboot",
+   "cities": {
+    "liberty_city": "M",
+    "san_andreas": "M",
+    "vice_city": "?"
+   },
+   "ingame_status": "nicht fahrbar (Mission)",
+   "top_view_refs": [
+    "cs_boat"
+   ],
+   "real_vehicle": {
+    "candidate": "rotes Sportboot (Typ)",
+    "status": "offen",
+    "sources": [
+     "Q1",
+     "Q3"
+    ]
+   },
+   "notes": "Q3: 'nicht betretbar'. Missionen: Geldübergabe an der Eaglewood-Brücke (Q1 [1283]), No Chins Boot (Q1 [2080]/[2082]).",
+   "damage_levels": "3",
+   "tri_budget": "300–1.000",
+   "prototype": false,
+   "city_sources": [
+    "Q1",
+    "Q3"
+   ]
+  },
+  {
+   "id": "helicopter",
+   "name": "Helicopter",
+   "fxt": [
+    "car88"
+   ],
+   "group": "air",
+   "category": "Hubschrauber",
+   "cities": {
+    "liberty_city": "D",
+    "san_andreas": "D",
+    "vice_city": "D"
+   },
+   "ingame_status": "ungenutzt (nur Datenbestand)",
+   "top_view_refs": [],
+   "real_vehicle": {
+    "candidate": "offen",
+    "status": "offen",
+    "sources": [
+     "Q2",
+     "Q4"
+    ]
+   },
+   "notes": "Typ 88 ohne FXT-Eintrag; Q2: nur per manuell ergänztem FXT-Eintrag nutzbar ('fährt wie ein LKW'); Sprite im BUS-Bereich der G24 (Q4).",
+   "damage_levels": "3",
+   "tri_budget": "500–1.500",
+   "prototype": false,
+   "city_sources": [
+    "Q2",
+    "Q4"
+   ]
+  }
+ ]
+}

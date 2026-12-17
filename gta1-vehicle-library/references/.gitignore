@@ -1,0 +1,6 @@
+# Originalgrafiken (c) DMA Design / Rockstar Games – nur lokale Referenz, nicht einchecken.
+*
+!.gitignore
+!README.md
+!*/
+!real-vehicles/SOURCES.md
