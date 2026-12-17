@@ -28,6 +28,27 @@
 | Schienenfahrzeuge | Ursprung Wagenmitte auf Schienenoberkante; Kupplungs-Empties `COUPLER_F` / `COUPLER_R` |
 | Transformationen | angewendet (Scale = 1, Rotation = 0) |
 
+## Lichter
+
+Jede Leuchte ist ein **eigenes Objekt** mit Emissionsmaterial. Engines können sie so einzeln schalten (Abblendlicht, Bremse, Blinker links/rechts). Der Ursprung liegt in der Leuchtenmitte, die lokale −Y-Achse zeigt in Abstrahlrichtung.
+
+| Objekt | Material | Farbe | Fahrzeuge |
+|---|---|---|---|
+| `<id>__light_head_L/R` | `M_light_head` | warmweiß | alle Straßenfahrzeuge, Boote |
+| `<id>__light_ind_FL/FR/RL/RR` | `M_light_indicator` | orange | Pkw, Transporter, Lkw, Busse, Motorräder |
+| `<id>__light_tail_L/R` | `M_light_tail` | dunkelrot | alle Straßenfahrzeuge |
+| `<id>__light_brake_L/R` | `M_light_brake` | hellrot | alle Straßenfahrzeuge |
+| `<id>__light_reverse_L/R` | `M_light_reverse` | weiß | Pkw, Transporter |
+| `<id>__light_beacon_<n>` | `M_light_beacon_blue` / `_red` / `_amber` | Blau, Rot, Gelb | Polizei, Feuerwehr, Krankenwagen, Abschleppwagen |
+| `<id>__light_marker_<n>` | `M_light_marker` | orange | Lkw, Busse (Umrissleuchten) |
+| `<id>__light_head_F` / `__light_tail_R` | wie oben | weiß / rot | Züge und Tram (Spitzen- und Schlusslicht an beiden Enden) |
+| `<id>__light_nav_L/R`, `__light_strobe` | `M_light_nav_red/green`, `M_light_strobe` | rot, grün, weiß | Hubschrauber, Boote |
+
+* **Position:** Lage und Größe der Scheinwerfer, Rückleuchten und Lichtbalken werden am Sprite abgelesen, sofern sie dort sichtbar sind. Blinker, Rückfahr- und Umrissleuchten gibt es im Original nicht. Sie werden klein und an der realen Vorbildposition ergänzt, damit sie die Draufsicht nicht verändern.
+* **Zustände:** Jedes Lichtmaterial gibt es zweimal, aus (`_off`, nur Grundfarbe) und an (Emission). Im GLB werden sie als Materialvarianten exportiert (`lights_off`, `lights_on`, bei Einsatzfahrzeugen zusätzlich `beacons_on`).
+* **Schaden:** DMG1 zerstört einen Scheinwerfer (`M_light_broken`). Ab DMG2 sind die Leuchten einer Seite zerstört. Bei DMG3 fehlen alle Leuchten oder sind dunkel.
+* Zusätzlich setzt der Generator Empties `<id>__LIGHTSRC_<name>` als Ansatzpunkte für echte Lichtquellen in der Engine.
+
 ## Benennung
 
 ```
@@ -35,7 +56,7 @@ Collection  VEH_<id>                     z. B. VEH_beast_gts
   Collection  <id>__DMG0 .. <id>__DMG3   Schadensstufen (0 = intakt)
     Objekt    <id>__body                 Karosserie
     Objekt    <id>__glass                Scheiben
-    Objekt    <id>__lights               Lichtflächen
+    Objekt    <id>__light_<funktion>_<seite>  einzelne Leuchten (siehe „Lichter“)
     Objekt    <id>__wheel_FL|FR|RL|RR    Räder (Bikes: wheel_F, wheel_R)
     Objekt    <id>__part_<name>          lose Teile (bumper_F, door_L, ladder, turret …)
   Empties     <id>__COUPLER_F|R, <id>__SEAT, <id>__EXHAUST …
