@@ -19,12 +19,13 @@ Jede Zone ist im Spec-File als Bereich im Grundriss definiert. Der Generator ver
 
 ## Technische Umsetzung
 
-* **Separate Geometrievarianten** je Stufe in eigenen Collections (`<id>__DMG0..3`). Die Stufen DMG1–DMG3 werden **deterministisch** aus DMG0 erzeugt: fester Seed pro Fahrzeug, reproduzierbar.
+* **Separate Geometrievarianten** je Stufe in eigenen Collections (`<id>__DMG0..3`). In der `.blend` tragen Objekte der Stufen 1–3 das Suffix `__DMG<n>`; im GLB heißen sie wieder wie in DMG0. Die Stufen DMG1–DMG3 werden **deterministisch** aus DMG0 erzeugt: fester Seed pro Fahrzeug, reproduzierbar.
   * Dellen: Vertex-Verschiebung nach innen mit Abfall zum Zonenrand; zusätzliche Schnitte nur dort, wo nötig, um das Budget zu halten.
   * Stauchung: Front- oder Heckstationen werden in Längsrichtung zusammengeschoben.
   * Lose Teile (Stoßfänger, Haube, Türen) sind eigene Objekte. Sie werden verschoben, gekippt oder entfernt.
 * **Shape Keys** werden nicht verwendet: Vorschaubilder und Engines brauchen fertige Stufen, und Morph Targets vergrößern jedes GLB.
-* **Materialien**: `M_glass_cracked` und `M_glass_hole` (eigene Pixeltexturen), Lackschäden und Ruß als Vertex Colors, die mit der Lackfarbe multipliziert werden. Dadurch funktionieren Schäden mit allen Farbvarianten. `M_burnt` für Wracks.
+* **Materialien**: Schäden sind **Materialwechsel pro Fläche** über die Materialrolle: Lack → `paint_scratched` (Kratzer), `soot` (Ruß), `burnt`/`rust` (ausgebrannt); Glas → `glass_cracked` / `glass_hole`; Leuchte → `light_broken` / `light_off`. So sehen Schäden in jedem Renderer gleich aus (auch Workbench und Engines ohne Vertex-Color-Unterstützung). Lackabhängige Schadensmaterialien (`paint_scratched`) werden mit den Farbvarianten mitgeführt; Ruß, Rost und Brand sind farbunabhängig.
+* **Umsetzung im Code:** `blender/generators/damage.py` – `damage_road()` (4 Stufen) und `damage_rail()` (3 Stufen). Zonen: Ecken FL/FR/RL/RR aus dem Grundriss, Windschutzscheibe und Kabine aus `spec.json` (`zones`).
 * **Export**: eine GLB-Datei pro Stufe (`<id>.glb`, `<id>_dmg1.glb` … `<id>_dmg3.glb`).
 
 ## Sonderfälle

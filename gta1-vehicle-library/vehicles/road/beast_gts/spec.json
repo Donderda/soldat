@@ -1,0 +1,82 @@
+{
+  "id": "beast_gts",
+  "category": "road",
+  "class": "sport",
+  "ref": "c1_m0",
+  "ref_city": "liberty-city",
+  "real": {"vehicle": "Dodge Viper GTS (wahrscheinlich)", "length_m": 4.49, "height_m": 1.19},
+  "seed": 101,
+  "notes": "Langgestreckte Haube mit Hutze, Doppel-Rennstreifen über die ganze Länge, kurzes Fließheck mit großer Heckscheibe.",
+  "body": {
+    "zt": [[0, 0.7], [2, 0.82], [6, 0.86], [15, 1.24], [30, 1.24], [38, 0.92], [44, 0.88], [60, 0.8], [64, 0.62]],
+    "zs": [[0, 0.62], [6, 0.74], [38, 0.78], [60, 0.7], [64, 0.52]],
+    "zb": [[0, 0.24], [64, 0.22]],
+    "wt": [[0, 0.8], [6, 0.86], [15, 0.68], [30, 0.68], [38, 0.84], [60, 0.84], [64, 0.78]],
+    "max_gap": 6,
+    "extra_breaks_px": [9.5, 12.5],
+    "outline_fix": {"30": [2, 30], "31": [2, 30]}
+  },
+  "defaults": {"top": "paint", "side": "paint", "front": "paint_dark", "rear": "paint_dark", "bottom": "underbody"},
+  "topmap": [
+    [0, 64, 0, 33, "paint"],
+    [0, 64, 0, 2, "paint_dark"],
+    [0, 64, 31, 33, "paint_dark"],
+    [6, 15, 4, 29, "glass_light"],
+    [15, 31, 1, 7, "glass"],
+    [15, 31, 26, 32, "glass"],
+    [31, 38, 3, 30, "glass"],
+    [32, 37, 12, 21, "glass_light"],
+    [0, 31, 12.5, 15.5, "stripe"],
+    [0, 31, 17.5, 20.5, "stripe"],
+    [38, 64, 12.5, 15.5, "stripe"],
+    [38, 64, 17.5, 20.5, "stripe"],
+    [38, 40, 3, 30, "paint_dark"]
+  ],
+  "parts": [
+    {"name": "bumper_F", "x": [62, 64.4], "y": [8, 25], "z": [0.22, 0.46], "mat": "trim"},
+    {"name": "bumper_R", "x": [-0.4, 1.6], "y": [8, 25], "z": [0.26, 0.52], "mat": "trim"},
+    {
+      "name": "scoop",
+      "x": [55.5, 58.5],
+      "y": [13.5, 19.5],
+      "z": [0.8, 0.9],
+      "mat": "paint_dark",
+      "taper": 0.03
+    },
+    {"name": "mirror", "x": [30, 32], "y": [0, 2], "z": [0.8, 0.9], "mat": "paint", "mirror": true}
+  ],
+  "lights": [
+    {"name": "head", "kind": "head", "x": [54, 60], "y": [3.5, 9], "z": [0.8, 0.86], "mirror": true},
+    {"name": "ind_F", "kind": "indicator", "x": [60.5, 62.5], "y": [7, 9], "z": [0.4, 0.48], "mirror": true},
+    {"name": "tail", "kind": "tail", "x": [-0.1, 1.5], "y": [8.5, 11], "z": [0.58, 0.68], "mirror": true},
+    {"name": "brake", "kind": "brake", "x": [-0.1, 1.5], "y": [11, 12.5], "z": [0.58, 0.68], "mirror": true},
+    {"name": "ind_R", "kind": "indicator", "x": [-0.1, 1.5], "y": [8.5, 11], "z": [0.5, 0.57], "mirror": true},
+    {
+      "name": "reverse",
+      "kind": "reverse",
+      "x": [-0.1, 1.5],
+      "y": [12.5, 14],
+      "z": [0.58, 0.68],
+      "mirror": true
+    }
+  ],
+  "wheels": {"front_x": 51, "rear_x": 11, "radius": 0.34, "width": 0.3, "y_inset": 1.0, "sides": 8, "rim": 0.62},
+  "palette": {
+    "glass": "#232333",
+    "glass_light": "#6b6b63",
+    "paint": "#1b2b53",
+    "paint_dark": "#1b1b2b",
+    "stripe": "#a7afa7",
+    "light_head": "#a1a6a1"
+  },
+  "zones": {"windscreen": [31, 38], "cabin": [6, 38], "roof_base": 0.86},
+  "liveries": {
+    "san_andreas": {
+      "glass": "#312121",
+      "glass_light": "#636b6b",
+      "paint": "#521821",
+      "paint_dark": "#291818",
+      "stripe": "#a9a5ad"
+    }
+  }
+}

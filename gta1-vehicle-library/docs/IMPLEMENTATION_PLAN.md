@@ -1,6 +1,6 @@
 # Umsetzungsplan
 
-Stand: Phase 1–3 abgeschlossen (Recherche, Katalog, Vorbilder) – auf Basis der Original-Spieldaten. Phase 4 (Blender-Grundsystem) beginnt nach Freigabe dieses Plans.
+Stand: Phase 1–5 abgeschlossen. Die drei Prototypen sind gebaut und geprüft; Phase 6 (Abnahme) steht aus. Die Massenmodellierung beginnt erst nach der Abnahme.
 
 ## 1. Leitprinzip: Draufsicht-Treue
 
@@ -37,18 +37,20 @@ Die Referenz ist das **Original-Sprite aus den Stildateien** (`STYLE00x.G24`), l
 
 | Baustein | Datei | Aufgabe |
 |---|---|---|
-| Spec-Format | `blender/generators/spec.py` | Dataclasses: Grundriss, Stationen, Querschnitte, Räder, Lichter, Lackzonen, Komponenten |
-| Karosserie | `blender/generators/body.py` | Loft aus Querschnitten an den Stationen → kantiges Low-Poly-Mesh mit Flat Shading |
-| Räder & Achsen | `blender/generators/wheels.py` | 6- bis 8-seitige Räder als separate Objekte, Pivot in der Nabe, Lenkachse vorne |
-| Fenster | `blender/generators/glass.py` | Scheiben als eigene Flächen (leicht eingesetzt), Material `M_glass` / `M_glass_broken` |
-| Beleuchtung | `blender/generators/lights.py` | Scheinwerfer, Rück-, Blink- und Blaulichter als Flächen mit Emission (nur Grundfarbe, kein Bloom) |
-| Materialien | `blender/materials/library.py` | gemeinsame Palette, nur Base Color und optional Emission, Roughness 1, kein Metallic, kein Normal Mapping |
-| Farbvarianten | `blender/materials/variants.py` | Lackvarianten je Stadt/Original-Palette, Export über `KHR_materials_variants` |
-| Schäden | `blender/generators/damage.py` | 4 Stufen, siehe `DAMAGE_SYSTEM.md` |
-| Sonderbausteine | `blender/generators/rail.py`, `bike.py`, `boat.py`, `heli.py`, `trailer.py` | Drehgestelle, Kupplungen, Gabel/Lenker, Rumpf, Rotoren, Sattelkupplung |
-| Szene/Datei | `blender/templates/vehicle_scene.py` | Collections, Benennung, Einheiten, Ursprung (siehe `MODELING_GUIDELINES.md`) |
-| Pipeline | `blender/scripts/build_vehicle.py`, `build_all.py` | Spec → `.blend` → GLB/FBX → Vorschaubilder → Statistik |
-| Rendering | `blender/scripts/render_previews.py` | 5 Ansichten plus Draufsicht für den Vergleich, Workbench-Renderer mit Flat-Beleuchtung |
+| Spec-Format | `vehicles/<kat>/<id>/spec.json`, beschrieben in `docs/BLENDER_SYSTEM.md` | Höhenverlauf, Dachbreite, Farbzonen (topmap/sidemap/frontmap), Teile, Leuchten, Räder, Türen, Kupplungen, Drehgestelle, Palette |
+| Koordinaten | `blender/generators/frame.py` | Sprite-Grundriss (px) ↔ Blender (m), 0,075 m/px |
+| Karosserie | `blender/generators/body.py` | Loft über Stationen; Breite = pixelgenauer Sprite-Umriss; Zonenkanten als Teilungen; Materialrolle je Fläche |
+| Teile, Leuchten, Räder | `blender/generators/assemble.py`, `meshutil.py` | Quader-Teile, gespiegelte Leuchten als Einzelobjekte, 8-seitige Räder mit Felge |
+| Schiene | `blender/generators/rail.py` | Wagenkasten mit Dachprofil und Fensterband, Türen, Dachaufbauten, Kupplungen, Drehgestelle, Radsätze |
+| Schäden | `blender/generators/damage.py` | deterministische Stufen für Straße und Schiene, siehe `DAMAGE_SYSTEM.md` |
+| Materialien | `blender/materials/library.py` | gemeinsame Palette, nur Base Color (+ Emission für eingeschaltete Leuchten), Roughness 1 |
+| Varianten | `blender/materials/variants.py` | Original-Umfärbungen je Stadt, Stadtlackierungen, Lichtzustände → `KHR_materials_variants` |
+| Szene | `blender/templates/vehicle_scene.py` | Collections, Einheiten, Farbmanagement |
+| Pipeline | `blender/scripts/build_vehicle.py` | Spec → `.blend` → GLB/FBX → Vorschauen → QS → Statistik → Modell-README |
+| Rendering | `blender/scripts/render.py`, `previews.py` | Workbench: 5 Ansichten, Übersichtsblätter, Draufsicht im Sprite-Raster |
+| QS | `blender/scripts/qa.py`, `tests/test_models.py` | IoU und ΔE gegen das Sprite, Datei-, GLB-, Budget- und Schadensprüfungen |
+| Zugverband | `blender/scripts/compose_train.py` | Wagen über die Kupplungs-Empties zu einem Verband zusammensetzen |
+| Palette messen | `tools/measure_palette.py` | mittlere Zonenfarben und Stadtlackierungen am lokalen Sprite messen → `spec.json` |
 
 Technik: `bpy` als Python-Modul (PyPI `bpy` 5.x, headless, ohne GUI). Alle Modelle werden
 **vollständig per Skript erzeugt** und sind damit reproduzierbar. Manuelle Nacharbeit in Blender ist
@@ -61,9 +63,9 @@ erlaubt, muss aber im Spec-File oder als Patch-Skript festgehalten werden.
 | 1 | Recherche GTA-1-Fahrzeuge | Quellen Q1–Q8 inkl. Original-Stildateien, Typ-IDs, Stadtzuordnung | ✅ |
 | 2 | Fahrzeugkatalog | `VEHICLE_CATALOG.md`, `data/vehicles.json` (61 Modelleinheiten) | ✅ |
 | 3 | Reale Vorbilder | `REAL_VEHICLE_REFERENCES.md` mit Statusstufen | ✅ |
-| 4 | Blender-Grundsystem | Generatoren, Material-Bibliothek, Export, Renderer, Draufsicht-Test | ⏳ |
-| 5 | 3 Prototypen | **Beast GTS** (Sportwagen), **Portsmouth** (Limousine), **Train** (Triebwagen + Mittelwagen) – je mit allen Schadensstufen und Farbvarianten | |
-| 6 | Visuelle QS | Vergleichsblätter, IoU/ΔE-Werte, 5 Ansichten → **Abnahme durch dich** | |
+| 4 | Blender-Grundsystem | Generatoren, Material-Bibliothek, Export, Renderer, Draufsicht-Test | ✅ |
+| 5 | 3 Prototypen | **Beast GTS** (Sportwagen), **Portsmouth** (Limousine), **Train** (Triebwagen + Mittelwagen) – je mit allen Schadensstufen und Farbvarianten | ✅ |
+| 6 | Visuelle QS | Vergleichsblätter, IoU/ΔE-Werte, 5 Ansichten → **Abnahme durch dich** | ⏳ wartet auf Abnahme |
 | 7 | Stilüberarbeitung | Anpassung von Generatoren und Grenzwerten nach Feedback | |
 | 8 | Restliche Flotte | in Paketen: (a) Pkw mit Draufsicht, (b) Nutzfahrzeuge und Busse, (c) Einsatz- und Militärfahrzeuge, (d) Zweiräder, (e) Tram, Boot, Hubschrauber | |
 | 9 | Schadensvarianten | für alle geeigneten Modelle | |

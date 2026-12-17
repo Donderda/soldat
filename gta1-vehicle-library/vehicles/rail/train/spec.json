@@ -1,0 +1,263 @@
+{
+  "id": "train",
+  "category": "rail",
+  "class": "train",
+  "ref_city": "liberty-city",
+  "real": {"vehicle": "U-Bahn-/Metro-Triebwagen (umstritten, siehe Katalog)", "length_m": null, "height_m": 3.7},
+  "seed": 303,
+  "notes": "Zug aus Triebwagen (lead) und Mittelwagen (middle). Wagen einzeln exportierbar und über compose_train.py zu Verbänden kombinierbar.",
+  "cars": {
+    "lead": {
+      "ref": "c1_train_1",
+      "notes": "Triebwagen mit Führerstand vorne (rechts im Sprite), zwei Klimaaggregate und Lüftergitter auf dem Dach.",
+      "body": {
+        "zb": [[0, 1.0], [124, 1.0]],
+        "upper": [[1.0, 2.85], [0.85, 3.1], [0.7, 3.25], [0.5, 3.35]],
+        "upper_dz": [[0, 0], [117, 0], [124, -0.55]],
+        "side_breaks_z": [1.3, 1.95, 2.6],
+        "max_gap": 8,
+        "bottom_inset": 1.0,
+        "outline_fix": {"121": [5, 34], "122": [7, 32], "123": [10, 29]}
+      },
+      "defaults": {"top": "roof", "side": "paint_light", "front": "roof", "rear": "paint_dark", "bottom": "underbody"},
+      "topmap": [
+        [0, 124, 0, 40, "roof"],
+        [0, 124, 0, 3, "paint2_dark"],
+        [0, 124, 37, 40, "paint2_dark"],
+        [0, 124, 3, 6, "paint"],
+        [0, 124, 34, 37, "paint"],
+        [0, 124, 6, 9.5, "paint_light"],
+        [0, 124, 30.5, 34, "paint_light"],
+        [97, 124, 0, 40, "paint_dark"],
+        [105, 118, 8, 32, "roof_dark"],
+        [119, 124, 0, 40, "glass"]
+      ],
+      "sidemap": [
+        [0, 130, 1.0, 1.3, "paint2_dark"],
+        [3, 15, 1.95, 2.6, "glass"],
+        [31, 55, 1.95, 2.6, "glass"],
+        [71, 96, 1.95, 2.6, "glass"],
+        [107, 117, 1.95, 2.6, "glass"]
+      ],
+      "parts": [
+        {
+          "name": "ac_1",
+          "x": [11, 36],
+          "y": [11, 29],
+          "z": [3.3, 3.58],
+          "mat": "roof_dark",
+          "top_mat": "roof_light",
+          "taper": 0.04
+        },
+        {
+          "name": "ac_2",
+          "x": [68, 93],
+          "y": [11, 29],
+          "z": [3.3, 3.58],
+          "mat": "roof_dark",
+          "top_mat": "roof_light",
+          "taper": 0.04
+        },
+        {
+          "name": "vent",
+          "x": [41, 54],
+          "y": [17, 28],
+          "z": [3.3, 3.42],
+          "mat": "roof_dark",
+          "top_mat": "roof_dark"
+        },
+        {"name": "gangway_R", "x": [-0.6, 0.6], "y": [9, 31], "z": [1.05, 3.0], "mat": "trim"}
+      ],
+      "doors": [
+        {"x": [16, 30], "z": [1.05, 2.75], "glass_from": 1.95},
+        {"x": [56, 70], "z": [1.05, 2.75], "glass_from": 1.95},
+        {"x": [99, 105], "z": [1.05, 2.75], "glass_from": 1.95}
+      ],
+      "lights": [
+        {
+          "name": "head",
+          "kind": "head",
+          "x": [122.8, 124.3],
+          "y": [11, 14],
+          "z": [1.45, 1.65],
+          "mirror": true
+        },
+        {
+          "name": "tail",
+          "kind": "tail",
+          "x": [122.8, 124.3],
+          "y": [14.5, 16.5],
+          "z": [1.45, 1.65],
+          "mirror": true
+        }
+      ],
+      "couplers": [{"end": "F", "x": [121, 125.5], "z": 1.05}, {"end": "R", "x": [-4.5, 0], "z": 1.05}],
+      "bogies": {
+        "front_x": 102,
+        "rear_x": 20,
+        "gauge": 1.8,
+        "wheelbase": 2.1,
+        "wheel_radius": 0.42,
+        "frame_length": 3.0,
+        "frame_z": [0.62, 0.9],
+        "wheel_width": 0.14,
+        "wheel_sides": 8
+      },
+      "zones": {},
+      "palette": {
+        "glass": "#0c1018",
+        "paint": "#29294a",
+        "paint2_dark": "#182918",
+        "paint_dark": "#081029",
+        "paint_light": "#395273",
+        "roof": "#4a7bb5",
+        "roof_dark": "#396ba5",
+        "roof_light": "#949cef"
+      },
+      "liveries": {
+        "vice_city": {
+          "glass": "#18100c",
+          "paint": "#4a3d21",
+          "paint2_dark": "#1f1029",
+          "paint_dark": "#290c08",
+          "paint_light": "#733d39",
+          "roof": "#b54a4c",
+          "roof_dark": "#a53c39",
+          "roof_light": "#efb794"
+        },
+        "san_andreas": {
+          "glass": "#18100c",
+          "paint": "#4a3d21",
+          "paint2_dark": "#1f1029",
+          "paint_dark": "#290c08",
+          "paint_light": "#733d39",
+          "roof": "#b54a4c",
+          "roof_dark": "#a53c39",
+          "roof_light": "#efb794"
+        }
+      },
+      "frontmap": [[3, 37, 2.0, 2.65, "glass"]]
+    },
+    "middle": {
+      "ref": "c1_train_0",
+      "notes": "Mittelwagen ohne Führerstand, drei Dachmodule mit Lüfterrippen, Übergänge an beiden Enden.",
+      "body": {
+        "zb": [[0, 1.0], [122, 1.0]],
+        "upper": [[1.0, 2.85], [0.85, 3.1], [0.7, 3.25], [0.5, 3.35]],
+        "side_breaks_z": [1.3, 1.95, 2.6],
+        "max_gap": 8,
+        "bottom_inset": 1.0
+      },
+      "defaults": {
+        "top": "roof",
+        "side": "paint_light",
+        "front": "paint_dark",
+        "rear": "paint_dark",
+        "bottom": "underbody"
+      },
+      "topmap": [
+        [0, 122, 0, 40, "roof"],
+        [0, 122, 0, 3, "paint_dark"],
+        [0, 122, 37, 40, "paint_dark"],
+        [0, 122, 3, 6, "paint2"],
+        [0, 122, 34, 37, "paint2"],
+        [0, 122, 6, 8, "paint"],
+        [0, 122, 32, 34, "paint"],
+        [0, 122, 8, 11.5, "paint_light"],
+        [0, 122, 28.5, 32, "paint_light"],
+        [0, 5, 0, 40, "paint_dark"],
+        [117, 122, 0, 40, "paint_dark"]
+      ],
+      "sidemap": [
+        [0, 130, 1.0, 1.3, "paint2_dark"],
+        [3, 17, 1.95, 2.6, "glass"],
+        [33, 53, 1.95, 2.6, "glass"],
+        [69, 89, 1.95, 2.6, "glass"],
+        [105, 119, 1.95, 2.6, "glass"]
+      ],
+      "parts": [
+        {
+          "name": "ac_1",
+          "x": [22, 31],
+          "y": [13, 27],
+          "z": [3.3, 3.55],
+          "mat": "roof_dark",
+          "top_mat": "roof_light",
+          "taper": 0.03
+        },
+        {
+          "name": "ac_2",
+          "x": [64, 73],
+          "y": [13, 27],
+          "z": [3.3, 3.55],
+          "mat": "roof_dark",
+          "top_mat": "roof_light",
+          "taper": 0.03
+        },
+        {
+          "name": "ac_3",
+          "x": [105, 113],
+          "y": [13, 27],
+          "z": [3.3, 3.55],
+          "mat": "roof_dark",
+          "top_mat": "roof_light",
+          "taper": 0.03
+        },
+        {"name": "rib_1a", "x": [31, 49], "y": [14, 16], "z": [3.3, 3.4], "mat": "roof_light"},
+        {"name": "rib_1b", "x": [31, 49], "y": [19, 21], "z": [3.3, 3.4], "mat": "roof_light"},
+        {"name": "rib_1c", "x": [31, 49], "y": [24, 26], "z": [3.3, 3.4], "mat": "roof_light"},
+        {"name": "rib_2a", "x": [73, 87], "y": [14, 16], "z": [3.3, 3.4], "mat": "roof_light"},
+        {"name": "rib_2b", "x": [73, 87], "y": [19, 21], "z": [3.3, 3.4], "mat": "roof_light"},
+        {"name": "rib_2c", "x": [73, 87], "y": [24, 26], "z": [3.3, 3.4], "mat": "roof_light"},
+        {"name": "gangway_R", "x": [-0.6, 0.6], "y": [9, 31], "z": [1.05, 3.0], "mat": "trim"},
+        {"name": "gangway_F", "x": [121.4, 122.6], "y": [9, 31], "z": [1.05, 3.0], "mat": "trim"}
+      ],
+      "doors": [
+        {"x": [18, 32], "z": [1.05, 2.75], "glass_from": 1.95},
+        {"x": [54, 68], "z": [1.05, 2.75], "glass_from": 1.95},
+        {"x": [90, 104], "z": [1.05, 2.75], "glass_from": 1.95}
+      ],
+      "lights": [],
+      "couplers": [{"end": "F", "x": [122, 126.5], "z": 1.05}, {"end": "R", "x": [-4.5, 0], "z": 1.05}],
+      "bogies": {
+        "front_x": 102,
+        "rear_x": 20,
+        "gauge": 1.8,
+        "wheelbase": 2.1,
+        "wheel_radius": 0.42,
+        "frame_length": 3.0,
+        "frame_z": [0.62, 0.9],
+        "wheel_width": 0.14,
+        "wheel_sides": 8
+      },
+      "zones": {},
+      "palette": {
+        "paint": "#394a94",
+        "paint2": "#214a31",
+        "paint_dark": "#081021",
+        "paint_light": "#5a63ad",
+        "roof": "#84a5e7",
+        "roof_light": "#bdcef7"
+      },
+      "liveries": {
+        "vice_city": {
+          "paint": "#944d39",
+          "paint2": "#39214a",
+          "paint_dark": "#211008",
+          "paint_light": "#ad6952",
+          "roof": "#e79b84",
+          "roof_light": "#f7c6bd"
+        },
+        "san_andreas": {
+          "paint": "#944d39",
+          "paint2": "#39214a",
+          "paint_dark": "#211008",
+          "paint_light": "#ad6952",
+          "roof": "#e79b84",
+          "roof_light": "#f7c6bd"
+        }
+      }
+    }
+  },
+  "palette": {}
+}

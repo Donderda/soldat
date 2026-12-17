@@ -37,5 +37,7 @@ textlich genannt (`REAL_VEHICLE_REFERENCES.md`). Referenzfotos werden verlinkt, 
 | IGCD.net, GTA Wiki (Fandom), GTAForums | jeweilige Nutzungsbedingungen | nur Fakten (Vorbildzuordnungen), verlinkt |
 | Blender / bpy | GPL-2.0-or-later | Modellierung, Export, Rendering |
 | Pillow | MIT-CMU (HPND) | Sprite-Vermessung, Vergleichsblätter |
+| NumPy | BSD-3-Clause | Messungen, Draufsicht-QS |
+| DejaVu Sans (Schrift) | Bitstream-Vera-/DejaVu-Lizenz (frei, Weitergabe erlaubt) | Beschriftung der Vorschau-Übersichtsblätter |
 
 Jedes weitere externe Asset wird vor der Verwendung hier eingetragen.

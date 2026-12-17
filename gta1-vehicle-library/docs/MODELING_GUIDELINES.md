@@ -45,7 +45,7 @@ Jede Leuchte ist ein **eigenes Objekt** mit Emissionsmaterial. Engines können s
 | `<id>__light_nav_L/R`, `__light_strobe` | `M_light_nav_red/green`, `M_light_strobe` | rot, grün, weiß | Hubschrauber, Boote |
 
 * **Position:** Lage und Größe der Scheinwerfer, Rückleuchten und Lichtbalken werden am Sprite abgelesen, sofern sie dort sichtbar sind. Blinker, Rückfahr- und Umrissleuchten gibt es im Original nicht. Sie werden klein und an der realen Vorbildposition ergänzt, damit sie die Draufsicht nicht verändern.
-* **Zustände:** Jedes Lichtmaterial gibt es zweimal, aus (`_off`, nur Grundfarbe) und an (Emission). Im GLB werden sie als Materialvarianten exportiert (`lights_off`, `lights_on`, bei Einsatzfahrzeugen zusätzlich `beacons_on`).
+* **Zustände:** Standard ist „aus“ (nur Grundfarbe, wie im Sprite). Die eingeschalteten Materialien `M_<leuchte>_on` haben Emission. Im GLB stehen sie als Materialvarianten bereit: `lights_on` (Scheinwerfer, Rück- und Umrissleuchten), `all_lights_on` (zusätzlich Bremse, Blinker, Rückfahrlicht), `beacons_on` (Rundumleuchten). Einzelne Leuchten schaltet eine Engine direkt am jeweiligen Objekt.
 * **Schaden:** DMG1 zerstört einen Scheinwerfer (`M_light_broken`). Ab DMG2 sind die Leuchten einer Seite zerstört. Bei DMG3 fehlen alle Leuchten oder sind dunkel.
 * Zusätzlich setzt der Generator Empties `<id>__LIGHTSRC_<name>` als Ansatzpunkte für echte Lichtquellen in der Engine.
 
@@ -55,7 +55,6 @@ Jede Leuchte ist ein **eigenes Objekt** mit Emissionsmaterial. Engines können s
 Collection  VEH_<id>                     z. B. VEH_beast_gts
   Collection  <id>__DMG0 .. <id>__DMG3   Schadensstufen (0 = intakt)
     Objekt    <id>__body                 Karosserie
-    Objekt    <id>__glass                Scheiben
     Objekt    <id>__light_<funktion>_<seite>  einzelne Leuchten (siehe „Lichter“)
     Objekt    <id>__wheel_FL|FR|RL|RR    Räder (Bikes: wheel_F, wheel_R)
     Objekt    <id>__part_<name>          lose Teile (bumper_F, door_L, ladder, turret …)
@@ -64,6 +63,16 @@ Material    M_<name>                     gemeinsame Bibliothek, z. B. M_paint_pr
 ```
 
 IDs sind `snake_case` und entsprechen `data/vehicles.json`.
+
+## Scheiben
+
+Scheiben sind **Farbzonen der Karosserie** (Rolle `glass`, `glass_light`), kein eigenes Objekt. Die Karosserie bleibt so ein geschlossenes Mesh, und die Scheiben liegen exakt dort, wo sie im Sprite sind. Bei Schienenfahrzeugen sitzen die Türscheiben im jeweiligen Türobjekt.
+
+## Farben und Varianten
+
+* Zonenfarben werden am Sprite gemessen (Median je Zone, `tools/measure_palette.py`) und im Spec gespeichert; die Original-Pixel selbst werden nicht übernommen.
+* Farbvarianten stammen aus den Original-Stildateien: `remap24` = 12 HLS-Verschiebungen je Fahrzeug und Stadt. **Annahme:** Farbton in Grad, Helligkeit und Sättigung in Prozentpunkten (±100). Die Umfärbungen einer Stadt werden auf die Grundfarben **dieser** Stadt angewandt (z. B. Beast GTS: LC blau, SA weinrot).
+* Lackabhängige Rollen (`paint*`, `roof*`) werden umgefärbt; Streifen, Glas, Chrom und Leuchten bleiben.
 
 ## Polygonbudget (Dreiecke, intakte Stufe, ohne Räder)
 
@@ -80,12 +89,12 @@ IDs sind `snake_case` und entsprechen `data/vehicles.json`.
 | Hubschrauber | 500–1.500 |
 | Motorräder | 300–800 |
 
-Richtwerte, keine Grenzen: Wiedererkennbarkeit geht vor. Überschreitungen werden in der Modelldokumentation begründet.
+Richtwerte, keine Grenzen: Wiedererkennbarkeit geht vor. Überschreitungen werden im Spec (`budget_note`) und in der Modelldokumentation begründet. Bei Schienenfahrzeugen zählen Drehgestelle und Radsätze wie Räder nicht zum Budget.
 
 ## Qualitätskriterien
 
 1. Draufsicht-IoU ≥ 0,92 gegenüber dem Sprite (sofern vorhanden).
-2. Farbzonen-ΔE ≤ 12 (wird an den Prototypen kalibriert).
+2. Farbzonen-ΔE (CIE76, Mittel über ein 16×8-Raster) ≤ 15. An den Prototypen kalibriert: Die Sprites enthalten eingebackene Schattierung, die flache Low-Poly-Farbflächen nicht nachbilden; 9–14 entsprechen sichtbar „gleich“.
 3. Keine nicht-mannigfaltigen Kanten in geschlossenen Karosserieteilen, keine doppelten Vertices, Normalen nach außen.
 4. Alle Objekte mit Flat Shading, ohne Modifier im Export.
 5. GLB lädt fehlerfrei (glTF-Validator) und hat die richtige Ausrichtung.

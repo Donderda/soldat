@@ -1,0 +1,219 @@
+{
+  "id": "train",
+  "units": {
+    "train_lead": {
+      "levels": {
+        "DMG0": {
+          "objects": 23,
+          "tris_total": 2006,
+          "tris_without_wheels": 1278,
+          "per_object": {
+            "body": 974,
+            "part_ac_1": 12,
+            "part_ac_2": 12,
+            "part_vent": 12,
+            "part_gangway_R": 12,
+            "door_L1": 24,
+            "door_R1": 24,
+            "door_L2": 24,
+            "door_R2": 24,
+            "door_L3": 24,
+            "door_R3": 24,
+            "light_head_L": 12,
+            "light_head_R": 12,
+            "light_tail_L": 12,
+            "light_tail_R": 12,
+            "coupler_F": 32,
+            "coupler_R": 32,
+            "bogie_F": 84,
+            "wheelset_F1": 140,
+            "wheelset_F2": 140,
+            "bogie_R": 84,
+            "wheelset_R1": 140,
+            "wheelset_R2": 140
+          }
+        },
+        "DMG1": {
+          "objects": 23,
+          "tris_total": 2006,
+          "tris_without_wheels": 1278,
+          "per_object": {
+            "body": 974,
+            "part_ac_1": 12,
+            "part_ac_2": 12,
+            "part_vent": 12,
+            "part_gangway_R": 12,
+            "door_L1": 24,
+            "door_R1": 24,
+            "door_L2": 24,
+            "door_R2": 24,
+            "door_L3": 24,
+            "door_R3": 24,
+            "light_head_L": 12,
+            "light_head_R": 12,
+            "light_tail_L": 12,
+            "light_tail_R": 12,
+            "coupler_F": 32,
+            "coupler_R": 32,
+            "bogie_F": 84,
+            "wheelset_F1": 140,
+            "wheelset_F2": 140,
+            "bogie_R": 84,
+            "wheelset_R1": 140,
+            "wheelset_R2": 140
+          }
+        },
+        "DMG2": {
+          "objects": 19,
+          "tris_total": 1934,
+          "tris_without_wheels": 1206,
+          "per_object": {
+            "body": 974,
+            "part_ac_1": 12,
+            "part_ac_2": 12,
+            "part_vent": 12,
+            "part_gangway_R": 12,
+            "door_L1": 24,
+            "door_R1": 24,
+            "door_L3": 24,
+            "door_R3": 24,
+            "light_tail_L": 12,
+            "light_tail_R": 12,
+            "coupler_F": 32,
+            "coupler_R": 32,
+            "bogie_F": 84,
+            "wheelset_F1": 140,
+            "wheelset_F2": 140,
+            "bogie_R": 84,
+            "wheelset_R1": 140,
+            "wheelset_R2": 140
+          }
+        }
+      },
+      "top_view": {
+        "iou": 0.9918,
+        "delta_e_mean": 8.43,
+        "delta_e_p90": 16.08,
+        "cells": 128
+      }
+    },
+    "train_middle": {
+      "levels": {
+        "DMG0": {
+          "objects": 26,
+          "tris_total": 2086,
+          "tris_without_wheels": 1358,
+          "per_object": {
+            "body": 1018,
+            "part_ac_1": 12,
+            "part_ac_2": 12,
+            "part_ac_3": 12,
+            "part_rib_1a": 12,
+            "part_rib_1b": 12,
+            "part_rib_1c": 12,
+            "part_rib_2a": 12,
+            "part_rib_2b": 12,
+            "part_rib_2c": 12,
+            "part_gangway_R": 12,
+            "part_gangway_F": 12,
+            "door_L1": 24,
+            "door_R1": 24,
+            "door_L2": 24,
+            "door_R2": 24,
+            "door_L3": 24,
+            "door_R3": 24,
+            "coupler_F": 32,
+            "coupler_R": 32,
+            "bogie_F": 84,
+            "wheelset_F1": 140,
+            "wheelset_F2": 140,
+            "bogie_R": 84,
+            "wheelset_R1": 140,
+            "wheelset_R2": 140
+          }
+        },
+        "DMG1": {
+          "objects": 26,
+          "tris_total": 2086,
+          "tris_without_wheels": 1358,
+          "per_object": {
+            "body": 1018,
+            "part_ac_1": 12,
+            "part_ac_2": 12,
+            "part_ac_3": 12,
+            "part_rib_1a": 12,
+            "part_rib_1b": 12,
+            "part_rib_1c": 12,
+            "part_rib_2a": 12,
+            "part_rib_2b": 12,
+            "part_rib_2c": 12,
+            "part_gangway_R": 12,
+            "part_gangway_F": 12,
+            "door_L1": 24,
+            "door_R1": 24,
+            "door_L2": 24,
+            "door_R2": 24,
+            "door_L3": 24,
+            "door_R3": 24,
+            "coupler_F": 32,
+            "coupler_R": 32,
+            "bogie_F": 84,
+            "wheelset_F1": 140,
+            "wheelset_F2": 140,
+            "bogie_R": 84,
+            "wheelset_R1": 140,
+            "wheelset_R2": 140
+          }
+        },
+        "DMG2": {
+          "objects": 24,
+          "tris_total": 2038,
+          "tris_without_wheels": 1310,
+          "per_object": {
+            "body": 1018,
+            "part_ac_1": 12,
+            "part_ac_2": 12,
+            "part_ac_3": 12,
+            "part_rib_1a": 12,
+            "part_rib_1b": 12,
+            "part_rib_1c": 12,
+            "part_rib_2a": 12,
+            "part_rib_2b": 12,
+            "part_rib_2c": 12,
+            "part_gangway_R": 12,
+            "part_gangway_F": 12,
+            "door_L1": 24,
+            "door_R1": 24,
+            "door_L3": 24,
+            "door_R3": 24,
+            "coupler_F": 32,
+            "coupler_R": 32,
+            "bogie_F": 84,
+            "wheelset_F1": 140,
+            "wheelset_F2": 140,
+            "bogie_R": 84,
+            "wheelset_R1": 140,
+            "wheelset_R2": 140
+          }
+        }
+      },
+      "top_view": {
+        "iou": 0.9992,
+        "delta_e_mean": 8.68,
+        "delta_e_p90": 15.34,
+        "cells": 128
+      }
+    }
+  },
+  "variants": {
+    "paint": [
+      "paint_original",
+      "livery_vice_city"
+    ],
+    "lights": [
+      "lights_on",
+      "all_lights_on"
+    ]
+  },
+  "build_seconds": 4.4
+}

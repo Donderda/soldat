@@ -1,0 +1,154 @@
+{
+  "id": "beast_gts",
+  "units": {
+    "beast_gts": {
+      "levels": {
+        "DMG0": {
+          "objects": 22,
+          "tris_total": 1236,
+          "tris_without_wheels": 996,
+          "per_object": {
+            "body": 792,
+            "part_bumper_F": 12,
+            "part_bumper_R": 12,
+            "part_scoop": 12,
+            "part_mirror_L": 12,
+            "part_mirror_R": 12,
+            "light_head_L": 12,
+            "light_head_R": 12,
+            "light_ind_F_L": 12,
+            "light_ind_F_R": 12,
+            "light_tail_L": 12,
+            "light_tail_R": 12,
+            "light_brake_L": 12,
+            "light_brake_R": 12,
+            "light_ind_R_L": 12,
+            "light_ind_R_R": 12,
+            "light_reverse_L": 12,
+            "light_reverse_R": 12,
+            "wheel_FL": 60,
+            "wheel_FR": 60,
+            "wheel_RL": 60,
+            "wheel_RR": 60
+          }
+        },
+        "DMG1": {
+          "objects": 22,
+          "tris_total": 1236,
+          "tris_without_wheels": 996,
+          "per_object": {
+            "body": 792,
+            "part_bumper_F": 12,
+            "part_bumper_R": 12,
+            "part_scoop": 12,
+            "part_mirror_L": 12,
+            "part_mirror_R": 12,
+            "light_head_L": 12,
+            "light_head_R": 12,
+            "light_ind_F_L": 12,
+            "light_ind_F_R": 12,
+            "light_tail_L": 12,
+            "light_tail_R": 12,
+            "light_brake_L": 12,
+            "light_brake_R": 12,
+            "light_ind_R_L": 12,
+            "light_ind_R_R": 12,
+            "light_reverse_L": 12,
+            "light_reverse_R": 12,
+            "wheel_FL": 60,
+            "wheel_FR": 60,
+            "wheel_RL": 60,
+            "wheel_RR": 60
+          }
+        },
+        "DMG2": {
+          "objects": 21,
+          "tris_total": 1224,
+          "tris_without_wheels": 984,
+          "per_object": {
+            "body": 792,
+            "part_bumper_F": 12,
+            "part_bumper_R": 12,
+            "part_scoop": 12,
+            "part_mirror_L": 12,
+            "light_head_L": 12,
+            "light_head_R": 12,
+            "light_ind_F_L": 12,
+            "light_ind_F_R": 12,
+            "light_tail_L": 12,
+            "light_tail_R": 12,
+            "light_brake_L": 12,
+            "light_brake_R": 12,
+            "light_ind_R_L": 12,
+            "light_ind_R_R": 12,
+            "light_reverse_L": 12,
+            "light_reverse_R": 12,
+            "wheel_FL": 60,
+            "wheel_FR": 60,
+            "wheel_RL": 60,
+            "wheel_RR": 60
+          }
+        },
+        "DMG3": {
+          "objects": 13,
+          "tris_total": 1128,
+          "tris_without_wheels": 888,
+          "per_object": {
+            "body": 792,
+            "part_bumper_R": 12,
+            "part_scoop": 12,
+            "light_tail_L": 12,
+            "light_tail_R": 12,
+            "light_brake_L": 12,
+            "light_brake_R": 12,
+            "light_reverse_L": 12,
+            "light_reverse_R": 12,
+            "wheel_FL": 60,
+            "wheel_FR": 60,
+            "wheel_RL": 60,
+            "wheel_RR": 60
+          }
+        }
+      },
+      "top_view": {
+        "iou": 0.9905,
+        "delta_e_mean": 13.6,
+        "delta_e_p90": 25.88,
+        "cells": 125
+      }
+    }
+  },
+  "variants": {
+    "paint": [
+      "paint_original",
+      "livery_san_andreas",
+      "paint_liberty_city_r00",
+      "paint_liberty_city_r01",
+      "paint_liberty_city_r02",
+      "paint_liberty_city_r03",
+      "paint_liberty_city_r04",
+      "paint_liberty_city_r06",
+      "paint_liberty_city_r07",
+      "paint_liberty_city_r08",
+      "paint_liberty_city_r09",
+      "paint_liberty_city_r10",
+      "paint_san_andreas_r00",
+      "paint_san_andreas_r01",
+      "paint_san_andreas_r02",
+      "paint_san_andreas_r03",
+      "paint_san_andreas_r04",
+      "paint_san_andreas_r05",
+      "paint_san_andreas_r06",
+      "paint_san_andreas_r07",
+      "paint_san_andreas_r08",
+      "paint_san_andreas_r09",
+      "paint_san_andreas_r10",
+      "paint_san_andreas_r11"
+    ],
+    "lights": [
+      "lights_on",
+      "all_lights_on"
+    ]
+  },
+  "build_seconds": 5.8
+}

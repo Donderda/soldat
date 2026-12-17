@@ -1,0 +1,48 @@
+{
+  "id": "portsmouth",
+  "category": "road",
+  "class": "sedan",
+  "ref": "c1_m58",
+  "ref_city": "liberty-city",
+  "real": {"vehicle": "Ford Crown Victoria (vermutet)", "length_m": 5.39, "height_m": 1.44},
+  "seed": 202,
+  "notes": "Klassische Stufenhecklimousine: langer Kofferraum, kurzes Dach mit heller Dachfläche, lange Haube mit Mittelfalz.",
+  "body": {
+    "zt": [[0, 0.82], [1.5, 0.9], [13, 0.92], [14.5, 0.94], [19, 1.3], [37, 1.3], [43, 0.94], [62, 0.9], [64, 0.8]],
+    "zs": [[0, 0.72], [2, 0.8], [62, 0.8], [64, 0.7]],
+    "zb": [[0, 0.26], [64, 0.26]],
+    "wt": [[0, 0.86], [2, 0.9], [13, 0.9], [19, 0.72], [37, 0.72], [43, 0.9], [62, 0.9], [64, 0.86]],
+    "max_gap": 6
+  },
+  "defaults": {"top": "paint", "side": "paint", "front": "paint_dark", "rear": "paint_dark", "bottom": "underbody"},
+  "topmap": [
+    [0, 64, 0, 31, "paint"],
+    [0, 64, 0, 1.5, "paint_dark"],
+    [0, 64, 29.5, 31, "paint_dark"],
+    [14, 19, 4, 27, "glass"],
+    [15, 42, 0, 4, "glass"],
+    [15, 42, 27, 31, "glass"],
+    [19, 37, 4, 27, "paint"],
+    [25, 37, 5, 26, "paint_light"],
+    [37, 43, 4, 27, "glass"],
+    [44, 64, 14.5, 16.5, "paint_dark"]
+  ],
+  "parts": [
+    {"name": "bumper_F", "x": [62.5, 64.4], "y": [2, 29], "z": [0.26, 0.5], "mat": "chrome"},
+    {"name": "bumper_R", "x": [-0.4, 1.5], "y": [2, 29], "z": [0.28, 0.52], "mat": "chrome"},
+    {"name": "grille", "x": [63, 64.2], "y": [10, 21], "z": [0.52, 0.74], "mat": "chrome"},
+    {"name": "mirror", "x": [40, 42], "y": [0.2, 1.4], "z": [0.94, 1.04], "mat": "paint_dark", "mirror": true}
+  ],
+  "lights": [
+    {"name": "head", "kind": "head", "x": [63, 64.2], "y": [3, 9], "z": [0.58, 0.72], "mirror": true},
+    {"name": "ind_F", "kind": "indicator", "x": [62.8, 64.1], "y": [3, 9], "z": [0.5, 0.56], "mirror": true},
+    {"name": "tail", "kind": "tail", "x": [-0.2, 1.0], "y": [2, 7], "z": [0.62, 0.78], "mirror": true},
+    {"name": "brake", "kind": "brake", "x": [-0.2, 1.0], "y": [7, 10], "z": [0.62, 0.78], "mirror": true},
+    {"name": "ind_R", "kind": "indicator", "x": [-0.2, 1.0], "y": [2, 7], "z": [0.56, 0.62], "mirror": true},
+    {"name": "reverse", "kind": "reverse", "x": [-0.2, 1.0], "y": [10, 12], "z": [0.62, 0.78], "mirror": true}
+  ],
+  "wheels": {"front_x": 51, "rear_x": 13, "radius": 0.34, "width": 0.28, "y_inset": 1.0, "sides": 8, "rim": 0.6},
+  "zones": {"windscreen": [37, 43], "cabin": [14, 43], "roof_base": 0.94},
+  "palette": {"glass": "#131b2b", "paint": "#536bbf", "paint_dark": "#435b93", "paint_light": "#8787cf"},
+  "liveries": {"san_andreas": {"glass": "#101829", "paint": "#526bbd", "paint_dark": "#425a90", "paint_light": "#8484ce"}}
+}
