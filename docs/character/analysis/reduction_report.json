@@ -1,0 +1,250 @@
+{
+  "input": "Meshy_Character_ORIGINAL.blend",
+  "input_sha256": "a22ce7a3b08a103d44ca0057702399721ce3719a7ce4ca40f8611d0923814ed1",
+  "source_object": "Mesh_0",
+  "source_triangles": 259449,
+  "lods": [
+    {
+      "object": "Body_LOD_4000",
+      "target_tris": 4000,
+      "regions": {
+        "body": {
+          "budget": 2000,
+          "before": 150928,
+          "after": 2712
+        },
+        "shoes": {
+          "budget": 400,
+          "before": 59904,
+          "after": 996
+        },
+        "hands": {
+          "budget": 400,
+          "before": 14050,
+          "after": 490
+        },
+        "head": {
+          "budget": 1200,
+          "before": 31342,
+          "after": 1284
+        }
+      },
+      "sliver_triangles": 10,
+      "triangles": 3998,
+      "vertices": 1981,
+      "repair": {
+        "before": {
+          "boundary_edges": 9,
+          "nonmanifold_edges": 16,
+          "nonmanifold_verts": 12
+        },
+        "after": {
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "nonmanifold_verts": 0
+        },
+        "verts_delta": -680,
+        "symmetrize": "+X mirrored to -X"
+      },
+      "nonmanifold_edges": 0,
+      "symmetry_error_mean_mm": 0.0,
+      "symmetry_error_max_mm": 0.0,
+      "bbox_min": [
+        -0.3561,
+        -0.1879,
+        -0.9513
+      ],
+      "bbox_max": [
+        0.3561,
+        0.1882,
+        0.951
+      ],
+      "orig_to_low_mean_mm": 0.352,
+      "orig_to_low_p99_mm": 1.63,
+      "low_to_orig_max_mm": 2.5,
+      "hausdorff_approx_mm": 17.84
+    },
+    {
+      "object": "Body_LOD_3000",
+      "target_tris": 3000,
+      "regions": {
+        "body": {
+          "budget": 1500,
+          "before": 150928,
+          "after": 2224
+        },
+        "shoes": {
+          "budget": 300,
+          "before": 59904,
+          "after": 904
+        },
+        "hands": {
+          "budget": 300,
+          "before": 14050,
+          "after": 390
+        },
+        "head": {
+          "budget": 900,
+          "before": 31342,
+          "after": 994
+        }
+      },
+      "sliver_triangles": 6,
+      "triangles": 3000,
+      "vertices": 1482,
+      "repair": {
+        "before": {
+          "boundary_edges": 9,
+          "nonmanifold_edges": 16,
+          "nonmanifold_verts": 12
+        },
+        "after": {
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "nonmanifold_verts": 0
+        },
+        "verts_delta": -680,
+        "symmetrize": "+X mirrored to -X"
+      },
+      "nonmanifold_edges": 0,
+      "symmetry_error_mean_mm": 0.0,
+      "symmetry_error_max_mm": 0.0,
+      "bbox_min": [
+        -0.3561,
+        -0.1867,
+        -0.9512
+      ],
+      "bbox_max": [
+        0.3561,
+        0.1882,
+        0.951
+      ],
+      "orig_to_low_mean_mm": 0.421,
+      "orig_to_low_p99_mm": 1.92,
+      "low_to_orig_max_mm": 2.46,
+      "hausdorff_approx_mm": 18.22
+    },
+    {
+      "object": "Body_LOD_1500",
+      "target_tris": 1500,
+      "regions": {
+        "body": {
+          "budget": 750,
+          "before": 150928,
+          "after": 1506
+        },
+        "shoes": {
+          "budget": 150,
+          "before": 59904,
+          "after": 758
+        },
+        "hands": {
+          "budget": 150,
+          "before": 14050,
+          "after": 248
+        },
+        "head": {
+          "budget": 450,
+          "before": 31342,
+          "after": 552
+        }
+      },
+      "sliver_triangles": 8,
+      "triangles": 1500,
+      "vertices": 732,
+      "repair": {
+        "before": {
+          "boundary_edges": 9,
+          "nonmanifold_edges": 16,
+          "nonmanifold_verts": 12
+        },
+        "after": {
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "nonmanifold_verts": 0
+        },
+        "verts_delta": -680,
+        "symmetrize": "+X mirrored to -X"
+      },
+      "nonmanifold_edges": 0,
+      "symmetry_error_mean_mm": 0.0,
+      "symmetry_error_max_mm": 0.0,
+      "bbox_min": [
+        -0.3561,
+        -0.1869,
+        -0.9512
+      ],
+      "bbox_max": [
+        0.3561,
+        0.1882,
+        0.951
+      ],
+      "orig_to_low_mean_mm": 1.019,
+      "orig_to_low_p99_mm": 4.21,
+      "low_to_orig_max_mm": 3.61,
+      "hausdorff_approx_mm": 13.61
+    },
+    {
+      "object": "Body_LOD_800",
+      "target_tris": 800,
+      "regions": {
+        "body": {
+          "budget": 400,
+          "before": 150928,
+          "after": 1168
+        },
+        "shoes": {
+          "budget": 80,
+          "before": 59904,
+          "after": 688
+        },
+        "hands": {
+          "budget": 80,
+          "before": 14050,
+          "after": 170
+        },
+        "head": {
+          "budget": 240,
+          "before": 31342,
+          "after": 342
+        }
+      },
+      "sliver_triangles": 10,
+      "triangles": 798,
+      "vertices": 381,
+      "repair": {
+        "before": {
+          "boundary_edges": 9,
+          "nonmanifold_edges": 16,
+          "nonmanifold_verts": 12
+        },
+        "after": {
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "nonmanifold_verts": 0
+        },
+        "verts_delta": -680,
+        "symmetrize": "+X mirrored to -X"
+      },
+      "nonmanifold_edges": 0,
+      "symmetry_error_mean_mm": 0.0,
+      "symmetry_error_max_mm": 0.0,
+      "bbox_min": [
+        -0.3564,
+        -0.1855,
+        -0.9513
+      ],
+      "bbox_max": [
+        0.3564,
+        0.185,
+        0.951
+      ],
+      "orig_to_low_mean_mm": 2.07,
+      "orig_to_low_p99_mm": 8.19,
+      "low_to_orig_max_mm": 9.17,
+      "hausdorff_approx_mm": 13.26
+    }
+  ],
+  "output": "assets/character/work/Character_LowPoly_v001.blend",
+  "input_unchanged_verified": true
+}

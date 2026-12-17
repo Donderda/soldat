@@ -1,0 +1,234 @@
+{
+  "input": "original_ref.blend",
+  "sha256": "a22ce7a3b08a103d44ca0057702399721ce3719a7ce4ca40f8611d0923814ed1",
+  "file_size_bytes": 16227272,
+  "blender_runtime": "5.3.1",
+  "file_saved_with": "4.4.30",
+  "scene": {
+    "name": "Scene",
+    "fps": 24,
+    "frame_start": 1,
+    "frame_end": 250,
+    "unit_system": "METRIC",
+    "unit_scale": 1.0
+  },
+  "datablocks": {
+    "objects": 1,
+    "meshes": 1,
+    "materials": 1,
+    "images": 0,
+    "textures": 0,
+    "armatures": 0,
+    "actions": 0,
+    "collections": 0,
+    "cameras": 0,
+    "lights": 0,
+    "node_groups": 0,
+    "shape_keys": 0
+  },
+  "objects": [
+    {
+      "name": "Mesh_0",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Scene Collection"
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_mode": "QUATERNION",
+      "rotation_euler_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "dimensions": [
+        0.7118,
+        0.3753,
+        1.9025
+      ],
+      "modifiers": [],
+      "vertex_groups": [],
+      "material_slots": [
+        "Material_0"
+      ],
+      "has_animation_data": false
+    }
+  ],
+  "meshes": {
+    "Mesh_0": {
+      "vertices": 129708,
+      "edges": 389174,
+      "faces": 259449,
+      "triangles": 259449,
+      "polygon_sizes": {
+        "3": 259449
+      },
+      "smooth_faces": 259449,
+      "uv_layers": [],
+      "color_attributes": [],
+      "attributes": [
+        [
+          "position",
+          "POINT",
+          "FLOAT_VECTOR"
+        ],
+        [
+          "custom_normal",
+          "CORNER",
+          "INT16_2D"
+        ]
+      ],
+      "has_custom_normals": true,
+      "shape_keys": false,
+      "islands": 1,
+      "largest_islands": [
+        {
+          "verts": 129708,
+          "bbox_min": [
+            -0.3558,
+            -0.1876,
+            -0.9519
+          ],
+          "bbox_max": [
+            0.356,
+            0.1877,
+            0.9506
+          ]
+        }
+      ],
+      "surface_area_m2": 2.8425,
+      "degenerate_faces_area_lt_1e10": 0,
+      "tiny_faces_area_lt_1e7": 1161,
+      "edge_length_m": {
+        "min": 0.000102996826171875,
+        "p5": 0.0006465986018621636,
+        "median": 0.0016884360253620672,
+        "p95": 0.012732975463034958,
+        "max": 0.09382400146840664
+      },
+      "bbox_min": [
+        -0.35581,
+        -0.18764,
+        -0.95191
+      ],
+      "bbox_max": [
+        0.35597,
+        0.18767,
+        0.95063
+      ],
+      "origin_offset_from_feet_center": [
+        -8e-05,
+        -2e-05,
+        0.95191
+      ],
+      "topology": {
+        "boundary_edges": 9,
+        "nonmanifold_edges_gt2_faces": 7,
+        "wire_edges": 0,
+        "loose_verts": 0,
+        "nonmanifold_verts": 12,
+        "inconsistent_winding_edges": 0,
+        "duplicate_verts": {
+          "1e-06": 0,
+          "0.0001": 0
+        }
+      },
+      "signed_volume_m3": 0.13081,
+      "normals_outward": true,
+      "proportions": {
+        "height_m": 1.9025,
+        "z_min": -0.9519088268280029,
+        "z_max": 0.9506306648254395,
+        "hand_bottom_z": -0.1369088268280022,
+        "hand_bottom_rel": 0.4284,
+        "crotch_z": -0.1369088268280022,
+        "crotch_rel": 0.4284,
+        "armpit_z": 0.35309117317199795,
+        "armpit_rel": 0.6859,
+        "neck_z": 0.7130911731719982,
+        "neck_rel": 0.8751,
+        "neck_width_m": 0.1387,
+        "shoulder_z": 0.403091173171998,
+        "shoulder_rel": 0.7122,
+        "shoulder_width_incl_arms_m": 0.6659,
+        "hip_width_m": 0.3936,
+        "ankle_z": -0.8769088268280029,
+        "ankle_rel": 0.0394,
+        "head_height_from_neck_min_m": 0.2375,
+        "heads_tall": 8.01,
+        "head_width_m": 0.1969,
+        "head_depth_m": 0.26,
+        "foot_length_m": 0.34,
+        "foot_toe_y_m": -0.1876,
+        "foot_heel_y_m": 0.1523,
+        "stance_width_outer_m": 0.5216,
+        "leg_length_crotch_m": 0.815,
+        "arm_abduction_deg_from_vertical": 6.2,
+        "front_axis": "-Y (face/toes point to -Y)",
+        "mirror_error_mean_mm": 1.22,
+        "mirror_error_p95_mm": 2.33,
+        "mirror_error_max_mm": 4.24
+      },
+      "triangles_per_region": {
+        "head_neck": 30021,
+        "arms_hands": 44717,
+        "torso_belt": 85152,
+        "legs": 76171,
+        "feet_shoes": 23388,
+        "unassigned": 0
+      }
+    }
+  },
+  "materials": [
+    {
+      "name": "Material_0",
+      "users": 1,
+      "nodes": [
+        {
+          "type": "BSDF_PRINCIPLED",
+          "name": "Principled BSDF",
+          "base_color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "base_color_linked": false,
+          "roughness": 1.0,
+          "metallic": 0.0
+        },
+        {
+          "type": "OUTPUT_MATERIAL",
+          "name": "Material Output"
+        }
+      ]
+    }
+  ],
+  "images": [],
+  "armatures": [],
+  "actions": [],
+  "renders": [
+    "view_front.png",
+    "view_back.png",
+    "view_side_left.png",
+    "view_side_right.png",
+    "view_perspective.png",
+    "view_gta_topdown.png",
+    "view_gta_topdown_24px.png",
+    "view_gta_oblique.png",
+    "wireframe_front.png",
+    "wireframe_head.png",
+    "wireframe_hand.png",
+    "contact_sheet.png"
+  ],
+  "input_unchanged_verified": true
+}

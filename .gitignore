@@ -1,0 +1,5 @@
+# Blender binaries stay out of the public repo until the owner decides otherwise
+*.blend
+*.blend1
+# third-party game material (motion reference only, never published)
+assets/reference_private/
